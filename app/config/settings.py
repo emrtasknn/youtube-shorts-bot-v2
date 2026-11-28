@@ -76,6 +76,7 @@ class Settings(BaseSettings):
     studio_github_workflow: str = "studio-render.yml"
     studio_github_ref: str = "main"
     studio_render_workers: int = 0  # 0 = auto
+    studio_music: bool = True  # False: no procedural music (music is added on YouTube)
     studio_align_model: str = "base"  # faster-whisper size for word timing; "" disables
 
 

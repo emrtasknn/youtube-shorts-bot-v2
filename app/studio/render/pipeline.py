@@ -130,6 +130,7 @@ async def render_project(
     workers: int | None = None,
     progress: Callable[[str], Awaitable[None]] | None = None,
     aligner: Aligner | None = None,
+    music: bool = True,
 ) -> RenderOutput:
     global _RENDERER, _TOTAL
 
@@ -203,9 +204,10 @@ async def render_project(
     await say(f"🎵 Müzik ve efektler · {len(shots)} plan")
     sd = SoundDesigner()
     card_times = [s.start for s in shots if s.mode == "title"]
-    write_wav(
-        workdir / "music.wav", sd.music(total + 0.15, card_times, [s.start for s in shots]) * 0.6
-    )
+    bed = sd.music(total + 0.15, card_times, [s.start for s in shots]) * 0.6
+    if not music:  # the creator adds licensed music on YouTube; keep a silent bed
+        bed = bed * 0.0
+    write_wav(workdir / "music.wav", bed)
     write_wav(workdir / "sfx.wav", sd.sfx(total + 0.15, shots) * 0.8)
     mix_wav = workdir / "mix.wav"
     mix(voice_wav, workdir / "music.wav", workdir / "sfx.wav", mix_wav)
