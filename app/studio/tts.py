@@ -463,6 +463,7 @@ async def build_voice_track(
     *,
     lead_in: float = 0.25,
     aligner: Aligner | None = None,
+    tail: float = 0.15,
 ) -> VoiceTrack:
     cast = as_cast(tts)
     cast.check(lines)
@@ -511,7 +512,7 @@ async def build_voice_track(
         if nxt is not None and voice_key(nxt.voice) != voice_key(line.voice):
             gap += 0.25  # a breath between speakers
         if nxt is None:
-            gap = 0.15
+            gap = tail
         pieces.append(np.zeros(int(gap * SAMPLE_RATE), np.float32))
         t += gap
     audio = np.concatenate(pieces)

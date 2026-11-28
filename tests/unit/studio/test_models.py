@@ -51,3 +51,11 @@ def test_line_voice_roundtrip_and_normalization() -> None:
     assert Project.from_dict(raw).lines[0].voice == "vecihi"
     del raw["lines"][0]["voice"]
     assert Project.from_dict(raw).lines[0].voice == ""  # old projects: main narrator
+
+
+def test_loop_flag_roundtrip() -> None:
+    p = Project(topic="t", lines=[Line("a b c d")], visuals=[Visual("v")], loop=True)
+    assert Project.from_json(p.to_json()).loop is True
+    raw = p.to_dict()
+    del raw["loop"]
+    assert Project.from_dict(raw).loop is False

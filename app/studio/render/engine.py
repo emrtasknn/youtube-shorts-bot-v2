@@ -123,8 +123,10 @@ class FrameRenderer:
         width: int = 1080,
         height: int = 1920,
         fps: int = 30,
+        loop: bool = False,
     ) -> None:
         self.shots, self.vis = shots, visuals
+        self.loop = loop  # seamless loop: the first frame must not fade in
         self.W, self.H, self.fps = width, height, fps
         self.s = width / 1080.0
         self.starts = [sh.start for sh in shots]
@@ -351,7 +353,7 @@ class FrameRenderer:
             fl = max(0.0, 1 - lt / 0.1) * 0.55
             out = out * (1 - fl) + fl
         else:
-            out = out * min(1.0, 0.35 + lt / 0.25)
+            out = out * (1.0 if self.loop else min(1.0, 0.35 + lt / 0.25))
 
         if sh.kicker:
             prev_k = self.shots[si - 1].kicker if si > 0 else ""

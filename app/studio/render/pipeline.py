@@ -172,7 +172,12 @@ async def render_project(
     visuals = prepare_visuals(paths, focus)
 
     await say(f"🎙 Seslendirme ({tts.name})")
-    voice = await build_voice_track(project.lines, tts, aligner=aligner)
+    if project.loop:  # the last word runs straight into the first one
+        voice = await build_voice_track(
+            project.lines, tts, aligner=aligner, lead_in=0.02, tail=0.06
+        )
+    else:
+        voice = await build_voice_track(project.lines, tts, aligner=aligner)
     if aligner is not None:
         await say(f"⏱ Kelime hizalama: {voice.alignment}")
     total = voice.duration
@@ -213,7 +218,9 @@ async def render_project(
     mix(voice_wav, workdir / "music.wav", workdir / "sfx.wav", mix_wav)
 
     await say("🎬 Kurgu render ediliyor")
-    _RENDERER = FrameRenderer(shots, voice.words, visuals, width=width, height=height, fps=fps)
+    _RENDERER = FrameRenderer(
+        shots, voice.words, visuals, width=width, height=height, fps=fps, loop=project.loop
+    )
     _TOTAL = total
     jobs = [(i, str(shots_dir / f"s{i:03d}.mp4")) for i in range(len(shots))]
     n_workers = workers or min(os.cpu_count() or 2, 4)

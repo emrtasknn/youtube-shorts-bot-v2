@@ -117,6 +117,7 @@ class Project:
     youtube_id: str = ""
     scheduled_at: str = ""  # RFC 3339 UTC, when YouTube makes it public
     error: str = ""
+    loop: bool = False  # seamless loop: no fade-in, no lead-in/tail silence
     id: str = field(default_factory=lambda: uuid.uuid4().hex[:10])
     created_at: float = field(default_factory=time.time)
 
@@ -195,6 +196,7 @@ class Project:
             youtube_id=str(data.get("youtube_id", "")),
             scheduled_at=str(data.get("scheduled_at", "")),
             error=str(data.get("error", "")),
+            loop=bool(data.get("loop", False)),
             id=str(data.get("id") or uuid.uuid4().hex[:10]),
             created_at=float(data.get("created_at", time.time())),
         )
