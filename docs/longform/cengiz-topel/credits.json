@@ -70,5 +70,113 @@
   "date": "2010-02-04",
   "page": "https://commons.wikimedia.org/wiki/File:Kokkina_2.JPG",
   "http": "200"
+ },
+ "eskisehir2": {
+  "file": "Eskisehir 192.JPG",
+  "path": "img/eskisehir2.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Arbi.hirchi",
+  "date": "2011-08-19",
+  "page": "https://commons.wikimedia.org/wiki/File:Eskisehir_192.JPG",
+  "http": "200"
+ },
+ "eskisehir3": {
+  "file": "EskişehirStatue (3).jpg",
+  "path": "img/eskisehir3.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "CeeGee",
+  "date": "2016-09-23 10:12:12",
+  "page": "https://commons.wikimedia.org/wiki/File:EskişehirStatue_(3).jpg",
+  "http": "200"
+ },
+ "park2": {
+  "file": "Cengiz Topel Monument Park 02.jpg",
+  "path": "img/park2.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Biologg",
+  "date": "2025-10-15 11:46:35",
+  "page": "https://commons.wikimedia.org/wiki/File:Cengiz_Topel_Monument_Park_02.jpg",
+  "http": "200"
+ },
+ "park3": {
+  "file": "Cengiz Topel Monument Park 03.jpg",
+  "path": "img/park3.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Biologg",
+  "date": "2025-10-15 12:00:46",
+  "page": "https://commons.wikimedia.org/wiki/File:Cengiz_Topel_Monument_Park_03.jpg",
+  "http": "200"
+ },
+ "park4": {
+  "file": "Cengiz Topel Monument Park 04.jpg",
+  "path": "img/park4.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Biologg",
+  "date": "2025-10-15 12:00:48",
+  "page": "https://commons.wikimedia.org/wiki/File:Cengiz_Topel_Monument_Park_04.jpg",
+  "http": "200"
+ },
+ "park5": {
+  "file": "Cengiz Topel Monument Park 05.jpg",
+  "path": "img/park5.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Biologg",
+  "date": "2025-10-15 12:00:51",
+  "page": "https://commons.wikimedia.org/wiki/File:Cengiz_Topel_Monument_Park_05.jpg",
+  "http": "200"
+ },
+ "lefke2": {
+  "file": "Monument of Cengiz Topel, Lefka.jpg",
+  "path": "img/lefke2.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "ToprakM",
+  "date": "2022-11-16 12:49:16",
+  "page": "https://commons.wikimedia.org/wiki/File:Monument_of_Cengiz_Topel,_Lefka.jpg",
+  "http": "200"
+ },
+ "tf100": {
+  "file": "Aksam 1936 temmuz 24.pdf",
+  "path": "img/tf100.jpg",
+  "license": "Public domain",
+  "artist": "Akşam Gazetesi",
+  "date": "1936-07-24",
+  "page": "https://commons.wikimedia.org/wiki/File:Aksam_1936_temmuz_24.pdf",
+  "http": "200"
+ },
+ "cymap": {
+  "file": "Cyprus relief location map.jpg",
+  "path": "img/cymap.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Carport",
+  "date": "2010-03-15",
+  "page": "https://commons.wikimedia.org/wiki/File:Cyprus_relief_location_map.jpg",
+  "http": "200"
+ },
+ "un1964": {
+  "file": "United Nations Peacekeeping Force in Cyprus emblem.png",
+  "path": "img/un1964.jpg",
+  "license": "Public domain",
+  "artist": "Template:Atttrib United Nations Peacekeeping Force in Cyprus",
+  "date": "1964-03-04",
+  "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Peacekeeping_Force_in_Cyprus_emblem.png",
+  "http": "200"
+ },
+ "kokkina2": {
+  "file": "Kokkina 2.JPG",
+  "path": "img/kokkina2.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Dickelbers",
+  "date": "2010-02-04",
+  "page": "https://commons.wikimedia.org/wiki/File:Kokkina_2.JPG",
+  "http": "200"
+ },
+ "sabre_museum": {
+  "file": "İstanbul 5380.jpg",
+  "path": "img/sabre_museum.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "User:Darwinek",
+  "date": "2009-04-26",
+  "page": "https://commons.wikimedia.org/wiki/File:İstanbul_5380.jpg",
+  "http": "200"
  }
 }
