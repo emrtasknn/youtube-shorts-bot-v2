@@ -1,0 +1,15 @@
+{
+ "out": "img",
+ "credits": "credits.json",
+ "files": {
+  "topel": "Cengiz Topel.JPG",
+  "lefke": "Monument of Cengiz Topel, Lefke, TRNC.jpg",
+  "lefke_ac": "Monument of Cengiz Topel, Lefka - Aircraft.jpg",
+  "statue": "Statue of Cengiz Topel, Eskişehir.jpg",
+  "park": "Cengiz Topel Monument Park 01.jpg",
+  "f100": "~North American F-100 Super Sabre in flight USAF",
+  "f100b": "~F-100D Super Sabre 1960s",
+  "cyprus": "~Cyprus location map",
+  "kokkina": "~Kokkina Cyprus"
+ }
+}
