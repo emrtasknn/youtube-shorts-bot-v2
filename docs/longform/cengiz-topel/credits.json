@@ -1,0 +1,83 @@
+{
+ "topel": {
+  "file": "Cengiz Topel.JPG",
+  "path": "img/topel.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Bahar",
+  "date": "Taken on 7 June 2008",
+  "page": "https://commons.wikimedia.org/wiki/File:Cengiz_Topel.JPG",
+  "http": "200"
+ },
+ "lefke": {
+  "file": "Monument of Cengiz Topel, Lefke, TRNC.jpg",
+  "path": "img/lefke.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "vlyalcin",
+  "date": "2022-05-04",
+  "page": "https://commons.wikimedia.org/wiki/File:Monument_of_Cengiz_Topel,_Lefke,_TRNC.jpg",
+  "http": "200"
+ },
+ "lefke_ac": {
+  "file": "Monument of Cengiz Topel, Lefka - Aircraft.jpg",
+  "path": "img/lefke_ac.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "ToprakM",
+  "date": "2022-11-16 12:46:32",
+  "page": "https://commons.wikimedia.org/wiki/File:Monument_of_Cengiz_Topel,_Lefka_-_Aircraft.jpg",
+  "http": "200"
+ },
+ "statue": {
+  "file": "Statue of Cengiz Topel, Eskişehir.jpg",
+  "path": "img/statue.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Zeynel Cebeci",
+  "date": "2015-02-03 14:13:34",
+  "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Cengiz_Topel,_Eskişehir.jpg",
+  "http": "200"
+ },
+ "park": {
+  "file": "Cengiz Topel Monument Park 01.jpg",
+  "path": "img/park.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Biologg",
+  "date": "2025-10-15 11:46:29",
+  "page": "https://commons.wikimedia.org/wiki/File:Cengiz_Topel_Monument_Park_01.jpg",
+  "http": "200"
+ },
+ "f100": {
+  "file": "North American F-100 Super Sabre (49320809757).jpg",
+  "path": "img/f100.jpg",
+  "license": "CC BY 2.0",
+  "artist": "James Johnstone from Ecclefechan, Scotland",
+  "date": "2017-03-26 14:20",
+  "page": "https://commons.wikimedia.org/wiki/File:North_American_F-100_Super_Sabre_(49320809757).jpg",
+  "http": "200"
+ },
+ "f100b": {
+  "file": "F-100D 531TFS 3TFW BienHoa.jpg",
+  "path": "img/f100b.jpg",
+  "license": "Public domain",
+  "artist": "The original uploader was Bwmoll3 at English Wikipedia.",
+  "date": "25 June 2006 (original upload date)",
+  "page": "https://commons.wikimedia.org/wiki/File:F-100D_531TFS_3TFW_BienHoa.jpg",
+  "http": "200"
+ },
+ "cyprus": {
+  "file": "Columns in Roman gymnasium, Salamis, Northern Cyprus.jpg",
+  "path": "img/cyprus.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Michal Klajban",
+  "date": "2019-02-19 12:48:53",
+  "page": "https://commons.wikimedia.org/wiki/File:Columns_in_Roman_gymnasium,_Salamis,_Northern_Cyprus.jpg",
+  "http": "200"
+ },
+ "kokkina": {
+  "file": "Kokkina 2.JPG",
+  "path": "img/kokkina.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Dickelbers",
+  "date": "2010-02-04",
+  "page": "https://commons.wikimedia.org/wiki/File:Kokkina_2.JPG",
+  "http": "200"
+ }
+}
