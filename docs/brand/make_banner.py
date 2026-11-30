@@ -43,8 +43,12 @@ f1 = ImageFont.truetype(POP, 128)
 d.text((tx, H // 2 - 40), "BİR GARİP ", font=f1, fill=(245, 242, 235), anchor="ls")
 d.text((tx + f1.getlength("BİR GARİP "), H // 2 - 40), "TARİH", font=f1, fill=Y, anchor="ls")
 d.rectangle((tx + 4, H // 2 + 2, tx + 150, H // 2 + 10), fill=Y)
-f2 = ImageFont.truetype(POPM, 50)
-d.text((tx, H // 2 + 85), "Bildiğin tarihin bilmediğin yüzü", font=f2, fill=(215, 210, 200), anchor="ls")
+slogan = "Tarihin en tuhaf, şaşırtıcı ve “vay be” dedirten hikâyeleri"
+size = 50
+while ImageFont.truetype(POPM, size).getlength(slogan) > SAFE[2] - tx - 20:
+    size -= 1
+f2 = ImageFont.truetype(POPM, size)
+d.text((tx, H // 2 + 85), slogan, font=f2, fill=(215, 210, 200), anchor="ls")
 f3 = ImageFont.truetype(POPM, 31)
 d.text((tx, H // 2 + 150), "SHORTS  ·  BELGESELLER  ·  TARİHTE BUGÜN", font=f3, fill=(150, 145, 135), anchor="ls")
 img.convert("RGB").save(f"{OUT}/youtube_kapak_2560x1440.png")
