@@ -12,4 +12,4 @@
 - **Kadın hakları:** Anayasa değişikliği 5 Aralık 1934'te 258 oyla kabul edildi. 8 Şubat 1935 seçiminde 17 kadın milletvekili girdi, 1936 ara seçimiyle 18 oldu. Fransa 1944, İsviçre (federal) 1971.
   - Not: Tek parti döneminde adayları parti belirliyordu; metinde bu bir cümleyle belirtilir.
 - **Takvim:** 26 Aralık 1925'te 697 (24 saat, gece yarısı başlangıcı, İzmit'ten geçen 30. boylam) ve 698 (miladi takvim) sayılı kanunlar kabul edildi. Kanun metni: "1341 senesi kânunuevvelinin 31. gününü takip eden gün, 1926 senesi kânunusanisinin birinci günüdür." Kânunuevvel → Aralık, Kânunusani → Ocak.
-  - "585 yıl" = 1926 − 1341. Rumi yıl numarasıyla yapılan bir hesap; metinde "takvimdeki yıl numarası bir gecede 585 artti" diye doğru ifade edilir.
+  - "585 yıl" = 1926 − 1341. Rumi yıl numarasıyla yapılan bir hesap; metinde "takvimdeki yıl numarası bir gecede 585 arttı" diye doğru ifade edilir.
