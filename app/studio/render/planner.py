@@ -118,6 +118,25 @@ def plan_shots(
             prev_visual = -1
             continue
         info = images.get(line.visual) or ImageInfo(1080, 1920)
+        graphic = 0 <= line.visual < len(project.visuals) and project.visuals[line.visual].graphic
+        if graphic:  # a drawn map/diagram: hold the whole frame, barely move
+            shots.append(
+                Shot(
+                    start,
+                    0.0,
+                    lt.index,
+                    line.visual,
+                    "bleed",
+                    Move(0.5, 0.5, 1.0),
+                    Move(0.5, 0.5, 1.025),
+                    line.era,
+                    line.kicker,
+                    new_visual=line.visual not in seen,
+                )
+            )
+            seen.add(line.visual)
+            prev_visual = line.visual
+            continue
         line_words = [w for w in words if w.line == lt.index]
         cuts = [start, *_split_points(start, lt.end, line_words)]
         for j, cut in enumerate(cuts):

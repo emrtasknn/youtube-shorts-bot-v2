@@ -23,8 +23,8 @@ BOLD = str(REPO / "app/studio/assets/fonts/Poppins-Bold.ttf")
 MED = str(REPO / "app/studio/assets/fonts/Poppins-Medium.ttf")
 
 W, H = 1080, 1920
-LON0, LAT0 = 18.0, 49.0
-BBOX = (-6.0, 35.0, 45.0, 66.0)  # lon/lat window
+LON0, LAT0 = 20.0, 49.0
+BBOX = (-5.5, 35.0, 45.5, 66.0)  # lon/lat window
 MAP_TOP, MAP_BOTTOM = 170, 1300
 
 BG = (14, 13, 12)
@@ -56,7 +56,7 @@ def make_projector() -> tuple:
     xs, ys = [c[0] for c in corners], [c[1] for c in corners]
     sx = (W - 40) / (max(xs) - min(xs))
     sy = (MAP_BOTTOM - MAP_TOP) / (max(ys) - min(ys))
-    s = min(sx, sy) * 1.05
+    s = min(sx, sy) * 0.98
     cx, cy = (max(xs) + min(xs)) / 2, (max(ys) + min(ys)) / 2
 
     def proj(lon: float, lat: float) -> tuple[float, float]:

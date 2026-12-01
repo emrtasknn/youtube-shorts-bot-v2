@@ -90,6 +90,7 @@ def detect_focus(img: F32) -> tuple[float, float]:
 class Visuals:
     images: dict[int, F32]
     info: dict[int, ImageInfo]
+    graphic: frozenset[int] = frozenset()
 
 
 def prepare_visuals(
@@ -114,7 +115,7 @@ def prepare_visuals(
             fx, fy = detect_focus(img)
         images[idx] = img
         info[idx] = ImageInfo(img.shape[1], img.shape[0], fx, fy)
-    return Visuals(images, info)
+    return Visuals(images, info, frozenset(graphic))
 
 
 class FrameRenderer:
@@ -329,7 +330,13 @@ class FrameRenderer:
         cx = sh.a.cx + (sh.b.cx - sh.a.cx) * e
         cy = sh.a.cy + (sh.b.cy - sh.a.cy) * e
         z = sh.a.zoom + (sh.b.zoom - sh.a.zoom) * e
-        if si > 0:
+        # map-to-map cuts are "animation frames": no punch-in, no flash
+        soft = (
+            sh.visual in self.vis.graphic
+            and si > 0
+            and self.shots[si - 1].visual in self.vis.graphic
+        )
+        if si > 0 and not soft:
             z *= 1 + 0.07 * max(0.0, 1 - lt / 0.22) ** 2  # cut punch-in
         tint = TINTS.get(sh.era, TINTS[Era.OLD])
 
@@ -353,7 +360,7 @@ class FrameRenderer:
 
         flick = 1 + 0.025 * math.sin(t * 31) * math.sin(t * 5.1)
         out = out * flick * self.vignette + self.grain[fi % 6] * 0.045
-        if si > 0:
+        if si > 0 and not soft:
             fl = max(0.0, 1 - lt / 0.1) * 0.55
             out = out * (1 - fl) + fl
         else:
