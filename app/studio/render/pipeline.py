@@ -169,7 +169,8 @@ async def render_project(
                 "aday seç, sonra Tekrar dene."
             ) from exc
     focus = {i: (project.visuals[i].focus_x, project.visuals[i].focus_y) for i in used}
-    visuals = prepare_visuals(paths, focus)
+    graphic = {i for i in used if project.visuals[i].graphic}
+    visuals = prepare_visuals(paths, focus, graphic)
 
     await say(f"🎙 Seslendirme ({tts.name})")
     if project.loop:  # the last word runs straight into the first one

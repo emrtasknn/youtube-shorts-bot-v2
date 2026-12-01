@@ -58,6 +58,7 @@ class Visual:
     focus_y: float | None = None
     attribution: str = ""
     candidates: list[Candidate] = field(default_factory=list)
+    graphic: bool = False  # a drawn map/diagram: render without the archive colour grade
 
     @property
     def filled(self) -> bool:
@@ -166,6 +167,7 @@ class Project:
                 focus_y=v.get("focus_y"),
                 attribution=str(v.get("attribution", "")),
                 candidates=[Candidate(**c) for c in v.get("candidates", [])],
+                graphic=bool(v.get("graphic", False)),
             )
             for v in data.get("visuals", [])
         ]
