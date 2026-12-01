@@ -1,0 +1,29 @@
+{
+ "model": "s2.1-pro-free",
+ "voices": [
+  {
+   "id": "241fac3c0dd14046a1f31816d9cdcc6d",
+   "title": ""
+  }
+ ],
+ "files": {
+  "241fac3c0dd14046a1f31816d9cdcc6d": {
+   "007dd82565bf4d87": "l01.wav",
+   "175049f3455c4673": "l02.wav",
+   "9189545f861998c8": "l03.wav",
+   "9e7f7329325b73b5": "l04.wav",
+   "de1e19ff985a2112": "l05.wav",
+   "211938f96300e8cf": "l06.wav",
+   "28b5c4525b9922db": "l07.wav",
+   "151fd730e424a05f": "l08.wav",
+   "10af546d43a07382": "l09.wav",
+   "d710e2fad3f71250": "l10.wav",
+   "4bc6867570970722": "l11.wav",
+   "a554881c2298b304": "l12.wav",
+   "984aae26157efc5d": "l13.wav",
+   "01df2bae147df081": "l14.wav",
+   "ae5034933c91508a": "l15.wav",
+   "9fb157141e287e07": "l16.wav"
+  }
+ }
+}
