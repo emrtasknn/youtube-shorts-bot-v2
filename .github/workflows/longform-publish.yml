@@ -53,4 +53,4 @@ jobs:
           git config user.email "longform-render-bot@users.noreply.github.com"
           echo "{\"publish_run\": \"${{ github.run_id }}\", \"status\": \"${{ job.status }}\"}" > "${{ steps.req.outputs.dir }}/publish_result.json"
           git add "${{ steps.req.outputs.dir }}"
-          git diff --cached --quiet || { git commit -m "chore(longform): publish result [skip ci]"; git push; }
+          git diff --cached --quiet || { git commit -m "chore(longform): publish result [skip ci]"; for i in 1 2 3 4 5; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push && break; sleep $((i*5)); done; }

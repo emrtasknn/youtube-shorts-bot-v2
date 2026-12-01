@@ -53,6 +53,6 @@ jobs:
           git add docs/longform
           if ! git diff --cached --quiet; then
             git commit -m "chore(longform): Commons images [skip ci]"
-            git push
+            for i in 1 2 3 4 5; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push && break; sleep $((i*5)); done
           fi
           exit $status

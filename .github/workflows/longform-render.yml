@@ -109,4 +109,4 @@ jobs:
           git config user.email "longform-render-bot@users.noreply.github.com"
           echo "{\"run\": \"${{ github.run_id }}\", \"artifact\": \"${{ steps.req.outputs.name }}-1080p\", \"status\": \"${{ job.status }}\"}" > "${{ steps.req.outputs.dir }}/render_result.json"
           git add "${{ steps.req.outputs.dir }}"
-          git diff --cached --quiet || { git commit -m "chore(longform): render result [skip ci]"; git push; }
+          git diff --cached --quiet || { git commit -m "chore(longform): render result [skip ci]"; for i in 1 2 3 4 5; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push && break; sleep $((i*5)); done; }
