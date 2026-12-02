@@ -1,0 +1,53 @@
+{
+ "out": "fish",
+ "model": "s2.1-pro-free",
+ "voices": [
+  "241fac3c0dd14046a1f31816d9cdcc6d"
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "text": "Bir adamın göğsünde, birkaç saat önce hayatını kaybeden bir kadının kalbi atmaya başladı."
+  },
+  {
+   "id": "l02",
+   "text": "Tarih: üç Aralık, bin dokuz yüz altmış yedi. Yer: Güney Afrika, Cape Town."
+  },
+  {
+   "id": "l03",
+   "text": "Bakkal Louis Washkansky'nin kalbi artık iflas ediyordu. Tek umudu, daha önce hiç denenmemiş bir ameliyattı."
+  },
+  {
+   "id": "l04",
+   "text": "Bir gün önce, yirmi beş yaşındaki Denise Darvall bir trafik kazası geçirdi. Beyni bir daha uyanmayacaktı."
+  },
+  {
+   "id": "l05",
+   "text": "Babası, kızının kalbinin bağışlanmasına izin verdi."
+  },
+  {
+   "id": "l06",
+   "text": "Doktor Christiaan Barnard ve ekibi bütün gece ameliyat masasının başındaydı."
+  },
+  {
+   "id": "l07",
+   "text": "Sabah altıya doğru, yeni kalp başka bir göğüste atmaya başladı."
+  },
+  {
+   "id": "l08",
+   "text": "On sekiz gün."
+  },
+  {
+   "id": "l09",
+   "text": "Washkansky on sekiz gün yaşadı ve zatürreden hayatını kaybetti. Ama yeni kalbi, sonuna kadar attı."
+  },
+  {
+   "id": "l10",
+   "text": "Ve bu haberden bir yıl bile geçmeden, Kasım bin dokuz yüz altmış sekizde, Ankara'da Doktor Kemal Bayazıt Türkiye'nin ilk kalp naklini yaptı."
+  },
+  {
+   "id": "l11",
+   "text": "Hepsi, o gece Cape Town'da başladı:"
+  }
+ ]
+}

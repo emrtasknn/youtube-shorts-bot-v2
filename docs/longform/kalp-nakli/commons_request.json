@@ -1,0 +1,14 @@
+{
+ "out": "img",
+ "credits": "credits.json",
+ "files": {
+  "barnard1": "~Christiaan Barnard 1968",
+  "barnard2": "~Christiaan Barnard surgeon portrait",
+  "groote": "~Groote Schuur Hospital Cape Town",
+  "capetown": "~Cape Town Table Mountain 1960s",
+  "heart_gray": "~Gray's Anatomy heart anterior view",
+  "washkansky": "~Louis Washkansky",
+  "operating": "~operating theatre 1960s surgery",
+  "ankara": "~Ankara 1960s Kızılay"
+ }
+}
