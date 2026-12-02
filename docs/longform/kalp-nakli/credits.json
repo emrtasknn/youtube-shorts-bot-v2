@@ -25,5 +25,32 @@
   "date": "1955date QS:P571,+1955-00-00T00:00:00Z/9",
   "page": "https://commons.wikimedia.org/wiki/File:Photo_Aerial_view_of_Groote_Schuur_Hospital_in_Cape_Town_1955_-_Touring_Club_Italiano_BBs_224.jpg",
   "http": "200"
+ },
+ "gray490": {
+  "file": "Gray490.png",
+  "path": "img/gray490.jpg",
+  "license": "Public domain",
+  "artist": "Henry Vandyke Carter",
+  "date": "before 1858date QS:P,+1858-00-00T00:00:0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gray490.png",
+  "http": "200"
+ },
+ "museum": {
+  "file": "The first heartbeat in Dr Barnards hands.JPG",
+  "path": "img/museum.jpg",
+  "license": "Public domain",
+  "artist": "Tiiu Sild",
+  "date": "2011-09-12",
+  "page": "https://commons.wikimedia.org/wiki/File:The_first_heartbeat_in_Dr_Barnards_hands.JPG",
+  "http": "200"
+ },
+ "capetown2": {
+  "file": "Project Blue Book report - 1968-04-6969688-CapeNeddick-Maine.pdf",
+  "path": "img/capetown2.jpg",
+  "license": "Public domain",
+  "artist": "Project Blue Book",
+  "date": "1968-04",
+  "page": "https://commons.wikimedia.org/wiki/File:Project_Blue_Book_report_-_1968-04-6969688-CapeNeddick-Maine.pdf",
+  "http": "200"
  }
 }
