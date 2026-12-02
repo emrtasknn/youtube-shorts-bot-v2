@@ -15,7 +15,7 @@ Organ bağışı hayat kurtarır.
 Anlatım yapay zekâ ile seslendirilmiştir. Harita: Natural Earth. Görseller (Wikimedia Commons):
 - Christiaan Barnard (1968).jpg — CC BY-SA 3.0 nl — Eric Koch for Anefo
 - Christiaan Barnard 1968.jpg — Public domain
-- Photo Aerial view of Groote Schuur Hospital in Cape Town 1955 - Touring Club Italiano BBs 224.jpg — CC BY-SA 4.0 — Unknown authorUnknown author
+- Photo Aerial view of Groote Schuur Hospital in Cape Town 1955 - Touring Club Italiano BBs 224.jpg — CC BY-SA 4.0
 - Gray490.png — Public domain
 - The first heartbeat in Dr Barnards hands.JPG — Public domain
 
