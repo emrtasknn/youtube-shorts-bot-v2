@@ -18,3 +18,16 @@ Anlatım yapay zekâ ile seslendirilmiştir. Harita: Natural Earth (kamu malı).
 **Sabitlenecek yorum:** Sence bu tarih neden bu kadar az biliniyor? 👇
 
 **Yayın:** 5 Aralık 08:30 · Müzik: YouTube'da, döngüye uygun sakin bir parça.
+
+**Etiketler:**
+```
+5 Aralık, 5 Aralık 1934, kadınlara seçme ve seçilme hakkı, kadınların oy hakkı, Türk kadınına seçme ve seçilme hakkı, ilk kadın milletvekilleri, 1935 seçimleri, kadın hakları, İsviçre kadın oy hakkı, Fransa kadın oy hakkı, Avrupa'da kadınların oy hakkı, tarihte bugün, Cumhuriyet tarihi, tarih, shorts, Bir Garip Tarih
+```
+
+**Kapak:** `kadin_oy_kapak_dikey.jpg` (Shorts), `kadin_oy_kapak_yatay.jpg`
+
+**TikTok açıklaması:**
+```
+Kadınlara oy hakkını Türkiye'den tam 37 yıl sonra veren bir Avrupa ülkesi var… Tahmin et? 👇 5 Aralık 1934.
+#5aralık #kadınhakları #tarih #tarihtebugün #keşfet
+```
