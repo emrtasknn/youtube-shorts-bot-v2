@@ -25,41 +25,5 @@
   "date": "1955date QS:P571,+1955-00-00T00:00:00Z/9",
   "page": "https://commons.wikimedia.org/wiki/File:Photo_Aerial_view_of_Groote_Schuur_Hospital_in_Cape_Town_1955_-_Touring_Club_Italiano_BBs_224.jpg",
   "http": "200"
- },
- "capetown": {
-  "file": "Kennesaw Mountain, National Battlefield Parkl... Administrative History... U.S. Department of the Interior (IA doi-report i-292k-39).pdf",
-  "path": "img/capetown.jpg",
-  "license": "Public domain",
-  "artist": "Department of the Interior",
-  "date": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Kennesaw_Mountain,_National_Battlefield_Parkl..._Administrative_History..._U.S._Department_of_the_Interior_(IA_doi-report_i-292k-39).pdf",
-  "http": "200"
- },
- "heart_gray": {
-  "file": "Outlines of anatomy - a guide to the dissection of the human body - based on Gray's Anatomy (IA 61120670R.nlm.nih.gov).pdf",
-  "path": "img/heart_gray.jpg",
-  "license": "Public domain",
-  "artist": "Based on (work): Gray, Henry, 1825-1861. Anatomy, descriptive and surgical",
-  "date": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Outlines_of_anatomy_-_a_guide_to_the_dissection_of_the_human_body_-_based_on_Gray's_Anatomy_(IA_61120670R.nlm.nih.gov).pdf",
-  "http": "200"
- },
- "washkansky": {
-  "file": "3December2005.pdf",
-  "path": "img/washkansky.jpg",
-  "license": "CC BY 2.5",
-  "artist": "Wikinews contributors",
-  "date": "2005-12-03",
-  "page": "https://commons.wikimedia.org/wiki/File:3December2005.pdf",
-  "http": "200"
- },
- "operating": {
-  "file": "Naval Hospital Camp Lejeune Scrapbook 1967- 1968 (IA NHCampLejeune19671968).pdf",
-  "path": "img/operating.jpg",
-  "license": "Public domain",
-  "artist": "U.S. Naval Hospital Camp Lejeune",
-  "date": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Naval_Hospital_Camp_Lejeune_Scrapbook_1967-_1968_(IA_NHCampLejeune19671968).pdf",
-  "http": "200"
  }
 }
