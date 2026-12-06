@@ -2,14 +2,6 @@
  "model": "s2.1-pro-free",
  "voices": [
   {
-   "id": "241fac3c0dd14046a1f31816d9cdcc6d",
-   "title": ""
-  },
-  {
-   "id": "67890dc7af8b4d3a98e628bd5bd8a0e3",
-   "title": ""
-  },
-  {
    "id": "c006808fee7148e5b7f8586f0a341ddf",
    "title": "Aylin",
    "description": "A Turkish woman's voice, in her mid-forties. Clear, professional, gentle. A dedicated primary school teacher from Ankara who loves classical music. Best suited to lessons, tutoring and explainer conte",
@@ -30,27 +22,6 @@
    ],
    "likes": 3,
    "uses": 6160
-  },
-  {
-   "id": "b9b93c3896624637aa0fbaa764ba9667",
-   "title": "Recep Tayyip Erdoğan ",
-   "description": "Miting sesi",
-   "languages": [
-    "tr"
-   ],
-   "tags": [
-    "male",
-    "old",
-    "entertainment",
-    "deep",
-    "energetic",
-    "authoritative",
-    "confident",
-    "dramatic",
-    "Turkish"
-   ],
-   "likes": 57,
-   "uses": 50514
   },
   {
    "id": "241fac3c0dd14046a1f31816d9cdcc6d",
@@ -79,32 +50,6 @@
    "uses": 11050
   },
   {
-   "id": "2a31c6d66c1d495fbdc500e2555cd0bc",
-   "title": "Alper tunçay",
-   "description": "Bu erkek sesi, ilgi çekici bilgiler ve hikayeler anlatmak için idealdir. Net ve bilgilendirici tonuyla dinleyicilerin dikkatini çeker.",
-   "languages": [
-    "tr"
-   ],
-   "tags": [
-    "male",
-    "middle-aged",
-    "narration",
-    "educational",
-    "entertainment",
-    "clear",
-    "crisp",
-    "professional",
-    "storytelling",
-    "measured",
-    "expressive",
-    "confident",
-    "neutral-tone",
-    "calm"
-   ],
-   "likes": 7,
-   "uses": 3694
-  },
-  {
    "id": "67890dc7af8b4d3a98e628bd5bd8a0e3",
    "title": "TURKCE5",
    "description": "A middle-aged male voice with a calm and professional tone, speaking Turkish. He has a measured pace and a clear, smooth delivery suitable for narration and informative content.",
@@ -124,35 +69,6 @@
    ],
    "likes": 11,
    "uses": 6648
-  },
-  {
-   "id": "0b22bb669eb04469a646680125aecfe2",
-   "title": "Yalçın Çetin",
-   "description": "Canlı spor müsabakaları için ideal, enerjik ve deneyimli bir erkek spiker sesi. Maç anlatımlarına heyecan ve dinamizm katıyor.",
-   "languages": [
-    "tr"
-   ],
-   "tags": [
-    "male",
-    "old",
-    "narration",
-    "entertainment",
-    "social-media",
-    "energetic",
-    "dynamic",
-    "authoritative",
-    "expressive",
-    "announcer",
-    "radio",
-    "clear",
-    "crisp",
-    "fast",
-    "enthusiastic",
-    "professional",
-    "storytelling"
-   ],
-   "likes": 19,
-   "uses": 21684
   },
   {
    "id": "818b100de4474dc88ed45920f61ff525",
@@ -178,80 +94,6 @@
    ],
    "likes": 15,
    "uses": 7183
-  },
-  {
-   "id": "10b6b838fc814260988f20c11aa41b98",
-   "title": "Hanım Ağa",
-   "description": "A mature and commanding middle-aged male voice with a distinct Turkish accent. It features a deep, slightly raspy tone that carries a serious and authoritative presence, ideal for dramatic character r",
-   "languages": [
-    "tr"
-   ],
-   "tags": [
-    "female",
-    "old",
-    "character-voice",
-    "deep",
-    "raspy",
-    "serious",
-    "authoritative",
-    "dramatic",
-    "Turkish"
-   ],
-   "likes": 4,
-   "uses": 1994
-  },
-  {
-   "id": "41144007da47461caa49cf2bd4e8c33b",
-   "title": "Scout",
-   "description": "",
-   "languages": [
-    "ru",
-    "ar",
-    "pl",
-    "pt",
-    "en",
-    "tr"
-   ],
-   "tags": [],
-   "likes": 44,
-   "uses": 10914
-  },
-  {
-   "id": "7404736693a14c02ada58bddc4705b18",
-   "title": "بنت عراقيه",
-   "description": "A soft and intimate young female voice with a gentle, breathy quality. Her tone is expressive and playful, featuring frequent whispers and lighthearted giggles in Arabic.",
-   "languages": [
-    "ko",
-    "sv",
-    "ja",
-    "hi",
-    "sq",
-    "fr",
-    "lt",
-    "en",
-    "tr",
-    "ar",
-    "es",
-    "fa"
-   ],
-   "tags": [
-    "female",
-    "young",
-    "calm",
-    "soft",
-    "gentle",
-    "conversational",
-    "breathy",
-    "intimate",
-    "playful",
-    "expressive",
-    "relaxed",
-    "Arabic",
-    "ASMR",
-    "Giggle"
-   ],
-   "likes": 57,
-   "uses": 41190
   },
   {
    "id": "a20088a563344e7590ece969c0b8fa12",
@@ -300,48 +142,6 @@
    ],
    "likes": 2,
    "uses": 1374
-  },
-  {
-   "id": "fcaf3a5d2532428e96578a61aee13625",
-   "title": "ataturk",
-   "description": "A powerful and authoritative middle-aged male voice speaking Turkish with intense energy and a dramatic oratorical style. The audio features a vintage, distorted quality reminiscent of a public addres",
-   "languages": [
-    "tr"
-   ],
-   "tags": [
-    "male",
-    "old",
-    "entertainment",
-    "energetic",
-    "authoritative",
-    "dramatic",
-    "announcer",
-    "Turkish",
-    "Vintage"
-   ],
-   "likes": 26,
-   "uses": 6834
-  },
-  {
-   "id": "83f96f2589854c369e8006e9f241dc3d",
-   "title": "Polat alemdar ",
-   "description": "A deep and authoritative male voice with a mature, serious tone, suitable for dramatic narration and character roles. The delivery is measured and calm, carrying a sense of weight and importance.",
-   "languages": [
-    "tr"
-   ],
-   "tags": [
-    "male",
-    "middle-aged",
-    "character-voice",
-    "deep",
-    "serious",
-    "authoritative",
-    "calm",
-    "Turkish",
-    "cinematic"
-   ],
-   "likes": 23,
-   "uses": 7352
   }
  ],
  "files": {
@@ -354,37 +154,13 @@
   "c006808fee7148e5b7f8586f0a341ddf": {
    "fcec0fe2a9168584": "ornek.wav"
   },
-  "b9b93c3896624637aa0fbaa764ba9667": {
-   "fcec0fe2a9168584": "ornek.wav"
-  },
-  "2a31c6d66c1d495fbdc500e2555cd0bc": {
-   "fcec0fe2a9168584": "ornek.wav"
-  },
-  "0b22bb669eb04469a646680125aecfe2": {
-   "fcec0fe2a9168584": "ornek.wav"
-  },
   "818b100de4474dc88ed45920f61ff525": {
-   "fcec0fe2a9168584": "ornek.wav"
-  },
-  "10b6b838fc814260988f20c11aa41b98": {
-   "fcec0fe2a9168584": "ornek.wav"
-  },
-  "41144007da47461caa49cf2bd4e8c33b": {
-   "fcec0fe2a9168584": "ornek.wav"
-  },
-  "7404736693a14c02ada58bddc4705b18": {
    "fcec0fe2a9168584": "ornek.wav"
   },
   "a20088a563344e7590ece969c0b8fa12": {
    "fcec0fe2a9168584": "ornek.wav"
   },
   "907b3452f0354225b9b20cf410cfd4a8": {
-   "fcec0fe2a9168584": "ornek.wav"
-  },
-  "fcaf3a5d2532428e96578a61aee13625": {
-   "fcec0fe2a9168584": "ornek.wav"
-  },
-  "83f96f2589854c369e8006e9f241dc3d": {
    "fcec0fe2a9168584": "ornek.wav"
   }
  }

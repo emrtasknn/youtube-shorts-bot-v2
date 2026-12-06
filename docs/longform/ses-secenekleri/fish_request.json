@@ -3,13 +3,12 @@
  "model": "s2.1-pro-free",
  "voices": [
   "241fac3c0dd14046a1f31816d9cdcc6d",
-  "67890dc7af8b4d3a98e628bd5bd8a0e3"
+  "67890dc7af8b4d3a98e628bd5bd8a0e3",
+  "818b100de4474dc88ed45920f61ff525",
+  "a20088a563344e7590ece969c0b8fa12",
+  "907b3452f0354225b9b20cf410cfd4a8",
+  "c006808fee7148e5b7f8586f0a341ddf"
  ],
- "search": {
-  "language": "tr",
-  "limit": 14,
-  "sort_by": "score"
- },
  "lines": [
   {
    "id": "ornek",
