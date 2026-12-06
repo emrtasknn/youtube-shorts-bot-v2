@@ -8,9 +8,9 @@
   "stockholm": "~Stockholm 17th century engraving Suecia antiqua",
   "salvage": "~Vasa salvage 1961",
   "model": "~Vasa ship model 1:10 Vasa museum",
-  "hull": "~Vasamuseet Vasa ship hull museum hall",
   "hull2": "~Vasa ship Stockholm museum bow view",
-  "stern": "~Vasa akter stern carvings Vasamuseet",
-  "gunports": "~Vasa gunport lion head lid"
+  "hull": "~Regalskeppet Vasa styrbord",
+  "stern": "~Regalskeppet Vasa akter",
+  "gunports": "~Regalskeppet Vasa kanonportar"
  }
 }
