@@ -1,22 +1,4 @@
 {
- "hull": {
-  "file": "The history of Gustavus Vasa, king of Sweden (IA cu31924028569121).pdf",
-  "path": "img/hull.jpg",
-  "license": "Public domain",
-  "artist": "",
-  "date": "",
-  "page": "https://commons.wikimedia.org/wiki/File:The_history_of_Gustavus_Vasa,_king_of_Sweden_(IA_cu31924028569121).pdf",
-  "http": "200"
- },
- "stern": {
-  "file": "Bulletin - United States National Museum (IA bulletinunitedst1661937unit).pdf",
-  "path": "img/stern.jpg",
-  "license": "Public domain",
-  "artist": "United States National Museum\nSmithsonian Institution\nUnited States. Dept. of the Interior",
-  "date": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Bulletin_-_United_States_National_Museum_(IA_bulletinunitedst1661937unit).pdf",
-  "http": "200"
- },
  "lion": {
   "file": "Vasa - Galionsfigur Rekonstruktion.jpg",
   "path": "img/lion.jpg",
@@ -24,15 +6,6 @@
   "artist": "Wolfgang Sauber",
   "date": "2007-08-23",
   "page": "https://commons.wikimedia.org/wiki/File:Vasa_-_Galionsfigur_Rekonstruktion.jpg",
-  "http": "200"
- },
- "gunports": {
-  "file": "Catalogue of a collection of fine copper coins, rare gold coins, foreign silver, chiefly multiples of the crown, American coins. (10-12-1883) (IA catalogueofcolle00fros 34).pdf",
-  "path": "img/gunports.jpg",
-  "license": "Public domain",
-  "artist": "Frossard, Edward",
-  "date": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Catalogue_of_a_collection_of_fine_copper_coins,_rare_gold_coins,_foreign_silver,_chiefly_multiples_of_the_crown,_American_coins._(10-12-1883)_(IA_catalogueofcolle00fros_34).pdf",
   "http": "200"
  },
  "gundeck": {
