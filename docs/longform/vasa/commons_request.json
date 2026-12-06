@@ -1,0 +1,15 @@
+{
+ "out": "img",
+ "credits": "credits.json",
+ "files": {
+  "hull": "~Vasa ship Vasa Museum Stockholm full view",
+  "stern": "~Vasa stern ornaments Vasa museum",
+  "lion": "~Vasa figurehead lion",
+  "gunports": "~Vasa gun ports lion masks",
+  "gundeck": "~Vasa gundeck interior",
+  "king": "~Gustav II Adolf portrait painting",
+  "stockholm": "~Stockholm 17th century engraving Suecia antiqua",
+  "salvage": "~Vasa salvage 1961",
+  "model": "~Vasa ship model 1:10 Vasa museum"
+ }
+}

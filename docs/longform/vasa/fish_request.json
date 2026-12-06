@@ -1,0 +1,69 @@
+{
+ "out": "fish",
+ "model": "s2.1-pro-free",
+ "voices": [
+  "241fac3c0dd14046a1f31816d9cdcc6d"
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "text": "Bu gemi, dünyanın en güçlü savaş gemisi olacaktı. Yirmi dakika dayanabildi."
+  },
+  {
+   "id": "l02",
+   "text": "On Ağustos, bin altı yüz yirmi sekiz. İsveç Kralı'nın gururu Vasa, ilk seferine çıkıyor."
+  },
+  {
+   "id": "l03",
+   "text": "Altmış dört top. Yüzlerce oyma heykel. Ama bir sorun vardı."
+  },
+  {
+   "id": "l04",
+   "text": "Denize açılmadan önce otuz denizci, güvertede bir uçtan öbür uca koştu."
+  },
+  {
+   "id": "l05",
+   "text": "Gemi öyle sallandı ki, denemeyi yarıda kestiler."
+  },
+  {
+   "id": "l06",
+   "text": "Ama Kral, gemiyi bir an önce istiyordu."
+  },
+  {
+   "id": "l07",
+   "text": "Sen onun yerinde olsan, gemiyi yola çıkarır mıydın?"
+  },
+  {
+   "id": "l08",
+   "text": "Gemi yola çıktı. Bir buçuk kilometre bile gidemeden rüzgâr onu yatırdı; su, top kapaklarından doldu."
+  },
+  {
+   "id": "l09",
+   "text": "Yirmi dakika."
+  },
+  {
+   "id": "l10",
+   "text": "Kıyıda olduğunu düşün: Ülkenin gururu gözlerinin önünde batıyor. Otuz kadar kişi ölüyor."
+  },
+  {
+   "id": "l11",
+   "text": "Kimse cezalandırılmadı. Gemiyi yapan usta zaten ölmüştü."
+  },
+  {
+   "id": "l12",
+   "text": "Sence suçlu kimdi: ölmüş usta mı, ölçüleri veren Kral mı?"
+  },
+  {
+   "id": "l13",
+   "text": "Vasa, üç yüz otuz üç yıl dipte bekledi; az tuzlu suda ahşabı yiyen kurtlar yaşayamıyordu."
+  },
+  {
+   "id": "l14",
+   "text": "Bin dokuz yüz altmış birde, neredeyse sapasağlam çıkarıldı."
+  },
+  {
+   "id": "l15",
+   "text": "Bugün müzede duruyor; ama hâlâ hiçbir yere gidemiyor. Çünkü…"
+  }
+ ]
+}
