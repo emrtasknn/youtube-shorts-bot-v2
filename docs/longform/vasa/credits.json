@@ -61,5 +61,14 @@
   "date": "2018-01-22 12:41:43",
   "page": "https://commons.wikimedia.org/wiki/File:Regalskeppet_Vasa_baug_babord_(2).jpg",
   "http": "200"
+ },
+ "stern": {
+  "file": "Regalskeppet Vasa akter babord.jpg",
+  "path": "img/stern.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Peulle",
+  "date": "2018-01-22 12:16:34",
+  "page": "https://commons.wikimedia.org/wiki/File:Regalskeppet_Vasa_akter_babord.jpg",
+  "http": "200"
  }
 }
