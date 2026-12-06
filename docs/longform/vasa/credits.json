@@ -1,0 +1,83 @@
+{
+ "hull": {
+  "file": "The history of Gustavus Vasa, king of Sweden (IA cu31924028569121).pdf",
+  "path": "img/hull.jpg",
+  "license": "Public domain",
+  "artist": "",
+  "date": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_history_of_Gustavus_Vasa,_king_of_Sweden_(IA_cu31924028569121).pdf",
+  "http": "200"
+ },
+ "stern": {
+  "file": "Bulletin - United States National Museum (IA bulletinunitedst1661937unit).pdf",
+  "path": "img/stern.jpg",
+  "license": "Public domain",
+  "artist": "United States National Museum\nSmithsonian Institution\nUnited States. Dept. of the Interior",
+  "date": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Bulletin_-_United_States_National_Museum_(IA_bulletinunitedst1661937unit).pdf",
+  "http": "200"
+ },
+ "lion": {
+  "file": "Vasa - Galionsfigur Rekonstruktion.jpg",
+  "path": "img/lion.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Wolfgang Sauber",
+  "date": "2007-08-23",
+  "page": "https://commons.wikimedia.org/wiki/File:Vasa_-_Galionsfigur_Rekonstruktion.jpg",
+  "http": "200"
+ },
+ "gunports": {
+  "file": "Catalogue of a collection of fine copper coins, rare gold coins, foreign silver, chiefly multiples of the crown, American coins. (10-12-1883) (IA catalogueofcolle00fros 34).pdf",
+  "path": "img/gunports.jpg",
+  "license": "Public domain",
+  "artist": "Frossard, Edward",
+  "date": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Catalogue_of_a_collection_of_fine_copper_coins,_rare_gold_coins,_foreign_silver,_chiefly_multiples_of_the_crown,_American_coins._(10-12-1883)_(IA_catalogueofcolle00fros_34).pdf",
+  "http": "200"
+ },
+ "gundeck": {
+  "file": "Vasa-upper gundeck-3.jpg",
+  "path": "img/gundeck.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Peter Isotalo",
+  "date": "2009-12-16",
+  "page": "https://commons.wikimedia.org/wiki/File:Vasa-upper_gundeck-3.jpg",
+  "http": "200"
+ },
+ "king": {
+  "file": "Gustav II Adolf of Sweden.jpg",
+  "path": "img/king.jpg",
+  "license": "Public domain",
+  "artist": "Attributed to Jacob Hoefnagel",
+  "date": "19th centurydate QS:P571,+1850-00-00T00:",
+  "page": "https://commons.wikimedia.org/wiki/File:Gustav_II_Adolf_of_Sweden.jpg",
+  "http": "200"
+ },
+ "stockholm": {
+  "file": "Suecia 1-013 ; Stockholm från öster.jpg",
+  "path": "img/stockholm.jpg",
+  "license": "Public domain",
+  "artist": "Swidde, Willem, ca 1660-1697(Gravör)\n\nDahlbergh, Erik, 1625-1703(Medarbetare)",
+  "date": "Engraving printed 1693",
+  "page": "https://commons.wikimedia.org/wiki/File:Suecia_1-013_;_Stockholm_från_öster.jpg",
+  "http": "200"
+ },
+ "salvage": {
+  "file": "Vasa 14 maj 1961.jpg",
+  "path": "img/salvage.jpg",
+  "license": "Public domain",
+  "artist": "Press photo",
+  "date": "1961-05-14",
+  "page": "https://commons.wikimedia.org/wiki/File:Vasa_14_maj_1961.jpg",
+  "http": "200"
+ },
+ "model": {
+  "file": "Vasa ship model by Hanay (1).jpg",
+  "path": "img/model.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Hanay",
+  "date": "2017-11-06 12:10:02",
+  "page": "https://commons.wikimedia.org/wiki/File:Vasa_ship_model_by_Hanay_(1).jpg",
+  "http": "200"
+ }
+}
