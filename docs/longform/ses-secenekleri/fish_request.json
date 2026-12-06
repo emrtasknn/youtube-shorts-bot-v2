@@ -1,0 +1,19 @@
+{
+ "out": "fish",
+ "model": "s2.1-pro-free",
+ "voices": [
+  "241fac3c0dd14046a1f31816d9cdcc6d",
+  "67890dc7af8b4d3a98e628bd5bd8a0e3"
+ ],
+ "search": {
+  "language": "tr",
+  "limit": 14,
+  "sort_by": "score"
+ },
+ "lines": [
+  {
+   "id": "ornek",
+   "text": "On Ağustos, bin altı yüz yirmi sekiz. İsveç Kralı'nın gururu Vasa, ilk seferine çıkıyor. Sence suçlu kimdi: ölmüş usta mı, ölçüleri veren Kral mı?"
+  }
+ ]
+}
