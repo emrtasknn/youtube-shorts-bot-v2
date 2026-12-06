@@ -4,7 +4,10 @@
 Sence suçlu kimdi: ölmüş usta mı, ölçüleri veren Kral mı?" — telaffuz puanı whisper ile ölçüldü
 (baştaki "On Ağustos"u whisper bazı kayıtlarda hiç yazmadı; puanlar karşılaştırma içindir).
 
-## Hemen kullanılabilir (deneme dosyası: ses_karsilastirma.mp3, sıra = çan sayısı)
+## Onaylı ses havuzu — 7 sesin hepsi alternatif olarak onaylandı (kayıt: `docs/voices.json`)
+
+Deneme dosyası: ses_karsilastirma.mp3 (sıra = çan sayısı).
+
 | # | Ses | Tür | Telaffuz | Not |
 |---|---|---|---|---|
 | 1 | TÜRKÇE ERKEK SES | Fish, erkek, olgun | %89 | Şu an kullandığımız; tok, sakin |

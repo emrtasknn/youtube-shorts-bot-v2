@@ -1,0 +1,19 @@
+{
+  "_note": "Bir Garip Tarih için onaylı anlatıcı ses havuzu (kullanıcı 7 sesin hepsini onayladı). Varsayılan: 1. Fish sesleri GitHub 'fish-tts' iş akışıyla üretilir (fish_request.json 'voices'), Studio'da tts=files + audio_dir ile okunur.",
+  "default": "turkce-erkek",
+  "voices": [
+    {"key": "turkce-erkek",  "no": 1, "name": "TÜRKÇE ERKEK SES", "engine": "fish", "reference_id": "241fac3c0dd14046a1f31816d9cdcc6d", "kind": "erkek, olgun",     "note": "tok, sakin; şimdiye kadarki varsayılan"},
+    {"key": "erkek-ses",     "no": 2, "name": "ERKEK SES",        "engine": "fish", "reference_id": "818b100de4474dc88ed45920f61ff525", "kind": "erkek, orta yaş",  "note": "derin anlatıcı; 'Vasa'yı 'vaza' okudu, özel isimleri kontrol et"},
+    {"key": "turkce5",       "no": 3, "name": "TURKCE5",          "engine": "fish", "reference_id": "67890dc7af8b4d3a98e628bd5bd8a0e3", "kind": "erkek",            "note": "yumuşak; 'Ağustos'u yutabiliyor"},
+    {"key": "haji",          "no": 4, "name": "haji",             "engine": "fish", "reference_id": "907b3452f0354225b9b20cf410cfd4a8", "kind": "erkek, olgun",     "note": "sakin; 'Ağustos'u yutabiliyor"},
+    {"key": "hayvansever",   "no": 5, "name": "Hayvansever Ses",  "engine": "fish", "reference_id": "a20088a563344e7590ece969c0b8fa12", "kind": "erkek, genç",      "note": "net belgesel/sunucu tonu; telaffuz %96"},
+    {"key": "aylin",         "no": 6, "name": "Aylin",            "engine": "fish", "reference_id": "c006808fee7148e5b7f8586f0a341ddf", "kind": "kadın",            "note": "en temiz telaffuz (%100); ikinci anlatıcı / kadın karakter için"},
+    {"key": "ema",           "no": 7, "name": "EMA Lightning",    "engine": "ema",  "ema_speed": 0.95,                                  "kind": "erkek, yerel",     "note": "ücretsiz, hızlı, internet gerekmez; duygu az"}
+  ],
+  "studio_voices_examples": {
+    "fish": "{\"fish\":{\"tts\":\"files\",\"audio_dir\":\"docs/longform/<slug>/fish\",\"reference_id\":\"<reference_id>\"}}",
+    "ema": "{\"ema\":{\"tts\":\"ema\",\"ema_speed\":0.95}}",
+    "iki_anlatici": "{\"anlatici\":{\"tts\":\"files\",\"audio_dir\":\"docs/longform/<slug>/fish\",\"reference_id\":\"818b100de4474dc88ed45920f61ff525\"},\"kadin\":{\"tts\":\"files\",\"audio_dir\":\"docs/longform/<slug>/fish\",\"reference_id\":\"c006808fee7148e5b7f8586f0a341ddf\"}}"
+  },
+  "forbidden": "Gerçek kişi / dizi karakteri ses klonları (siyasetçiler, Atatürk, dizi karakterleri, gerçek isimli sesler) asla kullanılmaz."
+}
