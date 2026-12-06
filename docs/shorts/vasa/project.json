@@ -78,8 +78,8 @@
    "voice": "fish"
   },
   {
-   "narration": "Ve gemi yola çıktı. Bir buçuk kilometre bile gidemeden rüzgâr onu yatırdı; su, top kapaklarından doldu.",
-   "caption": "Ve gemi yola çıktı. 1,5 kilometre bile gidemeden rüzgâr onu yatırdı; su, top kapaklarından doldu.",
+   "narration": "Ve Vasa yola çıktı. Bir buçuk kilometre bile gidemeden rüzgâr onu yatırdı; su, top kapaklarından doldu.",
+   "caption": "Ve Vasa yola çıktı. 1,5 kilometre bile gidemeden rüzgâr onu yatırdı; su, top kapaklarından doldu.",
    "visual": 7,
    "kicker": "",
    "card": "",
@@ -87,8 +87,8 @@
    "voice": "fish"
   },
   {
-   "narration": "Sadece yirmi dakika.",
-   "caption": "Sadece 20 dakika.",
+   "narration": "Hepsi, yirmi dakika sürdü.",
+   "caption": "Hepsi, 20 dakika sürdü.",
    "visual": 13,
    "kicker": "",
    "card": "20 DAKİKA",
@@ -123,8 +123,8 @@
    "voice": "fish"
   },
   {
-   "narration": "Vasa, üç yüz otuz üç yıl dipte bekledi; Baltık'ın az tuzlu sularında, tahtayı yiyen kurtlar yaşayamıyordu.",
-   "caption": "Vasa, 333 yıl dipte bekledi; Baltık'ın az tuzlu sularında, tahtayı yiyen kurtlar yaşayamıyordu.",
+   "narration": "Vasa, üç yüz otuz üç yıl denizin dibinde bekledi; Baltık'ın az tuzlu sularında, tahtayı yiyen kurtlar yaşayamıyordu.",
+   "caption": "Vasa, 333 yıl denizin dibinde bekledi; Baltık'ın az tuzlu sularında, tahtayı yiyen kurtlar yaşayamıyordu.",
    "visual": 11,
    "kicker": "",
    "card": "",
