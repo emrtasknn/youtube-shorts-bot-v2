@@ -52,5 +52,14 @@
   "date": "2017-11-06 12:10:02",
   "page": "https://commons.wikimedia.org/wiki/File:Vasa_ship_model_by_Hanay_(1).jpg",
   "http": "200"
+ },
+ "hull2": {
+  "file": "Regalskeppet Vasa baug babord (2).jpg",
+  "path": "img/hull2.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Peulle",
+  "date": "2018-01-22 12:41:43",
+  "page": "https://commons.wikimedia.org/wiki/File:Regalskeppet_Vasa_baug_babord_(2).jpg",
+  "http": "200"
  }
 }
