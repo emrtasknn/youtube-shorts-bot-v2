@@ -10,14 +10,14 @@
   "shorts"
  ],
  "thumbnail_text": "20 DAKİKA",
- "thumbnail_visual": 0,
+ "thumbnail_visual": 13,
  "status": "rendering",
  "loop": true,
  "lines": [
   {
    "narration": "Bu gemi, dünyanın en güçlü savaş gemisi olacaktı. Yirmi dakika dayanabildi.",
    "caption": "Bu gemi, dünyanın en güçlü savaş gemisi olacaktı. 20 dakika dayanabildi.",
-   "visual": 0,
+   "visual": 13,
    "kicker": "",
    "card": "",
    "era": "old",
@@ -35,7 +35,7 @@
   {
    "narration": "Altmış dört top. Yüzlerce oyma heykel. Ama bir sorun vardı.",
    "caption": "64 top. Yüzlerce oyma heykel. Ama bir sorun vardı.",
-   "visual": 2,
+   "visual": 0,
    "kicker": "",
    "card": "",
    "era": "old",
@@ -89,7 +89,7 @@
   {
    "narration": "Yirmi dakika.",
    "caption": "20 dakika.",
-   "visual": 0,
+   "visual": 13,
    "kicker": "",
    "card": "20 DAKİKA",
    "era": "old",
@@ -143,7 +143,7 @@
   {
    "narration": "Bugün müzede duruyor; ama hâlâ hiçbir yere gidemiyor. Çünkü…",
    "caption": "",
-   "visual": 0,
+   "visual": 13,
    "kicker": "",
    "card": "",
    "era": "old",
@@ -240,6 +240,13 @@
    "source": "file:/home/user/youtube-shorts-bot-v2/docs/longform/vasa/img/salvage.jpg",
    "focus_x": 0.45,
    "focus_y": 0.5,
+   "graphic": false
+  },
+  {
+   "description": "Vasa'nın kıçı, Vasa Müzesi",
+   "source": "file:/home/user/youtube-shorts-bot-v2/docs/longform/vasa/img/ship_v.jpg",
+   "focus_x": 0.5,
+   "focus_y": 0.4,
    "graphic": false
   }
  ]

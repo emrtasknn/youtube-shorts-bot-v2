@@ -121,7 +121,7 @@ def inquiry() -> Image.Image:
     img = Image.fromarray((np.clip(base, 0, 1) * 255).astype(np.uint8))
     d = ImageDraw.Draw(img)
     fm = font(56, MONO)
-    y = 560
+    y = 330
     for line in (
         "SORUŞTURMA — 1628",
         "",
@@ -137,7 +137,7 @@ def inquiry() -> Image.Image:
     sd.rectangle((10, 10, 690, 250), outline=RED + (255,), width=14)
     sd.text((350, 130), "CEZA YOK", font=font(130), fill=RED + (255,), anchor="mm")
     st = st.rotate(-9, expand=True, resample=Image.Resampling.BICUBIC)
-    img.paste(st, (W // 2 - st.width // 2, 1180), st)
+    img.paste(st, (W // 2 - st.width // 2, 900), st)
     return img
 
 
