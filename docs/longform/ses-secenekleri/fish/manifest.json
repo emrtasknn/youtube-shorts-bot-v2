@@ -2,146 +2,28 @@
  "model": "s2.1-pro-free",
  "voices": [
   {
-   "id": "c006808fee7148e5b7f8586f0a341ddf",
-   "title": "Aylin",
-   "description": "A Turkish woman's voice, in her mid-forties. Clear, professional, gentle. A dedicated primary school teacher from Ankara who loves classical music. Best suited to lessons, tutoring and explainer conte",
-   "languages": [
-    "tr"
-   ],
-   "tags": [
-    "female",
-    "middle-aged",
-    "educational",
-    "teacher",
-    "turkish",
-    "tr-tr",
-    "clear",
-    "professional",
-    "gentle",
-    "voice-factory"
-   ],
-   "likes": 3,
-   "uses": 6160
-  },
-  {
    "id": "241fac3c0dd14046a1f31816d9cdcc6d",
-   "title": "TÜRKÇE ERKEK SES",
-   "description": "Açık ve akıcı Türkçesiyle bu erkek sesi, bilgilendirici ve detaylı anlatımlar için idealdir.",
-   "languages": [
-    "tr"
-   ],
-   "tags": [
-    "male",
-    "old",
-    "narration",
-    "educational",
-    "medium",
-    "clear",
-    "crisp",
-    "measured",
-    "professional",
-    "authoritative",
-    "narrative",
-    "storytelling",
-    "calm",
-    "confident"
-   ],
-   "likes": 27,
-   "uses": 11050
+   "title": ""
   },
   {
    "id": "67890dc7af8b4d3a98e628bd5bd8a0e3",
-   "title": "TURKCE5",
-   "description": "A middle-aged male voice with a calm and professional tone, speaking Turkish. He has a measured pace and a clear, smooth delivery suitable for narration and informative content.",
-   "languages": [
-    "tr"
-   ],
-   "tags": [
-    "male",
-    "middle-aged",
-    "narration",
-    "professional",
-    "calm",
-    "smooth",
-    "clear",
-    "measured",
-    "Turkish"
-   ],
-   "likes": 11,
-   "uses": 6648
+   "title": ""
   },
   {
    "id": "818b100de4474dc88ed45920f61ff525",
-   "title": "ERKEK SES",
-   "description": "Bu ses, sakin ve ölçülü tonuyla hikaye anlatımı ve resmi metinler için uygundur. Derin ve net ifadesiyle dikkat çeker.",
-   "languages": [
-    "tr"
-   ],
-   "tags": [
-    "male",
-    "middle-aged",
-    "narration",
-    "educational",
-    "deep",
-    "calm",
-    "measured",
-    "professional",
-    "authoritative",
-    "clear",
-    "smooth",
-    "storytelling",
-    "neutral-tone"
-   ],
-   "likes": 15,
-   "uses": 7183
+   "title": ""
   },
   {
    "id": "a20088a563344e7590ece969c0b8fa12",
-   "title": "Hayvansever Ses",
-   "description": "Evcil hayvan bakımı ve davranışları hakkında bilgiler sunan, genç ve sakin bir erkek sesi.",
-   "languages": [
-    "tr"
-   ],
-   "tags": [
-    "male",
-    "young",
-    "educational",
-    "narration",
-    "social-media",
-    "calm",
-    "measured",
-    "clear",
-    "crisp",
-    "friendly",
-    "professional",
-    "neutral-tone",
-    "storytelling",
-    "narrative",
-    "host"
-   ],
-   "likes": 4,
-   "uses": 3225
+   "title": ""
   },
   {
    "id": "907b3452f0354225b9b20cf410cfd4a8",
-   "title": "haji",
-   "description": "A middle-aged male voice with a calm, professional, and measured tone, suitable for narration and storytelling. The voice is clear and smooth, delivering content in Turkish.",
-   "languages": [
-    "tr"
-   ],
-   "tags": [
-    "male",
-    "old",
-    "narration",
-    "calm",
-    "professional",
-    "measured",
-    "smooth",
-    "clear",
-    "Turkish"
-   ],
-   "likes": 2,
-   "uses": 1374
+   "title": ""
+  },
+  {
+   "id": "c006808fee7148e5b7f8586f0a341ddf",
+   "title": ""
   }
  ],
  "files": {
@@ -151,9 +33,6 @@
   "67890dc7af8b4d3a98e628bd5bd8a0e3": {
    "fcec0fe2a9168584": "ornek.wav"
   },
-  "c006808fee7148e5b7f8586f0a341ddf": {
-   "fcec0fe2a9168584": "ornek.wav"
-  },
   "818b100de4474dc88ed45920f61ff525": {
    "fcec0fe2a9168584": "ornek.wav"
   },
@@ -161,6 +40,9 @@
    "fcec0fe2a9168584": "ornek.wav"
   },
   "907b3452f0354225b9b20cf410cfd4a8": {
+   "fcec0fe2a9168584": "ornek.wav"
+  },
+  "c006808fee7148e5b7f8586f0a341ddf": {
    "fcec0fe2a9168584": "ornek.wav"
   }
  }
