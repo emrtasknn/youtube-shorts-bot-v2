@@ -24,8 +24,8 @@
    "voice": "fish"
   },
   {
-   "narration": "On Ağustos, bin altı yüz yirmi sekiz. İsveç Kralı'nın gururu Vasa, ilk seferine çıkıyor.",
-   "caption": "10 Ağustos 1628. İsveç Kralı'nın gururu Vasa, ilk seferine çıkıyor.",
+   "narration": "Bin altı yüz yirmi sekiz yazı. İsveç Kralı'nın gururu Vasa, ilk seferine çıkıyor.",
+   "caption": "1628 yazı. İsveç Kralı'nın gururu Vasa, ilk seferine çıkıyor.",
    "visual": 1,
    "kicker": "10 AĞUSTOS 1628",
    "card": "",
@@ -51,7 +51,7 @@
    "voice": "fish"
   },
   {
-   "narration": "Gemi öyle sallandı ki, denemeyi yarıda kestiler.",
+   "narration": "Gemi o kadar sallandı ki, denemeyi yarıda kestiler.",
    "caption": "",
    "visual": 4,
    "kicker": "",
@@ -78,8 +78,8 @@
    "voice": "fish"
   },
   {
-   "narration": "Gemi yola çıktı. Bir buçuk kilometre bile gidemeden rüzgâr onu yatırdı; su, top kapaklarından doldu.",
-   "caption": "Gemi yola çıktı. 1,5 kilometre bile gidemeden rüzgâr onu yatırdı; su, top kapaklarından doldu.",
+   "narration": "Ve gemi yola çıktı. Bir buçuk kilometre bile gidemeden rüzgâr onu yatırdı; su, top kapaklarından doldu.",
+   "caption": "Ve gemi yola çıktı. 1,5 kilometre bile gidemeden rüzgâr onu yatırdı; su, top kapaklarından doldu.",
    "visual": 7,
    "kicker": "",
    "card": "",
@@ -87,8 +87,8 @@
    "voice": "fish"
   },
   {
-   "narration": "Yirmi dakika.",
-   "caption": "20 dakika.",
+   "narration": "Sadece yirmi dakika.",
+   "caption": "Sadece 20 dakika.",
    "visual": 13,
    "kicker": "",
    "card": "20 DAKİKA",
@@ -123,8 +123,8 @@
    "voice": "fish"
   },
   {
-   "narration": "Vasa, üç yüz otuz üç yıl dipte bekledi; az tuzlu suda ahşabı yiyen kurtlar yaşayamıyordu.",
-   "caption": "Vasa, 333 yıl dipte bekledi; az tuzlu suda ahşabı yiyen kurtlar yaşayamıyordu.",
+   "narration": "Vasa, üç yüz otuz üç yıl dipte bekledi; Baltık'ın az tuzlu sularında, tahtayı yiyen kurtlar yaşayamıyordu.",
+   "caption": "Vasa, 333 yıl dipte bekledi; Baltık'ın az tuzlu sularında, tahtayı yiyen kurtlar yaşayamıyordu.",
    "visual": 11,
    "kicker": "",
    "card": "",
