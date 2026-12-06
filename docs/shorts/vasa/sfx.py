@@ -53,16 +53,24 @@ def norm(x, peak=1.0):
 
 # ---------------------------------------------------------------- effects
 def creak(sec=1.6):
-    """Wood under strain: a stick-slip pulse train through a drifting resonance."""
+    """A hull groaning under strain: a low, slowly bending tone with soft wood ticks.
+
+    (The earlier stick-slip pulse train sat at ~20 Hz and read as a buzz/rattle.)
+    """
     n = int(sec * SR)
-    rate = 18 + 10 * np.sin(np.linspace(0, 3, n))
-    phase = np.cumsum(rate / SR)
-    pulses = (np.diff(np.floor(phase), prepend=0) > 0).astype(float)
-    pulses *= rng.uniform(0.5, 1, n)
-    out = np.zeros(n)
-    for f in (180, 320, 540):
-        out += bp(pulses, f * 0.9, f * 1.1, 2)
-    return norm(out * env(n, 0.15, 0.4))
+    tt = t(sec)
+    f0 = 72 - 14 * np.sin(np.pi * tt / sec) + 2.5 * np.sin(2 * np.pi * 0.7 * tt)
+    ph = 2 * np.pi * np.cumsum(f0) / SR
+    tone = sum(np.sin(k * ph) / k**1.3 for k in range(1, 9))
+    tone = lp(tone, 700, 4) * (0.6 + 0.4 * np.sin(np.pi * tt / sec))
+    breath = bp(rng.standard_normal(n), 150, 900, 2) * 0.25
+    ticks_ = np.zeros(n)
+    for at in np.sort(rng.uniform(0.2, sec - 0.2, 4)):  # a few sparse wood ticks, not a buzz
+        m = int(0.08 * SR)
+        tk = bp(rng.standard_normal(m), 700, 2500) * np.exp(-t(0.08) * 60)
+        i = int(at * SR)
+        ticks_[i : i + m] += tk * rng.uniform(0.4, 0.8)
+    return norm((tone + breath + ticks_) * env(n, 0.35, 0.5))
 
 
 def waves(sec):
@@ -179,10 +187,15 @@ def stamp():
 
 
 def riser(sec=1.6):
-    tt = t(sec)
-    f = 220 * (2 ** (tt / sec * 1.5))
-    s = np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.3 * np.sin(4 * np.pi * np.cumsum(f) / SR)
-    return norm(s * (tt / sec) ** 2 * env(len(tt), 0.05, 0.08))
+    """A noise swell (reverse-wind feel) instead of a synthetic sine sweep."""
+    n = int(sec * SR)
+    x = rng.standard_normal(n)
+    out = np.zeros(n)
+    seg = 2048
+    for i in range(0, n, seg):
+        c = 400 + 3200 * (i / n) ** 1.5
+        out[i : i + seg] = bp(x[i : i + seg], c * 0.7, c * 1.3, 2)
+    return norm(out * (np.linspace(0, 1, n) ** 2.2) * env(n, 0.02, 0.06))
 
 
 def bubbles(sec):
@@ -240,7 +253,6 @@ def main(workdir: Path) -> None:
         put(s[2] + 0.15 + k * 0.85, knock(), 0.20)
     put(s[3], footsteps(dur(3)), 0.16)  # 30 sailors running
     put(s[4], creak(dur(4)), 0.18)
-    put(s[4] + 0.3, chain(1.2), 0.07)
     put(s[5] + 0.05, drum(), 0.30)  # the king
     put(s[6], ticks(dur(6)), 0.14)  # "sen olsan?"
     put(s[7] + 0.2, whoosh(1.6), 0.16)
