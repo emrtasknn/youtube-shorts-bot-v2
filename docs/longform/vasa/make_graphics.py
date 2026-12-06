@@ -33,7 +33,10 @@ def font(size: int, path: str = BOLD) -> ImageFont.FreeTypeFont:
 
 def grain(img: Image.Image, amt: float = 3.0) -> Image.Image:
     rng = np.random.default_rng(5)
-    a = np.asarray(img).astype(np.float32) + rng.standard_normal((img.height, img.width))[..., None] * amt
+    a = (
+        np.asarray(img).astype(np.float32)
+        + rng.standard_normal((img.height, img.width))[..., None] * amt
+    )
     return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
 
 
@@ -49,7 +52,16 @@ def stability(tilt: float, runners_side: float) -> Image.Image:
     d = ImageDraw.Draw(img)
     wl = 1150  # waterline
     c = (W / 2, wl - 40)
-    hull = [(330, 560), (750, 560), (760, 800), (720, 1050), (640, 1230), (440, 1230), (360, 1050), (320, 800)]
+    hull = [
+        (330, 560),
+        (750, 560),
+        (760, 800),
+        (720, 1050),
+        (640, 1230),
+        (440, 1230),
+        (360, 1050),
+        (320, 800),
+    ]
     hull = [rot(p, c, tilt) for p in hull]
     d.polygon(hull, fill=WOOD, outline=WOOD_D)
     for y in (700, 860):  # the two gun decks
@@ -76,7 +88,13 @@ def stability(tilt: float, runners_side: float) -> Image.Image:
     d = ImageDraw.Draw(img)
     d.text((W / 2, 200), "STABİLİTE TESTİ", font=font(70), fill=WHITE, anchor="mm")
     d.text((W / 2, 1600), "30 DENİZCİ", font=font(120), fill=YELLOW, anchor="mm")
-    d.text((W / 2, 1720), f"eğim ≈ {abs(tilt):.0f}°" if tilt else "bir uçtan öbür uca", font=font(54, MED), fill=WHITE, anchor="mm")
+    d.text(
+        (W / 2, 1720),
+        f"eğim ≈ {abs(tilt):.0f}°" if tilt else "bir uçtan öbür uca",
+        font=font(54, MED),
+        fill=WHITE,
+        anchor="mm",
+    )
     return grain(img)
 
 
@@ -104,7 +122,14 @@ def inquiry() -> Image.Image:
     d = ImageDraw.Draw(img)
     fm = font(56, MONO)
     y = 560
-    for line in ("SORUŞTURMA — 1628", "", "Gemi: Vasa", "Kayıp: ~30 kişi", "Usta: ölü (1627)", "Suçlu: —"):
+    for line in (
+        "SORUŞTURMA — 1628",
+        "",
+        "Gemi: Vasa",
+        "Kayıp: ~30 kişi",
+        "Usta: ölü (1627)",
+        "Suçlu: —",
+    ):
         d.text((150, y), line, font=fm, fill=(30, 28, 26))
         y += 90
     st = Image.new("RGBA", (700, 260), (0, 0, 0, 0))
@@ -122,8 +147,12 @@ def baltic(geo: Path) -> Image.Image:
 
     def laea(lon, lat):
         lo, la, l0, a0 = map(math.radians, (lon, lat, lon0, lat0))
-        k = math.sqrt(2 / (1 + math.sin(a0) * math.sin(la) + math.cos(a0) * math.cos(la) * math.cos(lo - l0)))
-        return k * math.cos(la) * math.sin(lo - l0), k * (math.cos(a0) * math.sin(la) - math.sin(a0) * math.cos(la) * math.cos(lo - l0))
+        k = math.sqrt(
+            2 / (1 + math.sin(a0) * math.sin(la) + math.cos(a0) * math.cos(la) * math.cos(lo - l0))
+        )
+        return k * math.cos(la) * math.sin(lo - l0), k * (
+            math.cos(a0) * math.sin(la) - math.sin(a0) * math.cos(la) * math.cos(lo - l0)
+        )
 
     cs = [laea(lo, la) for lo in np.linspace(bbox[0], bbox[2], 20) for la in (bbox[1], bbox[3])]
     xs, ys = [c[0] for c in cs], [c[1] for c in cs]
@@ -142,16 +171,24 @@ def baltic(geo: Path) -> Image.Image:
         fill = (70, 64, 56) if f["properties"].get("ADM0_A3") == "SWE" else (46, 44, 41)
         for poly in polys:
             ring = poly[0]
-            if max(p[0] for p in ring) < 0 or min(p[0] for p in ring) > 40 or max(p[1] for p in ring) < 48:
+            if (
+                max(p[0] for p in ring) < 0
+                or min(p[0] for p in ring) > 40
+                or max(p[1] for p in ring) < 48
+            ):
                 continue
             d.polygon([proj(p[0], p[1]) for p in ring], fill=fill, outline=(80, 76, 70))
     x, y = proj(18.07, 59.33)
     d.ellipse((x - 18, y - 18, x + 18, y + 18), fill=YELLOW, outline=(10, 10, 10), width=4)
     d.text((x - 30, y), "STOCKHOLM", font=font(40), fill=YELLOW, anchor="rm")
-    d.text((W / 2, 1180), "BALTIK DENİZİ · az tuzlu su", font=font(44, MED), fill=WHITE, anchor="mm")
+    d.text(
+        (W / 2, 1180), "BALTIK DENİZİ · az tuzlu su", font=font(44, MED), fill=WHITE, anchor="mm"
+    )
     fade = Image.new("L", (W, H), 0)
     ImageDraw.Draw(fade).rectangle((0, 150, W, 1250), fill=255)
-    img = Image.composite(img, Image.new("RGB", (W, H), BG), fade.filter(ImageFilter.GaussianBlur(50)))
+    img = Image.composite(
+        img, Image.new("RGB", (W, H), BG), fade.filter(ImageFilter.GaussianBlur(50))
+    )
     d = ImageDraw.Draw(img)
     d.text((W / 2, 1620), "333 YIL", font=font(190), fill=YELLOW, anchor="mm")
     d.text((W / 2, 1760), "1628 – 1961", font=font(56, MED), fill=WHITE, anchor="mm")
@@ -171,7 +208,15 @@ def king_frames() -> None:
     arr = np.asarray(kk).astype(np.float32) * np.array([1.0, 0.92, 0.78]) * 0.75
     img = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8))
     d = ImageDraw.Draw(img)
-    d.text((W / 2, 1620), "SEN OLSAN?", font=font(150), fill=YELLOW, anchor="mm", stroke_width=10, stroke_fill=(0, 0, 0))
+    d.text(
+        (W / 2, 1620),
+        "SEN OLSAN?",
+        font=font(150),
+        fill=YELLOW,
+        anchor="mm",
+        stroke_width=10,
+        stroke_fill=(0, 0, 0),
+    )
     img.save(HERE / "img" / "sen_olsan.png")
     # master / king split
     img = Image.new("RGB", (W, H), BG)
@@ -182,8 +227,24 @@ def king_frames() -> None:
     d.rectangle((W // 2 - 4, 0, W // 2 + 4, H), fill=YELLOW)
     d.text((W // 4, 760), "?", font=font(420), fill=(60, 60, 60), anchor="mm")
     for x, a, b in ((W // 4, "ÖLMÜŞ", "USTA"), (3 * W // 4, "ÖLÇÜLERİ VEREN", "KRAL")):
-        d.text((x, 1560), a, font=font(46), fill=WHITE, anchor="mm", stroke_width=6, stroke_fill=(0, 0, 0))
-        d.text((x, 1650), b, font=font(110), fill=YELLOW, anchor="mm", stroke_width=8, stroke_fill=(0, 0, 0))
+        d.text(
+            (x, 1560),
+            a,
+            font=font(46),
+            fill=WHITE,
+            anchor="mm",
+            stroke_width=6,
+            stroke_fill=(0, 0, 0),
+        )
+        d.text(
+            (x, 1650),
+            b,
+            font=font(110),
+            fill=YELLOW,
+            anchor="mm",
+            stroke_width=8,
+            stroke_fill=(0, 0, 0),
+        )
     grain(img).save(HERE / "img" / "usta_kral.png")
 
 
