@@ -1,6 +1,6 @@
 # Shorts: Vasa — 20 dakikada batan savaş gemisi
 
-**Süre:** ~45–50 sn · **Döngü:** son cümle hook'a bağlanır · **Ses:** onaya bağlı (aşağıda not)
+**Süre:** ~45–50 sn · **Döngü:** son cümle hook'a bağlanır · **Ses:** Fish "TÜRKÇE ERKEK SES" (doğal, tok)
 
 ## Hook seçenekleri
 1. **"Bu gemi, dünyanın en güçlü savaş gemilerinden biri olacaktı. Sadece yirmi dakika dayanabildi."** ← önerilen
@@ -8,27 +8,26 @@
 3. "Otuz denizci güvertede koştu ve gemi neredeyse devrildi. Kral yine de 'yola çıksın' dedi."
 4. "333 yıl denizin dibinde kaldı ve neredeyse hiç çürümedi."
 
-## Metin
+## Metin (revize: izleyiciye soru soran sürüm)
 | # | Anlatım | Görsel | Ses efekti |
 |---|---|---|---|
-| 1 | Bu gemi, dünyanın en güçlü savaş gemilerinden biri olacaktı. Sadece yirmi dakika dayanabildi. | Vasa'nın müzedeki gerçek gövdesi, alttan yukarı | Derin ahşap gıcırtısı |
-| 2 | On Ağustos, bin altı yüz yirmi sekiz. Stockholm limanında kalabalık, İsveç Kralı'nın gururu Vasa'yı uğurluyor. | 17. yy Stockholm gravürü / harita, kicker "10 AĞUSTOS 1628" | Liman ambiyansı: dalga + uğultu |
-| 3 | Altmış dört top. İki top güvertesi. Kıçında yüzlerce oyma heykel. | Top güvertesi ve kıç süslemeleri (müze fotoğrafları), hızlı kesmeler | Her kelimede ahşap "tok" vuruşu |
-| 4 | Ama kimsenin yüksek sesle söyleyemediği bir sorun vardı. | Kıç süslemelerinde yakın plan, ağır | Ambiyans kesilir, kısa sessizlik |
-| 5 | Denize açılmadan önce otuz denizci, güvertede bir uçtan öbür uca koşturuldu. | Çizim: gemi kesiti, güvertede koşan 30 nokta | Koşan ayak sesleri |
-| 6 | Gemi o kadar sallandı ki, üçüncü turdan sonra denemeyi durdurdular. | Çizim: gemi giderek daha çok yatıyor | Gıcırtı + metal zincir sesi |
-| 7 | Ve gemi, yine de yola çıktı. | Vasa'nın pruvası / aslan figürü | Tek çan sesi |
-| 8 | Bir buçuk kilometre bile gidemeden, bir rüzgâr gemiyi yana yatırdı. | Çizim/harita: liman haritasında rota, sayaç "~1.300 m" | Rüzgâr hamlesi (whoosh) |
-| 9 | Su, açık top kapaklarından içeri doldu. | Top kapakları yakın plan | Su hücumu, köpürme |
-| 10 | Yirmi dakika. | **Kart: 20 DAKİKA** | Derin gümbürtü |
-| 11 | Vasa battı. Yaklaşık otuz kişi hayatını kaybetti. | Karanlık, su altı tonu | Su altı boğuk uğultu |
-| 12 | Soruşturma açıldı ama kimse cezalandırılmadı. Gemiyi yapan usta bir yıl önce ölmüştü; ustalar, gemiyi Kral'ın verdiği ölçülere göre yaptıklarını söyledi. | Kral Gustav II Adolf portresi (kamu malı tablo) | Daktilo/kalem değil: mühür vuruşu |
-| 13 | Ve Vasa, üç yüz otuz üç yıl boyunca dipte bekledi. | Kart/sayaç: 1628 → 1961 hızla akar | Su altı drone + sayaç tıkırtısı |
-| 14 | Baltık'ın az tuzlu sularında, ahşabı yiyen kurtlar yaşayamıyordu. | Baltık haritası, Stockholm işaretli | Kabarcıklar |
-| 15 | Yirmi dört Nisan, bin dokuz yüz altmış bir. Gemi, neredeyse sapasağlam yüzeye çıkarıldı. | 1961 kurtarma fotoğrafı (varsa) / müzedeki gövde | Su yüzeyini yaran sıçrama |
-| 16 | Bugün bir müzede duruyor; ama hâlâ hiçbir yere gidemiyor. Çünkü… | Müzedeki tam gövde, geri çekilen kadraj → başa döngü | Gıcırtı (açılıştaki ses, döngüyü bağlar) |
+| 1 | Bu gemi, dünyanın en güçlü savaş gemisi olacaktı. Yirmi dakika dayanabildi. | Müzedeki gerçek gövde, alttan yukarı | Derin ahşap gıcırtısı |
+| 2 | On Ağustos, bin altı yüz yirmi sekiz. İsveç Kralı'nın gururu Vasa, ilk seferine çıkıyor. | 17. yy Stockholm gravürü · kicker "10 AĞUSTOS 1628" | Liman: dalga + kalabalık uğultusu |
+| 3 | Altmış dört top. Yüzlerce oyma heykel. Ama bir sorun vardı. | Top kapakları, kıç süslemeleri (hızlı kesmeler) | Ahşap vuruşları → ani sessizlik |
+| 4 | Denize açılmadan önce otuz denizci, güvertede bir uçtan öbür uca koştu. | Çizim: gemi kesiti, koşan 30 nokta | Koşan ayak sesleri |
+| 5 | Gemi öyle sallandı ki, denemeyi yarıda kestiler. | Çizim: gövde giderek yatıyor | Gıcırtı + zincir |
+| 6 | Ama Kral, gemiyi bir an önce istiyordu. | Gustav II Adolf portresi | Tek davul vuruşu |
+| 7 | Sen onun yerinde olsan, gemiyi yola çıkarır mıydın? | Portre yakın plan, ekranda "SEN OLSAN?" | Saat tik-takı |
+| 8 | Gemi yola çıktı. Bir buçuk kilometre bile gidemeden rüzgâr onu yatırdı; su, top kapaklarından doldu. | Liman haritasında rota + "~1.300 m" · top kapakları | Rüzgâr hamlesi → su hücumu |
+| 9 | Yirmi dakika. | KART: 20 DAKİKA | Derin gümbürtü |
+| 10 | Kıyıda olduğunu düşün: Ülkenin gururu gözlerinin önünde batıyor. Otuz kadar kişi ölüyor. | Kararan su altı tonu | Su altı boğuk uğultu |
+| 11 | Kimse cezalandırılmadı. Gemiyi yapan usta zaten ölmüştü. | Mühürlü soruşturma kartı (çizim) | Mühür vuruşu |
+| 12 | Sence suçlu kimdi: ölmüş usta mı, ölçüleri veren Kral mı? | Ekran ikiye bölünür: USTA / KRAL | Kısa yükselen ton |
+| 13 | Vasa, üç yüz otuz üç yıl dipte bekledi; az tuzlu suda ahşabı yiyen kurtlar yaşayamıyordu. | 1628 → 1961 sayacı · Baltık haritası | Sayaç tıkırtısı + kabarcıklar |
+| 14 | Bin dokuz yüz altmış birde, neredeyse sapasağlam çıkarıldı. | 1961 kurtarma fotoğrafı (varsa) / müzedeki gövde | Yüzeyi yaran sıçrama |
+| 15 | Bugün müzede duruyor; ama hâlâ hiçbir yere gidemiyor. Çünkü… | Müzedeki tam gövde, geri çekilen kadraj → başa döngü | Açılıştaki gıcırtı (döngüyü bağlar) |
 
-> 16 → 1: "…Çünkü / Bu gemi, dünyanın en güçlü savaş gemilerinden biri olacaktı."
+> 146 kelime, Fish sesiyle tahmini ~60 sn. Son cümle "Çünkü…" ile hook'a bağlanır.
 
 ## Ses efektleri (çeşitli, telifsiz)
 Ses efektlerini prosedürel olarak kendim üreteceğim (filtrelenmiş gürültü + sentez); hazır stok ses kullanılmaz:
