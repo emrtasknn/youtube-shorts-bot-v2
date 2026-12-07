@@ -98,7 +98,7 @@ def scene(sid, ch, text, shots, *, camera, avatar, place, light, mood, sfx, musi
 # ---------------------------------------------------------------- 1 SOĞUK AÇILIŞ
 scene("S01", 1, "Burada iki gemi var. Kraliyet Donanması'nın en sağlam iki gemisi. İçlerinde hâlâ aylarca yetecek erzak bulunuyor. Ama şimdi ikisi de terk edilmiş.",
       [(g("g01", f"wide shot, {AVATAR}, standing on frozen sea ice looking at two {SHIP}s locked in pack ice in the distance, pale dawn, blowing snow, {STYLE}", 21), "in"),
-       (g("g02", f"two {SHIP}s abandoned and locked in pack ice, empty decks, snow drifting over the bulwarks, no people, grey arctic dawn, {STYLE}", 5), "right")],
+       (g("g02", f"exactly two {SHIP}s side by side, abandoned and locked in pack ice, empty snowy decks, grey dawn, {STYLE}", 202), "right")],
       camera="Geniş, arkadan; yavaş ileri itme", avatar="Kadrajın ortasında, sırtı dönük", place="Victoria Boğazı, Nisan 1848",
       light="Soluk şafak, düşük güneş", mood="Sessiz, ürkütücü", sfx=["wind_strong", "ice_creak"], music="drone_low", transition="fade_in")
 scene("S02", 1, "Buzun üzerinde güneye uzanan izler var. Ağır kızakların izleri. Kızakların üstüne bağlanmış filikaların. Yüz beş adam, Arktik'in en soğuk baharında yürümeye başladı. Önlerinde yüzlerce kilometre buz ve taş vardı.",
@@ -133,7 +133,7 @@ scene("S07", 2, "Ama hikâyenin sonunu anlamak için başına gitmem gerekiyor. 
 
 # ---------------------------------------------------------------- 3 1845
 scene("S08", 3, "Thames Nehri, Greenhithe. On dokuz Mayıs bin sekiz yüz kırk beş sabahı.",
-      [(g("g08", f"{AVATAR} on a crowded 1845 Thames quayside, two {SHIP}s moored, Victorian crowd in top hats, morning mist, warm sun", 31), "in"),
+      [(g("g08", f"crowded 1845 Thames quayside at morning, two {SHIP}s moored, Victorian crowd, flags, morning mist, warm sun, {ERA}", 208), "in"),
        ("arc:erebus_terror_1845_iln", "left")],
       camera="Arkadan, rıhtım üzerinde", avatar="Kalabalığın içinde, sırtı dönük", place="Greenhithe, Kent", light="Sabah sisi, sıcak güneş",
       mood="Umut, tören", sfx=["crowd_harbor", "gulls", "water_lap"], music="theme_warm")
@@ -183,7 +183,7 @@ scene("S18", 4, "Denizciler burada ailelerine son mektuplarını yazıyor. Bu me
       camera="Yakın plan", avatar="Yok", place="Güverte altı", light="Mum", mood="Duygusal",
       sfx=["quill", "ship_creak"], music="theme_soft")
 scene("S19", 4, "Güverte altındayım. Yağ lambalarının isi, ıslak yün ve katran kokusu. Hamaklar sıra sıra. Burada yüz kişiden fazlası, bir koridordan daha dar bir dünyada yaşıyor.",
-      [(g("g17", "first-person view walking through the cramped lower deck of an 1840s Royal Navy ship, rows of hanging hammocks, sailors resting, oil lamps, low wooden beams, " + ERA, 19), "in")],
+      [(g("g17", "first-person view in a cramped low-ceilinged 1840s ship lower deck, hanging canvas hammocks close together, oil lamps, dark wooden beams, " + ERA, 217), "in")],
       camera="POV, ileri yürüme", avatar="POV", place="Erebus, alt güverte", light="Loş lamba", mood="Klostrofobik",
       sfx=["ship_creak", "crew_murmur", "footsteps_wood"], music="theme_soft")
 scene("S20", 4, "Temmuz sonunda, Baffin Körfezi'nde iki balina gemisi Erebus ve Terror'a rastlıyor. Gemiler, Lancaster Boğazı'na geçmek için buzun açılmasını bekliyor.",
@@ -195,12 +195,12 @@ scene("S21", 4, "Bu, Avrupalıların onları son görüşü. Bundan sonrası iç
       camera="Geri çekilme, sis", avatar="Yok", place="Lancaster Boğazı", light="Sis", mood="Kayboluş",
       sfx=["fog_horn_far", "wind_mid"], music="hit_low", transition="dip_black")
 scene("S22", 4, "İlk kış Beechey Adası'nda geçiyor. Üç genç adam burada ölüyor: John Torrington, John Hartnell ve William Braine. Mezarları bugün hâlâ orada.",
-      [(g("g20", "1846 winter camp on a barren snowy Arctic island, three wooden grave markers in the foreground, two frozen 1840s ships in the bay behind, dim polar light, " + STYLE, 25), "in"),
+      [(g("g20", "three simple wooden grave headboards on a barren gravel beach, snow, bleak arctic island, two frozen ships far away in the bay, dim light, " + STYLE, 220), "in"),
        ("arc:beechey_island", "right")],
       camera="Mezarlara itme", avatar="Yok", place="Beechey Adası", light="Kutup alacakaranlığı", mood="Yas",
       sfx=["wind_strong"], music="lament")
 scene("S23", 4, "Yaklaşık yüz kırk yıl sonra bu mezarlar açıldığında, bilim insanları cesetlerde yüksek miktarda kurşun buldu. Kaynağı konservelerin lehimi miydi, yoksa geminin su sistemi mi? Kurşunun ölümlerdeki payı bugün hâlâ tartışılıyor.",
-      [(g("g21", "macro close-up of an old corroded 1840s tin can with thick dripping lead solder seam, dark background, dramatic side light", 44), "in")],
+      [(g("g21", "macro close-up of a single old corroded 1840s food tin can on dark wood, thick lead solder seam dripping down the side, dramatic side light", 221), "in")],
       camera="Makro", avatar="Yok", place="Laboratuvar / canlandırma", light="Yan ışık", mood="Soru",
       sfx=["hit_low", "room_tone"], music="tension_soft")
 
@@ -224,7 +224,7 @@ scene("S27", 5, "Bu bir kilit değil, bir mengene. Buz gövdeyi sıkıştırdık
       camera="İç mekân, sallanan lamba", avatar="Yok", place="Terror, ambar", light="Tek lamba", mood="Korku",
       sfx=["ship_groan", "ice_crack"], music="tension_soft")
 scene("S28", 5, "Ve kış geliyor. Güneş aylarca ufkun altında kalıyor. Sıcaklık eksi kırk dereceye kadar düşebiliyor.",
-      [(g("g25", f"two {SHIP}s frozen in pack ice during polar night, green aurora borealis in the starry sky, faint lantern light in the stern windows, snow, {STYLE}", 51), "up"),
+      [(g("g25", f"exactly two {SHIP}s frozen in pack ice at polar night, faint green aurora, stars, lantern light in stern windows, {STYLE}", 225), "up"),
        ("usr:u03", "in")],
       camera="Gökyüzüne tilt", avatar="Yok", place="Victoria Boğazı", light="Kutup gecesi, aurora", mood="Yalnızlık",
       sfx=["wind_strong", "ice_creak"], music="drone_low")
@@ -236,7 +236,7 @@ scene("S29", 5, "Gemiler en yakın kıyıdan yaklaşık yirmi kilometre uzakta, 
 # ---------------------------------------------------------------- 6 HAYATTA KALMA
 scene("S30", 6, "Bin sekiz yüz kırk yedi baharı. Teğmen Graham Gore liderliğinde sekiz kişilik bir ekip kızaklarla adaya çıkıyor ve bir taş yığınının içine bir not bırakıyor.",
       [("arc:gore", "in"),
-       (g("g27", "small party of 1840s British naval sailors in heavy wool coats hauling a wooden sledge across snow toward a stone cairn on a low gravel shore, overcast, " + ERA + ", " + STYLE, 61), "left")],
+       (g("g27", "small party of 1840s sailors in wool caps and heavy coats hauling a wooden sledge toward a stone cairn on a snowy shore, overcast, " + STYLE, 227), "left")],
       camera="Portre, sonra geniş", avatar="Uzakta, gözlemci", place="Kral William Adası", light="Bulutlu", mood="Umut",
       sfx=["wind_mid", "sledge", "footsteps_snow"], music="theme_soft")
 scene("S31", 6, "Not yirmi sekiz Mayıs tarihli. İçinde küçük bir hata bile var: Beechey Adası'ndaki kışın yılı yanlış yazılmış. Ve not, iki kelimeyle bitiyor: Her şey yolunda.",
@@ -257,7 +257,7 @@ scene("S34", 6, "Sonraki aylarda tam olarak ne yaşandığını bilmiyoruz. Sade
       camera="Yavaş kayma", avatar="Yok", place="Revir", light="Fener", mood="Kasvet",
       sfx=["ship_creak", "cough_far", "wind_soft"], music="lament")
 scene("S35", 6, "Gece güvertedeyim. Kimse yüksek sesle söylemiyor ama sessizlik bir şey anlatıyor: Buz onları bırakmazsa, onlar gemileri bırakmak zorunda kalacak.",
-      [(g("g31", f"{AVATAR}, standing on the snow-covered deck of an 1840s ship at night among frozen ropes and rigging, lantern light, looking out at dark ice, {STYLE}", 53), "in")],
+      [(g("g31", f"{AVATAR}, bareheaded, standing on the snowy deck of an 1840s ship at night among frozen rigging, lantern light, {STYLE}", 231), "in")],
       camera="Arkadan, gece güvertesi", avatar="Sırtı dönük, küpeştede", place="Erebus güvertesi", light="Fener, gece", mood="Karar",
       sfx=["wind_strong", "rope_creak"], music="drone_rise", transition="dip_black")
 
@@ -285,7 +285,7 @@ scene("S40", 7, "Ve yanlarında götürdüklerine bakın: Kızaklara bağlı ağ
       camera="Nesnelere itme", avatar="Yok", place="Erebus Koyu", light="Bulutlu", mood="Trajedi",
       sfx=["wind_mid", "hit_low"], music="lament")
 scene("S41", 7, "Bu adamlar denizciydi. Karada yüzlerce kilometre yürümek için eğitilmemişlerdi. Yine de yürüdüler.",
-      [(g("g36", "line of exhausted 1840s sailors walking in single file across a snowy plain toward the horizon, seen from behind, low sun, long shadows, " + ERA + ", " + STYLE, 59), "left")],
+      [(g("g36", "line of exhausted 1840s sailors in wool caps and hooded coats walking in single file across a flat snowy plain, seen from behind, low sun, " + STYLE, 236), "left")],
       camera="Arkadan, geniş", avatar="Yok", place="Kral William Adası", light="Alçak güneş", mood="Onur, hüzün",
       sfx=["footsteps_snow", "wind_mid"], music="march", transition="dip_black")
 
@@ -327,7 +327,7 @@ scene("S50", 8, "İzler güneye, Adelaide Yarımadası'na kadar uzanıyor. Bugü
       camera="Geniş pan", avatar="Yok", place="Starvation Cove", light="Gri", mood="Son",
       sfx=["wind_mid", "waves_soft"], music="lament")
 scene("S51", 8, "Crozier'e ne oldu? Son hayatta kalan kimdi? Bazı İnuit anlatıları, küçük grupların bir süre daha yaşamış olabileceğini düşündürüyor. Bunu kesin olarak bilmiyoruz. Belki hiçbir zaman bilemeyeceğiz.",
-      [(g("g43", "a single distant human figure in an 1840s naval greatcoat walking away into a white blizzard, barely visible, vast emptiness, " + STYLE, 88), "in")],
+      [(g("g43", "a single distant figure in a long coat walking away into a white blizzard on flat treeless arctic tundra, barely visible, vast emptiness, " + STYLE, 243), "in")],
       camera="Uzak figüre itme", avatar="Yok", place="Bilinmeyen", light="Tipi", mood="Gizem",
       sfx=["wind_strong"], music="drone_low", transition="dip_black")
 
@@ -379,7 +379,7 @@ scene("S62", 10, "Yüz altmış yıl boyunca cevabın bir kısmı İnuit'in hik�
       [("arc:inuit_guardians", "in")],
       camera="Yavaş itme", avatar="Yok", place="Gjoa Haven", light="Doğal", mood="Saygı", sfx=["wind_soft"], music="finale")
 scene("S63", 10, "Ve hâlâ cevapsız sorular var. Belki gemilerin içinde, çamurun altında, seferin kayıp kayıtları duruyor. Belki bir gün, o yüz yirmi dokuz kişinin son günlerini kendi kelimeleriyle okuyacağız.",
-      [(g("g49", "underwater inside a 19th century shipwreck cabin, silt-covered wooden drawers and a desk, a diver's torch beam revealing shapes in the darkness, mysterious, " + STYLE, 109), "in")],
+      [(g("g49", "underwater, murky green water inside a flooded 19th century shipwreck cabin, silt-covered wooden drawers, floating particles, a diver torch beam, " + STYLE, 249), "in")],
       camera="Su altı, karanlık", avatar="Yok", place="Erebus içi (canlandırma)", light="El feneri", mood="Umut, gizem",
       sfx=["underwater"], music="finale")
 scene("S64", 10, "Ben bir zaman yolcusuyum. Bir sonraki yolculukta sizi başka bir gizemin içine götüreceğim. Bir Garip Tarih'e hoş geldiniz.",

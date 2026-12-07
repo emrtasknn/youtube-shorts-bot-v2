@@ -34,9 +34,9 @@
      "id": "g02",
      "label": "CANLANDIRMA",
      "move": "right",
-     "image_prompt": "two 1840s three-masted wooden naval ships abandoned and locked in pack ice, empty decks, snow drifting over the bulwarks, no people, grey arctic dawn, cold blue tones",
-     "seed": 5,
-     "video_prompt": "slow cinematic camera move, two 1840s three-masted wooden naval ships abandoned and locked in pack ice, empty decks, snow drifting over the bulwarks, no people, grey arctic dawn, cold blue tones",
+     "image_prompt": "exactly two 1840s three-masted wooden naval ships side by side, abandoned and locked in pack ice, empty snowy decks, grey dawn, cold blue tones",
+     "seed": 202,
+     "video_prompt": "slow cinematic camera move, exactly two 1840s three-masted wooden naval ships side by side, abandoned and locked in pack ice, empty snowy decks, grey dawn, cold blue tones",
      "file": "assets/generated/g02.png"
     }
    ],
@@ -283,9 +283,9 @@
      "id": "g08",
      "label": "CANLANDIRMA",
      "move": "in",
-     "image_prompt": "lone man seen from behind in a long dark wool greatcoat and scarf on a crowded 1845 Thames quayside, two 1840s three-masted wooden naval ships moored, Victorian crowd in top hats, morning mist, warm sun",
-     "seed": 31,
-     "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf on a crowded 1845 Thames quayside, two 1840s three-masted wooden naval ships moored, Victorian crowd in top hats, morning mist, warm sun",
+     "image_prompt": "crowded 1845 Thames quayside at morning, two 1840s three-masted wooden naval ships moored, Victorian crowd, flags, morning mist, warm sun, 1840s",
+     "seed": 208,
+     "video_prompt": "slow cinematic camera move, crowded 1845 Thames quayside at morning, two 1840s three-masted wooden naval ships moored, Victorian crowd, flags, morning mist, warm sun, 1840s",
      "file": "assets/generated/g08.png"
     },
     {
@@ -680,9 +680,9 @@
      "id": "g17",
      "label": "CANLANDIRMA",
      "move": "in",
-     "image_prompt": "first-person view walking through the cramped lower deck of an 1840s Royal Navy ship, rows of hanging hammocks, sailors resting, oil lamps, low wooden beams, 1840s",
-     "seed": 19,
-     "video_prompt": "slow cinematic camera move, first-person view walking through the cramped lower deck of an 1840s Royal Navy ship, rows of hanging hammocks, sailors resting, oil lamps, low wooden beams, 1840s",
+     "image_prompt": "first-person view in a cramped low-ceilinged 1840s ship lower deck, hanging canvas hammocks close together, oil lamps, dark wooden beams, 1840s",
+     "seed": 217,
+     "video_prompt": "slow cinematic camera move, first-person view in a cramped low-ceilinged 1840s ship lower deck, hanging canvas hammocks close together, oil lamps, dark wooden beams, 1840s",
      "file": "assets/generated/g17.png"
     }
    ],
@@ -775,9 +775,9 @@
      "id": "g20",
      "label": "CANLANDIRMA",
      "move": "in",
-     "image_prompt": "1846 winter camp on a barren snowy Arctic island, three wooden grave markers in the foreground, two frozen 1840s ships in the bay behind, dim polar light, cold blue tones",
-     "seed": 25,
-     "video_prompt": "slow cinematic camera move, 1846 winter camp on a barren snowy Arctic island, three wooden grave markers in the foreground, two frozen 1840s ships in the bay behind, dim polar light, cold blue tones",
+     "image_prompt": "three simple wooden grave headboards on a barren gravel beach, snow, bleak arctic island, two frozen ships far away in the bay, dim light, cold blue tones",
+     "seed": 220,
+     "video_prompt": "slow cinematic camera move, three simple wooden grave headboards on a barren gravel beach, snow, bleak arctic island, two frozen ships far away in the bay, dim light, cold blue tones",
      "file": "assets/generated/g20.png"
     },
     {
@@ -814,9 +814,9 @@
      "id": "g21",
      "label": "CANLANDIRMA",
      "move": "in",
-     "image_prompt": "macro close-up of an old corroded 1840s tin can with thick dripping lead solder seam, dark background, dramatic side light",
-     "seed": 44,
-     "video_prompt": "slow cinematic camera move, macro close-up of an old corroded 1840s tin can with thick dripping lead solder seam, dark background, dramatic side light",
+     "image_prompt": "macro close-up of a single old corroded 1840s food tin can on dark wood, thick lead solder seam dripping down the side, dramatic side light",
+     "seed": 221,
+     "video_prompt": "slow cinematic camera move, macro close-up of a single old corroded 1840s food tin can on dark wood, thick lead solder seam dripping down the side, dramatic side light",
      "file": "assets/generated/g21.png"
     }
    ],
@@ -992,9 +992,9 @@
      "id": "g25",
      "label": "CANLANDIRMA",
      "move": "up",
-     "image_prompt": "two 1840s three-masted wooden naval ships frozen in pack ice during polar night, green aurora borealis in the starry sky, faint lantern light in the stern windows, snow, cold blue tones",
-     "seed": 51,
-     "video_prompt": "slow cinematic camera move, two 1840s three-masted wooden naval ships frozen in pack ice during polar night, green aurora borealis in the starry sky, faint lantern light in the stern windows, snow, cold blue tones",
+     "image_prompt": "exactly two 1840s three-masted wooden naval ships frozen in pack ice at polar night, faint green aurora, stars, lantern light in stern windows, cold blue tones",
+     "seed": 225,
+     "video_prompt": "slow cinematic camera move, exactly two 1840s three-masted wooden naval ships frozen in pack ice at polar night, faint green aurora, stars, lantern light in stern windows, cold blue tones",
      "file": "assets/generated/g25.png"
     },
     {
@@ -1070,9 +1070,9 @@
      "id": "g27",
      "label": "CANLANDIRMA",
      "move": "left",
-     "image_prompt": "small party of 1840s British naval sailors in heavy wool coats hauling a wooden sledge across snow toward a stone cairn on a low gravel shore, overcast, 1840s, cold blue tones",
-     "seed": 61,
-     "video_prompt": "slow cinematic camera move, small party of 1840s British naval sailors in heavy wool coats hauling a wooden sledge across snow toward a stone cairn on a low gravel shore, overcast, 1840s, cold blue tones",
+     "image_prompt": "small party of 1840s sailors in wool caps and heavy coats hauling a wooden sledge toward a stone cairn on a snowy shore, overcast, cold blue tones",
+     "seed": 227,
+     "video_prompt": "slow cinematic camera move, small party of 1840s sailors in wool caps and heavy coats hauling a wooden sledge toward a stone cairn on a snowy shore, overcast, cold blue tones",
      "file": "assets/generated/g27.png"
     }
    ],
@@ -1241,9 +1241,9 @@
      "id": "g31",
      "label": "CANLANDIRMA",
      "move": "in",
-     "image_prompt": "lone man seen from behind in a long dark wool greatcoat and scarf, standing on the snow-covered deck of an 1840s ship at night among frozen ropes and rigging, lantern light, looking out at dark ice, cold blue tones",
-     "seed": 53,
-     "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf, standing on the snow-covered deck of an 1840s ship at night among frozen ropes and rigging, lantern light, looking out at dark ice, cold blue tones",
+     "image_prompt": "lone man seen from behind in a long dark wool greatcoat and scarf, bareheaded, standing on the snowy deck of an 1840s ship at night among frozen rigging, lantern light, cold blue tones",
+     "seed": 231,
+     "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf, bareheaded, standing on the snowy deck of an 1840s ship at night among frozen rigging, lantern light, cold blue tones",
      "file": "assets/generated/g31.png"
     }
    ],
@@ -1445,9 +1445,9 @@
      "id": "g36",
      "label": "CANLANDIRMA",
      "move": "left",
-     "image_prompt": "line of exhausted 1840s sailors walking in single file across a snowy plain toward the horizon, seen from behind, low sun, long shadows, 1840s, cold blue tones",
-     "seed": 59,
-     "video_prompt": "slow cinematic camera move, line of exhausted 1840s sailors walking in single file across a snowy plain toward the horizon, seen from behind, low sun, long shadows, 1840s, cold blue tones",
+     "image_prompt": "line of exhausted 1840s sailors in wool caps and hooded coats walking in single file across a flat snowy plain, seen from behind, low sun, cold blue tones",
+     "seed": 236,
+     "video_prompt": "slow cinematic camera move, line of exhausted 1840s sailors in wool caps and hooded coats walking in single file across a flat snowy plain, seen from behind, low sun, cold blue tones",
      "file": "assets/generated/g36.png"
     }
    ],
@@ -1779,9 +1779,9 @@
      "id": "g43",
      "label": "CANLANDIRMA",
      "move": "in",
-     "image_prompt": "a single distant human figure in an 1840s naval greatcoat walking away into a white blizzard, barely visible, vast emptiness, cold blue tones",
-     "seed": 88,
-     "video_prompt": "slow cinematic camera move, a single distant human figure in an 1840s naval greatcoat walking away into a white blizzard, barely visible, vast emptiness, cold blue tones",
+     "image_prompt": "a single distant figure in a long coat walking away into a white blizzard on flat treeless arctic tundra, barely visible, vast emptiness, cold blue tones",
+     "seed": 243,
+     "video_prompt": "slow cinematic camera move, a single distant figure in a long coat walking away into a white blizzard on flat treeless arctic tundra, barely visible, vast emptiness, cold blue tones",
      "file": "assets/generated/g43.png"
     }
    ],
@@ -2196,9 +2196,9 @@
      "id": "g49",
      "label": "CANLANDIRMA",
      "move": "in",
-     "image_prompt": "underwater inside a 19th century shipwreck cabin, silt-covered wooden drawers and a desk, a diver's torch beam revealing shapes in the darkness, mysterious, cold blue tones",
-     "seed": 109,
-     "video_prompt": "slow cinematic camera move, underwater inside a 19th century shipwreck cabin, silt-covered wooden drawers and a desk, a diver's torch beam revealing shapes in the darkness, mysterious, cold blue tones",
+     "image_prompt": "underwater, murky green water inside a flooded 19th century shipwreck cabin, silt-covered wooden drawers, floating particles, a diver torch beam, cold blue tones",
+     "seed": 249,
+     "video_prompt": "slow cinematic camera move, underwater, murky green water inside a flooded 19th century shipwreck cabin, silt-covered wooden drawers, floating particles, a diver torch beam, cold blue tones",
      "file": "assets/generated/g49.png"
     }
    ],
@@ -2252,9 +2252,9 @@
    "video_prompt": "slow cinematic camera move, wide shot, lone man seen from behind in a long dark wool greatcoat and scarf, standing on frozen sea ice looking at two 1840s three-masted wooden naval ships locked in pack ice in the distance, pale dawn, blowing snow, cold blue tones"
   },
   "g02": {
-   "prompt": "two 1840s three-masted wooden naval ships abandoned and locked in pack ice, empty decks, snow drifting over the bulwarks, no people, grey arctic dawn, cold blue tones",
-   "seed": 5,
-   "video_prompt": "slow cinematic camera move, two 1840s three-masted wooden naval ships abandoned and locked in pack ice, empty decks, snow drifting over the bulwarks, no people, grey arctic dawn, cold blue tones"
+   "prompt": "exactly two 1840s three-masted wooden naval ships side by side, abandoned and locked in pack ice, empty snowy decks, grey dawn, cold blue tones",
+   "seed": 202,
+   "video_prompt": "slow cinematic camera move, exactly two 1840s three-masted wooden naval ships side by side, abandoned and locked in pack ice, empty snowy decks, grey dawn, cold blue tones"
   },
   "g03": {
    "prompt": "first-person view looking down at deep sledge runner tracks and many boot prints in snow leading south across sea ice toward the horizon, overcast arctic light, cold blue tones",
@@ -2282,9 +2282,9 @@
    "video_prompt": "slow cinematic camera move, extreme close-up of an antique brass pocket watch, hands spinning backwards, glowing blue light, gloved fingers turning the crown, motion blur, dark background"
   },
   "g08": {
-   "prompt": "lone man seen from behind in a long dark wool greatcoat and scarf on a crowded 1845 Thames quayside, two 1840s three-masted wooden naval ships moored, Victorian crowd in top hats, morning mist, warm sun",
-   "seed": 31,
-   "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf on a crowded 1845 Thames quayside, two 1840s three-masted wooden naval ships moored, Victorian crowd in top hats, morning mist, warm sun"
+   "prompt": "crowded 1845 Thames quayside at morning, two 1840s three-masted wooden naval ships moored, Victorian crowd, flags, morning mist, warm sun, 1840s",
+   "seed": 208,
+   "video_prompt": "slow cinematic camera move, crowded 1845 Thames quayside at morning, two 1840s three-masted wooden naval ships moored, Victorian crowd, flags, morning mist, warm sun, 1840s"
   },
   "g09": {
    "prompt": "antique 1840s nautical chart of the Canadian Arctic archipelago on a wooden table, brass dividers, candle light, unexplored blank areas, ink, parchment, close-up",
@@ -2327,9 +2327,9 @@
    "video_prompt": "slow cinematic camera move, close-up of a sailor's hand writing a letter with a quill pen on paper by candle light below deck of an 1840s ship, ink pot, wooden table, 1840s"
   },
   "g17": {
-   "prompt": "first-person view walking through the cramped lower deck of an 1840s Royal Navy ship, rows of hanging hammocks, sailors resting, oil lamps, low wooden beams, 1840s",
-   "seed": 19,
-   "video_prompt": "slow cinematic camera move, first-person view walking through the cramped lower deck of an 1840s Royal Navy ship, rows of hanging hammocks, sailors resting, oil lamps, low wooden beams, 1840s"
+   "prompt": "first-person view in a cramped low-ceilinged 1840s ship lower deck, hanging canvas hammocks close together, oil lamps, dark wooden beams, 1840s",
+   "seed": 217,
+   "video_prompt": "slow cinematic camera move, first-person view in a cramped low-ceilinged 1840s ship lower deck, hanging canvas hammocks close together, oil lamps, dark wooden beams, 1840s"
   },
   "g18": {
    "prompt": "two 1840s three-masted wooden naval ships moored to an ice floe in Baffin Bay, a whaling ship in the distance, calm water, low midnight sun, cold blue tones",
@@ -2342,14 +2342,14 @@
    "video_prompt": "slow cinematic camera move, two 1840s three-masted wooden naval ships sailing away into thick arctic fog, silhouettes fading, dark water, ominous, cold blue tones"
   },
   "g20": {
-   "prompt": "1846 winter camp on a barren snowy Arctic island, three wooden grave markers in the foreground, two frozen 1840s ships in the bay behind, dim polar light, cold blue tones",
-   "seed": 25,
-   "video_prompt": "slow cinematic camera move, 1846 winter camp on a barren snowy Arctic island, three wooden grave markers in the foreground, two frozen 1840s ships in the bay behind, dim polar light, cold blue tones"
+   "prompt": "three simple wooden grave headboards on a barren gravel beach, snow, bleak arctic island, two frozen ships far away in the bay, dim light, cold blue tones",
+   "seed": 220,
+   "video_prompt": "slow cinematic camera move, three simple wooden grave headboards on a barren gravel beach, snow, bleak arctic island, two frozen ships far away in the bay, dim light, cold blue tones"
   },
   "g21": {
-   "prompt": "macro close-up of an old corroded 1840s tin can with thick dripping lead solder seam, dark background, dramatic side light",
-   "seed": 44,
-   "video_prompt": "slow cinematic camera move, macro close-up of an old corroded 1840s tin can with thick dripping lead solder seam, dark background, dramatic side light"
+   "prompt": "macro close-up of a single old corroded 1840s food tin can on dark wood, thick lead solder seam dripping down the side, dramatic side light",
+   "seed": 221,
+   "video_prompt": "slow cinematic camera move, macro close-up of a single old corroded 1840s food tin can on dark wood, thick lead solder seam dripping down the side, dramatic side light"
   },
   "g22": {
    "prompt": "two 1840s three-masted wooden naval ships sailing south through a narrow channel between broken sea ice floes, overcast summer arctic sky, aerial wide view, cold blue tones",
@@ -2367,9 +2367,9 @@
    "video_prompt": "slow cinematic camera move, inside the dark wooden hull of an 1840s ship, frost covering the beams and planks, a single oil lamp swinging, cracks in the planking, eerie, cold blue tones"
   },
   "g25": {
-   "prompt": "two 1840s three-masted wooden naval ships frozen in pack ice during polar night, green aurora borealis in the starry sky, faint lantern light in the stern windows, snow, cold blue tones",
-   "seed": 51,
-   "video_prompt": "slow cinematic camera move, two 1840s three-masted wooden naval ships frozen in pack ice during polar night, green aurora borealis in the starry sky, faint lantern light in the stern windows, snow, cold blue tones"
+   "prompt": "exactly two 1840s three-masted wooden naval ships frozen in pack ice at polar night, faint green aurora, stars, lantern light in stern windows, cold blue tones",
+   "seed": 225,
+   "video_prompt": "slow cinematic camera move, exactly two 1840s three-masted wooden naval ships frozen in pack ice at polar night, faint green aurora, stars, lantern light in stern windows, cold blue tones"
   },
   "g26": {
    "prompt": "lone man seen from behind in a long dark wool greatcoat and scarf, standing alone on the frozen sea between two ice-bound ships under a dark polar sky, endless white ice to the horizon, tiny figure, cold blue tones",
@@ -2377,9 +2377,9 @@
    "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf, standing alone on the frozen sea between two ice-bound ships under a dark polar sky, endless white ice to the horizon, tiny figure, cold blue tones"
   },
   "g27": {
-   "prompt": "small party of 1840s British naval sailors in heavy wool coats hauling a wooden sledge across snow toward a stone cairn on a low gravel shore, overcast, 1840s, cold blue tones",
-   "seed": 61,
-   "video_prompt": "slow cinematic camera move, small party of 1840s British naval sailors in heavy wool coats hauling a wooden sledge across snow toward a stone cairn on a low gravel shore, overcast, 1840s, cold blue tones"
+   "prompt": "small party of 1840s sailors in wool caps and heavy coats hauling a wooden sledge toward a stone cairn on a snowy shore, overcast, cold blue tones",
+   "seed": 227,
+   "video_prompt": "slow cinematic camera move, small party of 1840s sailors in wool caps and heavy coats hauling a wooden sledge toward a stone cairn on a snowy shore, overcast, cold blue tones"
   },
   "g28": {
    "prompt": "empty captain's cabin of an 1840s ship, an empty wooden chair at a desk with charts and a cocked hat, a candle just extinguished with a wisp of smoke, cold blue light from the window, 1840s",
@@ -2397,9 +2397,9 @@
    "video_prompt": "slow cinematic camera move, dim sick bay below deck of an 1840s ship, pale exhausted sailors lying in hammocks under wool blankets, a surgeon with a lantern, somber, no gore, 1840s"
   },
   "g31": {
-   "prompt": "lone man seen from behind in a long dark wool greatcoat and scarf, standing on the snow-covered deck of an 1840s ship at night among frozen ropes and rigging, lantern light, looking out at dark ice, cold blue tones",
-   "seed": 53,
-   "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf, standing on the snow-covered deck of an 1840s ship at night among frozen ropes and rigging, lantern light, looking out at dark ice, cold blue tones"
+   "prompt": "lone man seen from behind in a long dark wool greatcoat and scarf, bareheaded, standing on the snowy deck of an 1840s ship at night among frozen rigging, lantern light, cold blue tones",
+   "seed": 231,
+   "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf, bareheaded, standing on the snowy deck of an 1840s ship at night among frozen rigging, lantern light, cold blue tones"
   },
   "g32": {
    "prompt": "long line of 1840s British sailors in heavy coats leaving two ice-bound ships, hauling wooden boats mounted on sledges across the snow, blizzard, wide shot, 1840s, cold blue tones",
@@ -2422,9 +2422,9 @@
    "video_prompt": "slow cinematic camera move, an abandoned heavy wooden ship's boat mounted on a sledge half-buried in snow on a barren shore, scattered silver cutlery, old books, a pair of slippers in the snow, overcast, 1840s, cold blue tones"
   },
   "g36": {
-   "prompt": "line of exhausted 1840s sailors walking in single file across a snowy plain toward the horizon, seen from behind, low sun, long shadows, 1840s, cold blue tones",
-   "seed": 59,
-   "video_prompt": "slow cinematic camera move, line of exhausted 1840s sailors walking in single file across a snowy plain toward the horizon, seen from behind, low sun, long shadows, 1840s, cold blue tones"
+   "prompt": "line of exhausted 1840s sailors in wool caps and hooded coats walking in single file across a flat snowy plain, seen from behind, low sun, cold blue tones",
+   "seed": 236,
+   "video_prompt": "slow cinematic camera move, line of exhausted 1840s sailors in wool caps and hooded coats walking in single file across a flat snowy plain, seen from behind, low sun, cold blue tones"
   },
   "g37": {
    "prompt": "lone man seen from behind in a long dark wool greatcoat and scarf, walking away along a desolate snowy gravel coastline following old boot tracks, overcast, wide shot, cold blue tones",
@@ -2457,9 +2457,9 @@
    "video_prompt": "slow cinematic camera move, desolate shallow arctic cove with low barren gravel shore, scattered weathered wooden debris, grey sky, melancholic, wide, cold blue tones"
   },
   "g43": {
-   "prompt": "a single distant human figure in an 1840s naval greatcoat walking away into a white blizzard, barely visible, vast emptiness, cold blue tones",
-   "seed": 88,
-   "video_prompt": "slow cinematic camera move, a single distant human figure in an 1840s naval greatcoat walking away into a white blizzard, barely visible, vast emptiness, cold blue tones"
+   "prompt": "a single distant figure in a long coat walking away into a white blizzard on flat treeless arctic tundra, barely visible, vast emptiness, cold blue tones",
+   "seed": 243,
+   "video_prompt": "slow cinematic camera move, a single distant figure in a long coat walking away into a white blizzard on flat treeless arctic tundra, barely visible, vast emptiness, cold blue tones"
   },
   "g44": {
    "prompt": "underwater view looking up at the surface of a cold arctic sea, light rays through the water, floating ice above, blue-green, cold blue tones",
@@ -2487,9 +2487,9 @@
    "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf, standing on a hill at sunset looking over a calm arctic sea with drifting ice, present day, warm low light mixed with cold blue, cold blue tones"
   },
   "g49": {
-   "prompt": "underwater inside a 19th century shipwreck cabin, silt-covered wooden drawers and a desk, a diver's torch beam revealing shapes in the darkness, mysterious, cold blue tones",
-   "seed": 109,
-   "video_prompt": "slow cinematic camera move, underwater inside a 19th century shipwreck cabin, silt-covered wooden drawers and a desk, a diver's torch beam revealing shapes in the darkness, mysterious, cold blue tones"
+   "prompt": "underwater, murky green water inside a flooded 19th century shipwreck cabin, silt-covered wooden drawers, floating particles, a diver torch beam, cold blue tones",
+   "seed": 249,
+   "video_prompt": "slow cinematic camera move, underwater, murky green water inside a flooded 19th century shipwreck cabin, silt-covered wooden drawers, floating particles, a diver torch beam, cold blue tones"
   },
   "g50": {
    "prompt": "lone man seen from behind in a long dark wool greatcoat and scarf, walking away across snowy sea ice toward a glowing horizon under a starry sky with faint aurora, wide, cold blue tones",

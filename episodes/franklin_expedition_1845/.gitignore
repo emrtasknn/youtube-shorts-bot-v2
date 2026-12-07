@@ -1,3 +1,4 @@
 production/build/
 assets/generated/_base_*
 __pycache__/
+assets/generated/rejected/
