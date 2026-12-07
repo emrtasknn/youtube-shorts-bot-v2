@@ -46,30 +46,30 @@ Bu video bir belgesel canlandırmasıdır: "CANLANDIRMA" etiketli görüntüler 
 - Wikipedia: Franklin's lost expedition, HMS Erebus (1826), HMS Terror (1813)
 
 🖼 GÖRSEL KÜNYELERİ (Wikimedia Commons)
-- The Arctic Council planning a search for Sir John Franklin by Stephen Pearce.jpg — <span title="Br — Public domain — https://commons.wikimedia.org/wiki/File:The_Arctic_Council_planning_a_search_for_Sir_John_Franklin_by_Stephen_Pearce.jpg
-- Beechey Island Nunavut Canada.jpg — LawrieM — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Beechey_Island_Nunavut_Canada.jpg
-- John Franklin expedition crew 1845.jpg — Unknown (1851), after Richard Beard (1845) — Public domain — https://commons.wikimedia.org/wiki/File:John_Franklin_expedition_crew_1845.jpg
-- FrancisCrozier.jpg — Unknown authorUnknown author — Public domain — https://commons.wikimedia.org/wiki/File:FrancisCrozier.jpg
-- On board Parks Canada's archeology support barge "Qiniqtiryuaq" beside the wreck of the HMS Erebus (1926), 2019.jpg — Kerry Raymond — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:On_board_Parks_Canada's_archeology_support_barge_"Qiniqtiryuaq"_beside_the_wreck_of_the_HMS_Erebus_(1926),_2019.jpg
-- Ship's bell recovered from the HMS Erebus from Frankin's lost expedition, Nattilik Heritage Centre, Gjoa Haven, September 2019.jpg — Kerry Raymond — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Ship's_bell_recovered_from_the_HMS_Erebus_from_Frankin's_lost_expedition,_Nattilik_Heritage_Centre,_Gjoa_Haven,_September_2019.jpg
-- Model of the HMS Erebus (1826) trapped in the ice, Nattilik Heritage Centre, Gjoa Haven, September 2019.jpg — Kerry Raymond — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Model_of_the_HMS_Erebus_(1826)_trapped_in_the_ice,_Nattilik_Heritage_Centre,_Gjoa_Haven,_September_2019.jpg
-- Franklin Expedition 1845 - HMS Terror - Erebus.jpg — Illustrated London News - Getty — Public domain — https://commons.wikimedia.org/wiki/File:Franklin_Expedition_1845_-_HMS_Terror_-_Erebus.jpg
-- HMS Erebus and Terror in the Antarctic by John Wilson Carmichael.jpg — <a href="https://en.wikipedia.org/wiki/en:John_Wilson_Carmichael" class="extiw" title="w:en:John Wilson Carmichael" — Public domain — https://commons.wikimedia.org/wiki/File:HMS_Erebus_and_Terror_in_the_Antarctic_by_John_Wilson_Carmichael.jpg
-- 'Erebus' and the 'Terror' in New Zealand, August 1841 by John Wilson Carmichael.jpg — <a href="https://en.wikipedia.org/wiki/en:John_Wilson_Carmichael" class="extiw" title="w:en:John Wilson Carmichael" — Public domain — https://commons.wikimedia.org/wiki/File:'Erebus'_and_the_'Terror'_in_New_Zealand,_August_1841_by_John_Wilson_Carmichael.jpg
-- James Fitzjames.jpg — <a href="https://en.wikipedia.org/wiki/Richard_Beard_(photographer)" class="extiw" title="w:Richard Beard (photographer) — Public domain — https://commons.wikimedia.org/wiki/File:James_Fitzjames.jpg
-- John Franklin 1845.JPG — Unknown authorUnknown author — Public domain — https://commons.wikimedia.org/wiki/File:John_Franklin_1845.JPG
-- Graham Gore Franklin 1845.jpg — <a href="//commons.wikimedia.org/w/index.php?title=Richard_Beard_(photographer)&amp;action=edit&amp;redlink=1" class="ne — Public domain — https://commons.wikimedia.org/wiki/File:Graham_Gore_Franklin_1845.jpg
-- Inuit guardians from Gjoa Haven on MS Ocean Endeavour as part of the trial visitor experience, 2019.jpg — Kerry Raymond — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Inuit_guardians_from_Gjoa_Haven_on_MS_Ocean_Endeavour_as_part_of_the_trial_visitor_experience,_2019.jpg
-- John Rae from Ridley Collection.jpg — Local History &amp; Archives Hamilton Public Library — No restrictions — https://commons.wikimedia.org/wiki/File:John_Rae_from_Ridley_Collection.jpg
-- LadyJaneFranklin.jpg — Amelie Romilly (1788-1875), Joseph Mathias Negelen (1792-1870) — Public domain — https://commons.wikimedia.org/wiki/File:LadyJaneFranklin.jpg
-- Manproposesgoddisposes.jpg — <span title="En — Public domain — https://commons.wikimedia.org/wiki/File:Manproposesgoddisposes.jpg
-- Franklin's-Lost-Expedition.png — Hans van der Maarel — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Franklin's-Lost-Expedition.png
-- François Etienne Musin (1820-1888) - HMS 'Erebus' in the Ice, 1846 - BHC3325 - Royal Museums Greenwich.jpg — <span titl — Public domain — https://commons.wikimedia.org/wiki/File:François_Etienne_Musin_(1820-1888)_-_HMS_'Erebus'_in_the_Ice,_1846_-_BHC3325_-_Royal_Museums_Greenwich.jpg
-- Reward for finding Franklin Expedition.jpg — <a href="https://en.wikipedia.org/wiki/William_Alexander_Baillie_Hamilton" class="extiw" title="en:William Alexander Bai — Public domain — https://commons.wikimedia.org/wiki/File:Reward_for_finding_Franklin_Expedition.jpg
-- Admiral Sir George Back shows HMS Terror anchored near a cathedral-like iceberg in the waters around Baffin Island (cropped).jpg — <span title="British — Public domain — https://commons.wikimedia.org/wiki/File:Admiral_Sir_George_Back_shows_HMS_Terror_anchored_near_a_cathedral-like_iceberg_in_the_waters_around_Baffin_Island_(cropped).jpg
-- Yellow flower plate from HMS Terror.jpg — Oaktree b — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Yellow_flower_plate_from_HMS_Terror.jpg
-- HMSTerrorThrownUpByIce.jpg — After <span title="Br — Public domain — https://commons.wikimedia.org/wiki/File:HMSTerrorThrownUpByIce.jpg
-- Franklinexpeditionnote.jpg — bilinmiyor — Public domain — https://commons.wikimedia.org/wiki/File:Franklinexpeditionnote.jpg
+- Arktik Konseyi Franklin'i aramayı planlıyor — Stephen Pearce, 1851 — Public domain
+- Beechey Adası — LawrieM — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Beechey_Island_Nunavut_Canada.jpg
+- Franklin seferi subayları — Richard Beard'dan sonra, 1851 — Public domain
+- Francis Crozier — bilinmiyor — Public domain
+- Erebus enkazı başında Parks Canada arkeoloji mavnası, 2019 — Kerry Raymond — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:On_board_Parks_Canada's_archeology_support_barge_"Qiniqtiryuaq"_beside_the_wreck_of_the_HMS_Erebus_(1926),_2019.jpg
+- HMS Erebus'un çanı, Nattilik Miras Merkezi — Kerry Raymond — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Ship's_bell_recovered_from_the_HMS_Erebus_from_Frankin's_lost_expedition,_Nattilik_Heritage_Centre,_Gjoa_Haven,_September_2019.jpg
+- Buzdaki HMS Erebus maketi, Nattilik Miras Merkezi — Kerry Raymond — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Model_of_the_HMS_Erebus_(1826)_trapped_in_the_ice,_Nattilik_Heritage_Centre,_Gjoa_Haven,_September_2019.jpg
+- HMS Erebus ve HMS Terror, 1845 — Illustrated London News — Public domain
+- Antarktika'da Erebus ve Terror — John Wilson Carmichael — Public domain
+- Yeni Zelanda'da Erebus ve Terror, 1841 — John Wilson Carmichael — Public domain
+- James Fitzjames, 1845 — Richard Beard — Public domain
+- Sir John Franklin, 1845 — Richard Beard (dagerreyotip) — Public domain
+- Graham Gore, 1845 — Richard Beard — Public domain
+- Gjoa Haven'lı İnuit koruyucular, 2019 — Kerry Raymond — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Inuit_guardians_from_Gjoa_Haven_on_MS_Ocean_Endeavour_as_part_of_the_trial_visitor_experience,_2019.jpg
+- John Rae — Hamilton Public Library, Local History & Archives — No restrictions
+- Lady Jane Franklin — Amélie Romilly / J. M. Negelen — Public domain
+- Man Proposes, God Disposes, 1864 — Edwin Landseer — Public domain
+- Franklin seferinin rotası (harita) — Hans van der Maarel — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Franklin's-Lost-Expedition.png
+- Buzdaki HMS Erebus, 1846 — François Etienne Musin, Royal Museums Greenwich — Public domain
+- Franklin seferi için ödül ilanı, 1850 — Amirallik — Public domain
+- Buzdağı yanında HMS Terror — George Back — Public domain
+- HMS Terror'dan sarı çiçekli tabak — Oaktree b — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Yellow_flower_plate_from_HMS_Terror.jpg
+- Buzun yukarı ittiği HMS Terror — George Back'ten sonra — Public domain
+- Victory Point notu, 1847–1848 — bilinmiyor — Public domain
 - Su altı fotoğrafları: kanal sahibinin sağladığı görseller (Parks Canada kaynaklı olduğu değerlendirildi; yayından önce izin/künye kontrol edilmeli)
 - Müzik ve ses efektleri: bu bölüm için prosedürel olarak üretildi.
 

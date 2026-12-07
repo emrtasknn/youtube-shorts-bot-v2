@@ -21,6 +21,35 @@ TAGS = ["franklin seferi", "franklin expedition", "hms erebus", "hms terror", "k
         "francis crozier", "kral william adası", "bir garip tarih", "zaman yolcusu", "tarih gizemleri"]
 
 
+# Clean display names/artists (Commons "artist" fields contain HTML).
+CREDIT = {
+    "arctic_council": ("Arktik Konseyi Franklin'i aramayı planlıyor", "Stephen Pearce, 1851"),
+    "beechey_island": ("Beechey Adası", "LawrieM"),
+    "crew_1845": ("Franklin seferi subayları", "Richard Beard'dan sonra, 1851"),
+    "crozier": ("Francis Crozier", "bilinmiyor"),
+    "erebus_barge_2019": ("Erebus enkazı başında Parks Canada arkeoloji mavnası, 2019", "Kerry Raymond"),
+    "erebus_bell": ("HMS Erebus'un çanı, Nattilik Miras Merkezi", "Kerry Raymond"),
+    "erebus_model_ice": ("Buzdaki HMS Erebus maketi, Nattilik Miras Merkezi", "Kerry Raymond"),
+    "erebus_terror_1845_iln": ("HMS Erebus ve HMS Terror, 1845", "Illustrated London News"),
+    "erebus_terror_antarctic": ("Antarktika'da Erebus ve Terror", "John Wilson Carmichael"),
+    "erebus_terror_nz_1841": ("Yeni Zelanda'da Erebus ve Terror, 1841", "John Wilson Carmichael"),
+    "fitzjames": ("James Fitzjames, 1845", "Richard Beard"),
+    "franklin_1845_dag": ("Sir John Franklin, 1845", "Richard Beard (dagerreyotip)"),
+    "gore": ("Graham Gore, 1845", "Richard Beard"),
+    "inuit_guardians": ("Gjoa Haven'lı İnuit koruyucular, 2019", "Kerry Raymond"),
+    "john_rae": ("John Rae", "Hamilton Public Library, Local History & Archives"),
+    "lady_jane": ("Lady Jane Franklin", "Amélie Romilly / J. M. Negelen"),
+    "man_proposes": ("Man Proposes, God Disposes, 1864", "Edwin Landseer"),
+    "map_route": ("Franklin seferinin rotası (harita)", "Hans van der Maarel"),
+    "musin_erebus_ice": ("Buzdaki HMS Erebus, 1846", "François Etienne Musin, Royal Museums Greenwich"),
+    "reward_poster": ("Franklin seferi için ödül ilanı, 1850", "Amirallik"),
+    "terror_back_iceberg": ("Buzdağı yanında HMS Terror", "George Back"),
+    "terror_plate": ("HMS Terror'dan sarı çiçekli tabak", "Oaktree b"),
+    "terror_thrown_up": ("Buzun yukarı ittiği HMS Terror", "George Back'ten sonra"),
+    "victory_point_note": ("Victory Point notu, 1847–1848", "bilinmiyor"),
+}
+
+
 def ts(t: float) -> str:
     t = int(t)
     return f"{t // 60}:{t % 60:02d}"
@@ -38,8 +67,12 @@ def main() -> None:
     img_credits = []
     for k in sorted(used):
         c = credits[k]
-        artist = c["artist"].strip() or "bilinmiyor"
-        img_credits.append(f"- {c['title'].replace('File:', '')} — {artist} — {c['license']} — {c['source']}")
+        name, artist = CREDIT.get(k, (c["title"].replace("File:", "").rsplit(".", 1)[0], "bilinmiyor"))
+        lic = c["license"].strip()
+        line = f"- {name} — {artist} — {lic}"
+        if lic.upper().startswith("CC"):
+            line += f" — {c['source']}"
+        img_credits.append(line)
     desc = f"""1845'te Kuzeybatı Geçidi'ni bulmak için yola çıkan HMS Erebus ve HMS Terror, 129 kişiyle birlikte Arktik'te kayboldu. Geriye tek bir yazılı belge kaldı. Bu bölümde anonim bir zaman yolcusuyla 1845'e gidiyor; buzlara sıkışan gemileri, terk kararını, İnuit tanıklıklarını ve 2014–2016'da bulunan enkazları izliyoruz.
 
 Bu video bir belgesel canlandırmasıdır: "CANLANDIRMA" etiketli görüntüler ve anlatıcı sesi yapay zekâ ile üretilmiştir; "ARŞİV" etiketli görseller dönemin gerçek belge ve eserleridir. Zaman yolcusu kurgusal bir anlatıcıdır.
