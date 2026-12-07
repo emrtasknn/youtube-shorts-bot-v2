@@ -357,6 +357,13 @@
    "shots": [
     {
      "source": "archive",
+     "id": "crew_1845",
+     "label": "ARŞİV · Sefer subayları, 1845",
+     "move": "left",
+     "file": "assets/archive/crew_1845"
+    },
+    {
+     "source": "archive",
      "id": "franklin_1845_dag",
      "label": "ARŞİV · Sir John Franklin, dagerreyotip, 1845",
      "move": "in",
@@ -1195,6 +1202,13 @@
    "tts_text": "Sonraki aylarda tam olarak ne yaşandığını bilmiyoruz. Sadece sonuçlarını biliyoruz. Adamlar ölmeye başlıyor. İskorbüt, belki tüberküloz, belki kurşun. Araştırmacılar, taze yiyecekten yoksun bu beslenmenin C vitamininin yanında B1 vitamini eksikliğine de yol açmış olabileceğini düşünüyor.",
    "shots": [
     {
+     "source": "archive",
+     "id": "musin_erebus_ice",
+     "label": "ARŞİV · F. E. Musin, Buzdaki Erebus, 1846 (sanatçı yorumu)",
+     "move": "drift",
+     "file": "assets/archive/musin_erebus_ice"
+    },
+    {
      "source": "generated",
      "id": "g30",
      "label": "CANLANDIRMA",
@@ -1639,6 +1653,13 @@
    "shots": [
     {
      "source": "archive",
+     "id": "john_rae",
+     "label": "ARŞİV · John Rae",
+     "move": "in",
+     "file": "assets/archive/john_rae"
+    },
+    {
+     "source": "archive",
      "id": "man_proposes",
      "label": "ARŞİV · E. Landseer, 1864 (sanatçı yorumu)",
      "move": "right",
@@ -1733,6 +1754,13 @@
    "transition": "crossfade",
    "tts_text": "İzler güneye, Edıleyd Yarımadası'na kadar uzanıyor. Bugün Starveyşın Kov, yani Açlık Koyu olarak bilinen yere kadar. Bazı adamlar Simpsın Boğazı'nı geçip anakaraya ulaştı. Ama Bek Nehri'ne kimse varamadı. Adanın güney kıyısında, McClintock'un ekibi yüzüstü yatan bir iskelet buldu. Üzerindeki kâğıtlar Teror'dan Harry Peglar adlı bir denizciye aitti. Yüz altmış yedi yıl sonra, iki bin yirmi altıda yapılan DNA testi, bu adamın gerçekten Peglar olduğunu doğruladı.",
    "shots": [
+    {
+     "source": "archive",
+     "id": "map_route",
+     "label": "HARİTA · Seferin tahmini rotası",
+     "move": "in",
+     "file": "assets/archive/map_route"
+    },
     {
      "source": "generated",
      "id": "g42",

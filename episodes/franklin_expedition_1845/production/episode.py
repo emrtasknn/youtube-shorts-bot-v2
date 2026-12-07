@@ -143,7 +143,7 @@ scene("S09", 3, "İngiltere o yıllarda denizlerin hâkimi. Ama haritada hâlâ 
       camera="Masa üstü yakın plan", avatar="Yok", place="Amirallik", light="Mum ışığı", mood="Merak",
       sfx=["paper", "room_tone"], music="theme_warm")
 scene("S10", 3, "Amirallik'te seksen iki yaşındaki John Barrow, bu geçidi bulmayı hayatının işi saymış. Bu sefer, onun son büyük hamlesi. Başında elli dokuz yaşındaki Sir John Franklin var. Kuzeyi daha önce de görmüş bir adam. Yıllar önceki bir kara seferinde açlıktan çizmelerinin derisini yediği anlatılır.",
-      [("arc:franklin_1845_dag", "in")],
+      [("arc:crew_1845", "left"), ("arc:franklin_1845_dag", "in")],
       camera="Portre üzerinde yavaş itme", avatar="Yok", place="Arşiv", light="Arşiv", mood="Ciddi",
       sfx=["room_tone"], music="theme_warm")
 scene("S11", 3, "Yanında iki deneyimli kaptan var: Erebus'ta James Fitzjames, Terror'da ise daha önce Antarktika buzlarını görmüş İrlandalı Francis Crozier.",
@@ -252,7 +252,7 @@ scene("S33", 6, "Komuta artık Francis Crozier'de. Yaz geliyor, ama buz çözül
       camera="Portre, sonra geniş", avatar="Yok", place="Victoria Boğazı", light="Sisli yaz", mood="Umutsuzluk",
       sfx=["wind_mid", "ice_creak"], music="tension_soft")
 scene("S34", 6, "Sonraki aylarda tam olarak ne yaşandığını bilmiyoruz. Sadece sonuçlarını biliyoruz. Adamlar ölmeye başlıyor. İskorbüt, belki tüberküloz, belki kurşun. Araştırmacılar, taze yiyecekten yoksun bu beslenmenin C vitamininin yanında B1 vitamini eksikliğine de yol açmış olabileceğini düşünüyor.",
-      [(g("g30", "dim sick bay below deck of an 1840s ship, pale exhausted sailors lying in hammocks under wool blankets, a surgeon with a lantern, somber, no gore, " + ERA, 47), "drift")],
+      [("arc:musin_erebus_ice", "drift"), (g("g30", "dim sick bay below deck of an 1840s ship, pale exhausted sailors lying in hammocks under wool blankets, a surgeon with a lantern, somber, no gore, " + ERA, 47), "drift")],
       camera="Yavaş kayma", avatar="Yok", place="Revir", light="Fener", mood="Kasvet",
       sfx=["ship_creak", "cough_far", "wind_soft"], music="lament")
 scene("S35", 6, "Gece güvertedeyim. Kimse yüksek sesle söylemiyor ama sessizlik bir şey anlatıyor: Buz onları bırakmazsa, onlar gemileri bırakmak zorunda kalacak.",
@@ -311,7 +311,7 @@ scene("S46", 8, "İnuit, Rae'ye seferden kalan eşyaları gösteriyor: Franklin'
       camera="Makro", avatar="Yok", place="Canlandırma", light="Doğal", mood="Karanlık gerçek",
       sfx=["hit_low", "room_tone"], music="tension_soft")
 scene("S47", 8, "Victoria dönemi İngiltere'si bu habere öfkeyle tepki veriyor. Rae suçlanıyor. Lady Franklin'in yanında yer alan romancı Charles Dickens bile, İnuit'e güvenilemeyeceğini yazıyor. Ama yüz yılı aşkın süre sonra yapılan kemik analizleri, İnuit'in doğruyu söylediğini gösterdi.",
-      [("arc:man_proposes", "right")],
+      [("arc:john_rae", "in"), ("arc:man_proposes", "right")],
       camera="Tablo üzerinde pan", avatar="Yok", place="Arşiv", light="Arşiv", mood="Adalet", sfx=["room_tone"], music="lament")
 scene("S48", 8, "Bin sekiz yüz elli dokuz. Lady Franklin'in desteklediği Fox seferinden Teğmen William Hobson, Victory Point'teki taş yığınını buluyor. Ve içindeki notu.",
       [("usr:u06", "in"), ("arc:victory_point_note", "in")],
@@ -322,7 +322,7 @@ scene("S49", 8, "On bir yıl sonra ilk kez, dünya gemilerin terk edildiğini ve
       camera="Geniş, arkadan", avatar="Taş yığınının yanında", place="Victory Point", light="Alacakaranlık", mood="Hüzün",
       sfx=["wind_strong"], music="lament")
 scene("S50", 8, "İzler güneye, Adelaide Yarımadası'na kadar uzanıyor. Bugün Starvation Cove, yani Açlık Koyu olarak bilinen yere kadar. Bazı adamlar Simpson Boğazı'nı geçip anakaraya ulaştı. Ama Back Nehri'ne kimse varamadı. Adanın güney kıyısında, McClintock'un ekibi yüzüstü yatan bir iskelet buldu. Üzerindeki kâğıtlar Terror'dan Harry Peglar adlı bir denizciye aitti. Yüz altmış yedi yıl sonra, iki bin yirmi altıda yapılan DNA testi, bu adamın gerçekten Peglar olduğunu doğruladı.",
-      [(g("g42", "desolate shallow arctic cove with low barren gravel shore, scattered weathered wooden debris, grey sky, melancholic, wide, " + STYLE, 77), "right")],
+      [("arc:map_route", "in"), (g("g42", "desolate shallow arctic cove with low barren gravel shore, scattered weathered wooden debris, grey sky, melancholic, wide, " + STYLE, 77), "right")],
       camera="Geniş pan", avatar="Yok", place="Starvation Cove", light="Gri", mood="Son",
       sfx=["wind_mid", "waves_soft"], music="lament")
 scene("S51", 8, "Crozier'e ne oldu? Son hayatta kalan kimdi? Bazı İnuit anlatıları, küçük grupların bir süre daha yaşamış olabileceğini düşündürüyor. Bunu kesin olarak bilmiyoruz. Belki hiçbir zaman bilemeyeceğiz.",

@@ -2,3 +2,5 @@ production/build/
 assets/generated/_base_*
 __pycache__/
 assets/generated/rejected/
+assets/user/excluded/
+final.mp4

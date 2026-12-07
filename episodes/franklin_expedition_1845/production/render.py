@@ -462,8 +462,8 @@ def _render_chunk(args):
     r = Renderer(tl)
     out = BUILD / f"chunk{idx:02d}.mp4"
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}",
-                          "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
-                          "-pix_fmt", "yuv420p", "-g", "48", "-threads", "1", str(out)], stdin=subprocess.PIPE)
+                          "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "21",
+                          "-maxrate", "8M", "-bufsize", "16M", "-profile:v", "high", "-pix_fmt", "yuv420p", "-g", "48", "-threads", "1", str(out)], stdin=subprocess.PIPE)
     for fi in range(f0, f1):
         p.stdin.write(r.frame_u8(fi / FPS).tobytes())
         if fi % 500 == 0:
