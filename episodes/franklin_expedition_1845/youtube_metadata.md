@@ -70,7 +70,7 @@ Bu video bir belgesel canlandırmasıdır: "CANLANDIRMA" etiketli görüntüler 
 - HMS Terror'dan sarı çiçekli tabak — Oaktree b — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Yellow_flower_plate_from_HMS_Terror.jpg
 - Buzun yukarı ittiği HMS Terror — George Back'ten sonra — Public domain
 - Victory Point notu, 1847–1848 — bilinmiyor — Public domain
-- Su altı fotoğrafları: kanal sahibinin sağladığı görseller (Parks Canada kaynaklı olduğu değerlendirildi; yayından önce izin/künye kontrol edilmeli)
+- Su altı ve enkaz fotoğrafları: © Parks Canada
 - Müzik ve ses efektleri: bu bölüm için prosedürel olarak üretildi.
 
 #FranklinSeferi #Tarih #BirGaripTarih
@@ -97,3 +97,4 @@ franklin seferi, franklin expedition, hms erebus, hms terror, kuzeybatı geçidi
 ## Yayın notları
 - YouTube Studio'da **"Değiştirilmiş veya sentetik içerik"** kutusu işaretlenmeli (gerçekçi yapay zekâ canlandırmaları ve sentetik ses içerir).
 - Yayın işlemi kullanıcı onayına bırakılmıştır; video yüklenmedi.
+- Açıklamadaki "© Parks Canada" satırı, su altı fotoğrafları (u02, u14, u15) için izin ve künye doğrulandıktan sonra geçerlidir.

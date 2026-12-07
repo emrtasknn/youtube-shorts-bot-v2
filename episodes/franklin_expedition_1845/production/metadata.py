@@ -94,7 +94,7 @@ Bu video bir belgesel canlandırmasıdır: "CANLANDIRMA" etiketli görüntüler 
 
 🖼 GÖRSEL KÜNYELERİ (Wikimedia Commons)
 {chr(10).join(img_credits)}
-- Su altı fotoğrafları: kanal sahibinin sağladığı görseller (Parks Canada kaynaklı olduğu değerlendirildi; yayından önce izin/künye kontrol edilmeli)
+- Su altı ve enkaz fotoğrafları: © Parks Canada
 - Müzik ve ses efektleri: bu bölüm için prosedürel olarak üretildi.
 
 #FranklinSeferi #Tarih #BirGaripTarih
@@ -129,6 +129,7 @@ Gerekçe: sayısal tezat (129 → 0) merak boşluğu yaratır; konu adını (Fra
 ## Yayın notları
 - YouTube Studio'da **"Değiştirilmiş veya sentetik içerik"** kutusu işaretlenmeli (gerçekçi yapay zekâ canlandırmaları ve sentetik ses içerir).
 - Yayın işlemi kullanıcı onayına bırakılmıştır; video yüklenmedi.
+- Açıklamadaki "© Parks Canada" satırı, su altı fotoğrafları (u02, u14, u15) için izin ve künye doğrulandıktan sonra geçerlidir.
 """
     (EP / "youtube_metadata.md").write_text(md)
     print("metadata ok")
