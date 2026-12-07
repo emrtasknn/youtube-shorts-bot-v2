@@ -771,20 +771,10 @@
    "tts_text": "İlk kış Biçi Adası'nda geçiyor. Üç genç adam burada ölüyor: Con Torinktın, Con Hartnıl ve Vilyım Breyn. Mezarları bugün hâlâ orada.",
    "shots": [
     {
-     "source": "generated",
-     "id": "g20",
-     "label": "CANLANDIRMA",
-     "move": "in",
-     "image_prompt": "three simple wooden grave headboards on a barren gravel beach, snow, bleak arctic island, two frozen ships far away in the bay, dim light, cold blue tones",
-     "seed": 220,
-     "video_prompt": "slow cinematic camera move, three simple wooden grave headboards on a barren gravel beach, snow, bleak arctic island, two frozen ships far away in the bay, dim light, cold blue tones",
-     "file": "assets/generated/g20.png"
-    },
-    {
      "source": "archive",
      "id": "beechey_island",
      "label": "GÜNÜMÜZ · Beechey Adası mezarları",
-     "move": "right",
+     "move": "in",
      "file": "assets/archive/beechey_island"
     }
    ],
@@ -2340,11 +2330,6 @@
    "prompt": "two 1840s three-masted wooden naval ships sailing away into thick arctic fog, silhouettes fading, dark water, ominous, cold blue tones",
    "seed": 7,
    "video_prompt": "slow cinematic camera move, two 1840s three-masted wooden naval ships sailing away into thick arctic fog, silhouettes fading, dark water, ominous, cold blue tones"
-  },
-  "g20": {
-   "prompt": "three simple wooden grave headboards on a barren gravel beach, snow, bleak arctic island, two frozen ships far away in the bay, dim light, cold blue tones",
-   "seed": 220,
-   "video_prompt": "slow cinematic camera move, three simple wooden grave headboards on a barren gravel beach, snow, bleak arctic island, two frozen ships far away in the bay, dim light, cold blue tones"
   },
   "g21": {
    "prompt": "macro close-up of a single old corroded 1840s food tin can on dark wood, thick lead solder seam dripping down the side, dramatic side light",

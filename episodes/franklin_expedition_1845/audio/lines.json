@@ -1,0 +1,58 @@
+{
+ "S01_0": {
+  "scene": "S01",
+  "index": 0,
+  "text": "Burada iki gemi var.",
+  "tts": "Burada iki gemi var.",
+  "file": "audio/lines/S01_0.wav",
+  "duration": 1.121
+ },
+ "S01_1": {
+  "scene": "S01",
+  "index": 1,
+  "text": "Kraliyet Donanması'nın en sağlam iki gemisi.",
+  "tts": "Kraliyet Donanması'nın en sağlam iki gemisi.",
+  "file": "audio/lines/S01_1.wav",
+  "duration": 2.476
+ },
+ "S01_2": {
+  "scene": "S01",
+  "index": 2,
+  "text": "İçlerinde hâlâ aylarca yetecek erzak bulunuyor.",
+  "tts": "İçlerinde hâlâ aylarca yetecek erzak bulunuyor.",
+  "file": "audio/lines/S01_2.wav",
+  "duration": 2.825
+ },
+ "S01_3": {
+  "scene": "S01",
+  "index": 3,
+  "text": "Ama şimdi ikisi de terk edilmiş.",
+  "tts": "Ama şimdi ikisi de terk edilmiş.",
+  "file": "audio/lines/S01_3.wav",
+  "duration": 1.731
+ },
+ "S02_0": {
+  "scene": "S02",
+  "index": 0,
+  "text": "Buzun üzerinde güneye uzanan izler var.",
+  "tts": "Buzun üzerinde güneye uzanan izler var.",
+  "file": "audio/lines/S02_0.wav",
+  "duration": 2.163
+ },
+ "S02_1": {
+  "scene": "S02",
+  "index": 1,
+  "text": "Ağır kızakların izleri.",
+  "tts": "Ağır kızakların izleri.",
+  "file": "audio/lines/S02_1.wav",
+  "duration": 1.291
+ },
+ "S02_2": {
+  "scene": "S02",
+  "index": 2,
+  "text": "Kızakların üstüne bağlanmış filikaların.",
+  "tts": "Kızakların üstüne bağlanmış filikaların.",
+  "file": "audio/lines/S02_2.wav",
+  "duration": 2.063
+ }
+}

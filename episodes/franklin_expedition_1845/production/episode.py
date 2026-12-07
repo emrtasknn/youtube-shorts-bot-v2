@@ -195,8 +195,7 @@ scene("S21", 4, "Bu, Avrupalıların onları son görüşü. Bundan sonrası iç
       camera="Geri çekilme, sis", avatar="Yok", place="Lancaster Boğazı", light="Sis", mood="Kayboluş",
       sfx=["fog_horn_far", "wind_mid"], music="hit_low", transition="dip_black")
 scene("S22", 4, "İlk kış Beechey Adası'nda geçiyor. Üç genç adam burada ölüyor: John Torrington, John Hartnell ve William Braine. Mezarları bugün hâlâ orada.",
-      [(g("g20", "three simple wooden grave headboards on a barren gravel beach, snow, bleak arctic island, two frozen ships far away in the bay, dim light, " + STYLE, 220), "in"),
-       ("arc:beechey_island", "right")],
+      [("arc:beechey_island", "in")],
       camera="Mezarlara itme", avatar="Yok", place="Beechey Adası", light="Kutup alacakaranlığı", mood="Yas",
       sfx=["wind_strong"], music="lament")
 scene("S23", 4, "Yaklaşık yüz kırk yıl sonra bu mezarlar açıldığında, bilim insanları cesetlerde yüksek miktarda kurşun buldu. Kaynağı konservelerin lehimi miydi, yoksa geminin su sistemi mi? Kurşunun ölümlerdeki payı bugün hâlâ tartışılıyor.",
