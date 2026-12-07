@@ -367,7 +367,7 @@ def bed(name: str, d: float) -> np.ndarray | None:
 
 ONESHOT = {
     "riser": lambda: riser(3.0), "whoosh_big": lambda: whoosh(1.8), "hit_low": lambda: boom(2.5, 45, 0.6),
-    "paper": paper, "metal_tin": tin, "bell_toll": lambda: bell(midi(50), 7, 0.9) + bell(midi(62), 6, 0.3),
+    "paper": paper, "metal_tin": tin, "bell_toll": lambda: bell(midi(50), 7, 0.9) + np.pad(bell(midi(62), 6, 0.3), (0, SR)),
     "bell_soft": lambda: bell(midi(67), 6, 0.6), "fog_horn_far": horn, "splash": splash,
     "cough_far": lambda: np.zeros(1),
 }

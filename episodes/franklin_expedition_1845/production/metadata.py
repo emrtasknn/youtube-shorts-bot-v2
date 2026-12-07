@@ -78,7 +78,7 @@ Gerekçe: sayısal tezat (129 → 0) merak boşluğu yaratır; konu adını (Fra
 ## Thumbnail
 - Dosya: `thumbnail.png` (1280×720)
 - Metin: **{thumb_text.replace(chr(10), ' / ')}** — iki satır, büyük, yüksek kontrast; mobilde okunur.
-- Görsel: buzda terk edilmiş iki gemi + sırtı dönük zaman yolcusu (yapay zekâ canlandırması).
+- Görsel: buza sıkışmış bir sefer gemisi + sırtı dönük zaman yolcusu (yapay zekâ canlandırması; arşiv görüntüsü değildir).
 
 ## Açıklama
 ```

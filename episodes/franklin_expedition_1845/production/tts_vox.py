@@ -8,6 +8,7 @@ One reference voice is cloned for every sentence so the narrator stays identical
 from __future__ import annotations
 
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -76,7 +77,7 @@ def lines(ref: str, only: set[str] | None = None) -> None:
             fn = out_dir / f"{key}.wav"
             if fn.exists() and (only is None or key not in only):
                 continue
-            torch.manual_seed(7 + k)
+            torch.manual_seed(7 + k + int(os.environ.get("SEED_OFFSET", "0")))
             wav = m.generate(text=tt, prompt_wav_path=ref, prompt_text=REF_TEXT,
                              cfg_value=2.0, inference_timesteps=10)
             x = trim(np.asarray(wav, np.float32), sr)
