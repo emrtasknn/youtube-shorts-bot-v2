@@ -1,0 +1,105 @@
+"""Writes ../youtube_metadata.md using real chapter times from build/timeline.json."""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+EP = HERE.parent
+
+TITLES = [
+    "129 Kişi Kuzeye Gitti, Hiçbiri Dönmedi: Franklin Seferi'nin Gizemi",
+    "Buzun Yuttuğu Gemiler: Franklin Seferi (1845) | Bir Garip Tarih",
+    "Erebus ve Terror: 160 Yıl Kayıp Kalan İki Gemi",
+    "Kuzey Kutbu'nda Kaybolan Sefer: Geriye Tek Bir Not Kaldı",
+    "Zaman Yolcusu 1845'e Gidiyor: Franklin Seferi'nin Son Günleri",
+]
+BEST = 0
+TAGS = ["franklin seferi", "franklin expedition", "hms erebus", "hms terror", "kuzeybatı geçidi",
+        "northwest passage", "kuzey kutbu", "arktik", "tarih belgeseli", "türkçe belgesel", "gizemli tarih",
+        "kayıp sefer", "1845", "victory point notu", "inuit", "batık gemi", "parks canada", "john franklin",
+        "francis crozier", "kral william adası", "bir garip tarih", "zaman yolcusu", "tarih gizemleri"]
+
+
+def ts(t: float) -> str:
+    t = int(t)
+    return f"{t // 60}:{t % 60:02d}"
+
+
+def main() -> None:
+    tl = json.loads((HERE / "build/timeline.json").read_text())
+    credits = json.loads((EP / "assets/archive/credits.json").read_text())
+    used = set()
+    for s in tl["scenes"]:
+        for sh in s["shots"]:
+            if sh["source"] == "archive":
+                used.add(sh["id"])
+    ch = [f"0:00 {tl['chapters'][0]['title']}"] + [f"{ts(c['t'])} {c['title']}" for c in tl["chapters"][1:]]
+    img_credits = []
+    for k in sorted(used):
+        c = credits[k]
+        artist = c["artist"].strip() or "bilinmiyor"
+        img_credits.append(f"- {c['title'].replace('File:', '')} — {artist} — {c['license']} — {c['source']}")
+    desc = f"""1845'te Kuzeybatı Geçidi'ni bulmak için yola çıkan HMS Erebus ve HMS Terror, 129 kişiyle birlikte Arktik'te kayboldu. Geriye tek bir yazılı belge kaldı. Bu bölümde anonim bir zaman yolcusuyla 1845'e gidiyor; buzlara sıkışan gemileri, terk kararını, İnuit tanıklıklarını ve 2014–2016'da bulunan enkazları izliyoruz.
+
+Bu video bir belgesel canlandırmasıdır: "CANLANDIRMA" etiketli görüntüler ve anlatıcı sesi yapay zekâ ile üretilmiştir; "ARŞİV" etiketli görseller dönemin gerçek belge ve eserleridir. Zaman yolcusu kurgusal bir anlatıcıdır.
+
+⏱ BÖLÜMLER
+{chr(10).join(ch)}
+
+📚 KAYNAKÇA
+- Parks Canada — Wrecks of HMS Erebus and HMS Terror National Historic Site
+- Royal Museums Greenwich — Franklin Expedition koleksiyonu
+- Victory Point notu (1847–1848), National Maritime Museum, Greenwich
+- F. L. McClintock, The Voyage of the 'Fox' in the Arctic Seas (1859)
+- O. Beattie & J. Geiger, Frozen in Time (1987)
+- D. C. Woodman, Unravelling the Franklin Mystery: Inuit Testimony (1991)
+- D. H. Eber, Encounters on the Passage: Inuit Meet the Explorers (2008)
+- S. Mays & O. Beattie (2015), International Journal of Osteoarchaeology
+- D. Stenton vd., University of Waterloo — DNA kimliklendirmeleri (2021–2026)
+- Wikipedia: Franklin's lost expedition, HMS Erebus (1826), HMS Terror (1813)
+
+🖼 GÖRSEL KÜNYELERİ (Wikimedia Commons)
+{chr(10).join(img_credits)}
+- Su altı fotoğrafları: kanal sahibinin sağladığı görseller (Parks Canada kaynaklı olduğu değerlendirildi; yayından önce izin/künye kontrol edilmeli)
+- Müzik ve ses efektleri: bu bölüm için prosedürel olarak üretildi.
+
+#FranklinSeferi #Tarih #BirGaripTarih
+"""
+    thumb_text = "129 GİTTİ\n0 DÖNDÜ"
+    md = f"""# YouTube Paketi — Franklin Keşif Seferi (1845)
+
+## Başlık alternatifleri
+{chr(10).join(f"{i + 1}. {t}" for i, t in enumerate(TITLES))}
+
+**Önerilen başlık:** {TITLES[BEST]}
+Gerekçe: sayısal tezat (129 → 0) merak boşluğu yaratır; konu adını (Franklin Seferi) aramada yakalar; 70 karakterin altında.
+
+## Thumbnail
+- Dosya: `thumbnail.png` (1280×720)
+- Metin: **{thumb_text.replace(chr(10), ' / ')}** — iki satır, büyük, yüksek kontrast; mobilde okunur.
+- Görsel: buzda terk edilmiş iki gemi + sırtı dönük zaman yolcusu (yapay zekâ canlandırması).
+
+## Açıklama
+```
+{desc}```
+
+## Etiketler
+{", ".join(TAGS)}
+
+## Bölüm zamanları
+{chr(10).join(ch)}
+
+## Altyazı
+`subtitles.srt` — Türkçe, cümle bazlı, seslendirme zamanlarından üretildi. MP4 içinde de yumuşak altyazı izi (tur) olarak gömülü. YouTube'a "Türkçe" altyazı olarak yüklenmeli.
+
+## Yayın notları
+- YouTube Studio'da **"Değiştirilmiş veya sentetik içerik"** kutusu işaretlenmeli (gerçekçi yapay zekâ canlandırmaları ve sentetik ses içerir).
+- Yayın işlemi kullanıcı onayına bırakılmıştır; video yüklenmedi.
+"""
+    (EP / "youtube_metadata.md").write_text(md)
+    print("metadata ok")
+
+
+if __name__ == "__main__":
+    main()

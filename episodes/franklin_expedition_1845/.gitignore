@@ -1,0 +1,3 @@
+production/build/
+assets/generated/_base_*
+__pycache__/

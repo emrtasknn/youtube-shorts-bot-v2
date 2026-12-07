@@ -1,0 +1,2500 @@
+{
+ "episode": "franklin_expedition_1845",
+ "scenes": [
+  {
+   "id": "S01",
+   "chapter": 1,
+   "chapter_title": "Soğuk Açılış",
+   "narration": "Burada iki gemi var. Kraliyet Donanması'nın en sağlam iki gemisi. İçlerinde hâlâ aylarca yetecek erzak bulunuyor. Ama şimdi ikisi de terk edilmiş.",
+   "camera": "Geniş, arkadan; yavaş ileri itme",
+   "avatar": "Kadrajın ortasında, sırtı dönük",
+   "place": "Victoria Boğazı, Nisan 1848",
+   "lighting": "Soluk şafak, düşük güneş",
+   "atmosphere": "Sessiz, ürkütücü",
+   "sfx": [
+    "wind_strong",
+    "ice_creak"
+   ],
+   "music": "drone_low",
+   "transition": "fade_in",
+   "tts_text": "Burada iki gemi var. Kraliyet Donanması'nın en sağlam iki gemisi. İçlerinde hâlâ aylarca yetecek erzak bulunuyor. Ama şimdi ikisi de terk edilmiş.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g01",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "image_prompt": "wide shot, lone man seen from behind in a long dark wool greatcoat and scarf, standing on frozen sea ice looking at two 1840s three-masted wooden naval ships locked in pack ice in the distance, pale dawn, blowing snow, cold blue tones",
+     "seed": 21,
+     "video_prompt": "slow cinematic camera move, wide shot, lone man seen from behind in a long dark wool greatcoat and scarf, standing on frozen sea ice looking at two 1840s three-masted wooden naval ships locked in pack ice in the distance, pale dawn, blowing snow, cold blue tones",
+     "file": "assets/generated/g01.png"
+    },
+    {
+     "source": "generated",
+     "id": "g02",
+     "label": "CANLANDIRMA",
+     "move": "right",
+     "image_prompt": "two 1840s three-masted wooden naval ships abandoned and locked in pack ice, empty decks, snow drifting over the bulwarks, no people, grey arctic dawn, cold blue tones",
+     "seed": 5,
+     "video_prompt": "slow cinematic camera move, two 1840s three-masted wooden naval ships abandoned and locked in pack ice, empty decks, snow drifting over the bulwarks, no people, grey arctic dawn, cold blue tones",
+     "file": "assets/generated/g02.png"
+    }
+   ],
+   "prev": null,
+   "next": "S02"
+  },
+  {
+   "id": "S02",
+   "chapter": 1,
+   "chapter_title": "Soğuk Açılış",
+   "narration": "Buzun üzerinde güneye uzanan izler var. Ağır kızakların izleri. Kızakların üstüne bağlanmış filikaların. Yüz beş adam, Arktik'in en soğuk baharında yürümeye başladı. Önlerinde yüzlerce kilometre buz ve taş vardı.",
+   "camera": "POV, aşağıdan ufka tilt",
+   "avatar": "POV (görünmez)",
+   "place": "Kral William Adası açıkları",
+   "lighting": "Bulutlu, düz ışık",
+   "atmosphere": "Gerilim",
+   "sfx": [
+    "wind_strong",
+    "footsteps_snow"
+   ],
+   "music": "drone_low",
+   "transition": "crossfade",
+   "tts_text": "Buzun üzerinde güneye uzanan izler var. Ağır kızakların izleri. Kızakların üstüne bağlanmış filikaların. Yüz beş adam, Arktik'in en soğuk baharında yürümeye başladı. Önlerinde yüzlerce kilometre buz ve taş vardı.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g03",
+     "label": "CANLANDIRMA",
+     "move": "up",
+     "image_prompt": "first-person view looking down at deep sledge runner tracks and many boot prints in snow leading south across sea ice toward the horizon, overcast arctic light, cold blue tones",
+     "seed": 8,
+     "video_prompt": "slow cinematic camera move, first-person view looking down at deep sledge runner tracks and many boot prints in snow leading south across sea ice toward the horizon, overcast arctic light, cold blue tones",
+     "file": "assets/generated/g03.png"
+    },
+    {
+     "source": "user",
+     "id": "u07",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "file": "assets/user/u07"
+    }
+   ],
+   "prev": "S01",
+   "next": "S03"
+  },
+  {
+   "id": "S03",
+   "chapter": 1,
+   "chapter_title": "Soğuk Açılış",
+   "narration": "Ve yola çıkan yüz yirmi dokuz kişiden hiçbiri evine dönemedi. Peki ne oldu? Zamanının en iyi donatılmış keşif seferi, nasıl iz bırakmadan kayboldu? Bunu öğrenmenin tek bir yolu var.",
+   "camera": "POV yakın plan, saat",
+   "avatar": "Eller ve saat",
+   "place": "Buz",
+   "lighting": "Saatten gelen mavi ışık",
+   "atmosphere": "Merak",
+   "sfx": [
+    "clock_tick",
+    "riser"
+   ],
+   "music": "drone_rise",
+   "transition": "flash_title",
+   "tts_text": "Ve yola çıkan yüz yirmi dokuz kişiden hiçbiri evine dönemedi. Peki ne oldu? Zamanının en iyi donatılmış keşif seferi, nasıl iz bırakmadan kayboldu? Bunu öğrenmenin tek bir yolu var.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g04",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "image_prompt": "first-person view, dark leather gloved hands holding an ornate antique brass pocket watch with glowing blue light inside its face, snow falling, arctic ice background out of focus, cold blue tones",
+     "seed": 3,
+     "video_prompt": "slow cinematic camera move, first-person view, dark leather gloved hands holding an ornate antique brass pocket watch with glowing blue light inside its face, snow falling, arctic ice background out of focus, cold blue tones",
+     "file": "assets/generated/g04.png"
+    }
+   ],
+   "prev": "S02",
+   "next": "S04"
+  },
+  {
+   "id": "S04",
+   "chapter": 2,
+   "chapter_title": "Günümüz ve Zaman Yolculuğu",
+   "narration": "Ben bir zaman yolcusuyum. Adımı bilmenize gerek yok. Benim işim, tarihin cevapsız bıraktığı yerlere gitmek.",
+   "camera": "Arkadan takip",
+   "avatar": "Sırtı dönük, yürüyor",
+   "place": "Nunavut, günümüz",
+   "lighting": "Arktik yaz, soğuk gün ışığı",
+   "atmosphere": "Sakin, gizemli",
+   "sfx": [
+    "wind_soft",
+    "waves_soft"
+   ],
+   "music": "theme_soft",
+   "transition": "crossfade",
+   "tts_text": "Ben bir zaman yolcusuyum. Adımı bilmenize gerek yok. Benim işim, tarihin cevapsız bıraktığı yerlere gitmek.",
+   "shots": [
+    {
+     "source": "user",
+     "id": "u01",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "file": "assets/user/u01"
+    },
+    {
+     "source": "generated",
+     "id": "g05",
+     "label": "CANLANDIRMA",
+     "move": "left",
+     "image_prompt": "lone man seen from behind in a long dark wool greatcoat and scarf, walking along a rocky arctic shoreline in summer, small modern Inuit hamlet with colorful houses in the distance, calm grey sea, present day, cold blue tones",
+     "seed": 14,
+     "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf, walking along a rocky arctic shoreline in summer, small modern Inuit hamlet with colorful houses in the distance, calm grey sea, present day, cold blue tones",
+     "file": "assets/generated/g05.png"
+    }
+   ],
+   "prev": "S03",
+   "next": "S05"
+  },
+  {
+   "id": "S05",
+   "chapter": 2,
+   "chapter_title": "Günümüz ve Zaman Yolculuğu",
+   "narration": "Kanada'nın Nunavut bölgesinde, Kral William Adası'nın açıklarında, denizin dibinde iki gemi yatıyor. Biri on bir, diğeri yirmi dört metre derinlikte.",
+   "camera": "Su yüzeyinden su altına geçiş",
+   "avatar": "Yok",
+   "place": "Kraliçe Maud Körfezi, günümüz",
+   "lighting": "Doğal",
+   "atmosphere": "Keşif",
+   "sfx": [
+    "waves_soft",
+    "underwater"
+   ],
+   "music": "theme_soft",
+   "transition": "crossfade",
+   "tts_text": "Kanada'nın Nunavut bölgesinde, Kral Vilyım Adası'nın açıklarında, denizin dibinde iki gemi yatıyor. Biri on bir, diğeri yirmi dört metre derinlikte.",
+   "shots": [
+    {
+     "source": "archive",
+     "id": "erebus_barge_2019",
+     "label": "GÜNÜMÜZ · Erebus enkazı üzerinde Parks Canada, 2019",
+     "move": "right",
+     "file": "assets/archive/erebus_barge_2019"
+    },
+    {
+     "source": "user",
+     "id": "u02",
+     "label": "GÜNÜMÜZ · Arktik'te enkaz dalışı",
+     "move": "in",
+     "file": "assets/user/u02"
+    }
+   ],
+   "prev": "S04",
+   "next": "S06"
+  },
+  {
+   "id": "S06",
+   "chapter": 2,
+   "chapter_title": "Günümüz ve Zaman Yolculuğu",
+   "narration": "Yüz altmış yıldan uzun süre kimse onları bulamadı. Sonunda onlara giden yolu gösteren şey, bu topraklarda yaşayan İnuit'in kuşaklar boyunca anlattığı hikâyeler oldu.",
+   "camera": "Geniş çevre",
+   "avatar": "Yok",
+   "place": "Gjoa Haven çevresi",
+   "lighting": "Altın saat",
+   "atmosphere": "Saygılı, merak",
+   "sfx": [
+    "wind_soft"
+   ],
+   "music": "theme_soft",
+   "transition": "crossfade",
+   "tts_text": "Yüz altmış yıldan uzun süre kimse onları bulamadı. Sonunda onlara giden yolu gösteren şey, bu topraklarda yaşayan İnuit'in kuşaklar boyunca anlattığı hikâyeler oldu.",
+   "shots": [
+    {
+     "source": "archive",
+     "id": "inuit_guardians",
+     "label": "GÜNÜMÜZ · Gjoa Haven'lı İnuit koruyucular, 2019",
+     "move": "in",
+     "file": "assets/archive/inuit_guardians"
+    },
+    {
+     "source": "generated",
+     "id": "g06",
+     "label": "CANLANDIRMA",
+     "move": "right",
+     "image_prompt": "vast empty arctic tundra coastline at golden hour, inukshuk stone figure in the foreground, sea with floating ice, present day, cold blue tones",
+     "seed": 4,
+     "video_prompt": "slow cinematic camera move, vast empty arctic tundra coastline at golden hour, inukshuk stone figure in the foreground, sea with floating ice, present day, cold blue tones",
+     "file": "assets/generated/g06.png"
+    }
+   ],
+   "prev": "S05",
+   "next": "S07"
+  },
+  {
+   "id": "S07",
+   "chapter": 2,
+   "chapter_title": "Günümüz ve Zaman Yolculuğu",
+   "narration": "Ama hikâyenin sonunu anlamak için başına gitmem gerekiyor. Saati geri çeviriyorum. Bin sekiz yüz kırk beş.",
+   "camera": "Aşırı yakın plan, POV",
+   "avatar": "Eller",
+   "place": "Zaman geçişi",
+   "lighting": "Mavi parlama",
+   "atmosphere": "Geçiş",
+   "sfx": [
+    "clock_tick",
+    "whoosh_big"
+   ],
+   "music": "rise_hit",
+   "transition": "flash_white",
+   "tts_text": "Ama hikâyenin sonunu anlamak için başına gitmem gerekiyor. Saati geri çeviriyorum. Bin sekiz yüz kırk beş.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g07",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "image_prompt": "extreme close-up of an antique brass pocket watch, hands spinning backwards, glowing blue light, gloved fingers turning the crown, motion blur, dark background",
+     "seed": 9,
+     "video_prompt": "slow cinematic camera move, extreme close-up of an antique brass pocket watch, hands spinning backwards, glowing blue light, gloved fingers turning the crown, motion blur, dark background",
+     "file": "assets/generated/g07.png"
+    }
+   ],
+   "prev": "S06",
+   "next": "S08"
+  },
+  {
+   "id": "S08",
+   "chapter": 3,
+   "chapter_title": "1845 İngiltere'si",
+   "narration": "Thames Nehri, Greenhithe. On dokuz Mayıs bin sekiz yüz kırk beş sabahı.",
+   "camera": "Arkadan, rıhtım üzerinde",
+   "avatar": "Kalabalığın içinde, sırtı dönük",
+   "place": "Greenhithe, Kent",
+   "lighting": "Sabah sisi, sıcak güneş",
+   "atmosphere": "Umut, tören",
+   "sfx": [
+    "crowd_harbor",
+    "gulls",
+    "water_lap"
+   ],
+   "music": "theme_warm",
+   "transition": "crossfade",
+   "tts_text": "Tems Nehri, Grinhayt. On dokuz Mayıs bin sekiz yüz kırk beş sabahı.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g08",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "image_prompt": "lone man seen from behind in a long dark wool greatcoat and scarf on a crowded 1845 Thames quayside, two 1840s three-masted wooden naval ships moored, Victorian crowd in top hats, morning mist, warm sun",
+     "seed": 31,
+     "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf on a crowded 1845 Thames quayside, two 1840s three-masted wooden naval ships moored, Victorian crowd in top hats, morning mist, warm sun",
+     "file": "assets/generated/g08.png"
+    },
+    {
+     "source": "archive",
+     "id": "erebus_terror_1845_iln",
+     "label": "ARŞİV · Illustrated London News, 1845",
+     "move": "left",
+     "file": "assets/archive/erebus_terror_1845_iln"
+    }
+   ],
+   "prev": "S07",
+   "next": "S09"
+  },
+  {
+   "id": "S09",
+   "chapter": 3,
+   "chapter_title": "1845 İngiltere'si",
+   "narration": "İngiltere o yıllarda denizlerin hâkimi. Ama haritada hâlâ bir boşluk var: Atlantik'i Pasifik'e kuzeyden bağlayacağına inanılan Kuzeybatı Geçidi. Yüzyıllardır aranıyor. Ve şimdiye kadar kimse baştan sona geçemedi.",
+   "camera": "Masa üstü yakın plan",
+   "avatar": "Yok",
+   "place": "Amirallik",
+   "lighting": "Mum ışığı",
+   "atmosphere": "Merak",
+   "sfx": [
+    "paper",
+    "room_tone"
+   ],
+   "music": "theme_warm",
+   "transition": "crossfade",
+   "tts_text": "İngiltere o yıllarda denizlerin hâkimi. Ama haritada hâlâ bir boşluk var: Atlantik'i Pasifik'e kuzeyden bağlayacağına inanılan Kuzeybatı Geçidi. Yüzyıllardır aranıyor. Ve şimdiye kadar kimse baştan sona geçemedi.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g09",
+     "label": "CANLANDIRMA",
+     "move": "drift",
+     "image_prompt": "antique 1840s nautical chart of the Canadian Arctic archipelago on a wooden table, brass dividers, candle light, unexplored blank areas, ink, parchment, close-up",
+     "seed": 2,
+     "video_prompt": "slow cinematic camera move, antique 1840s nautical chart of the Canadian Arctic archipelago on a wooden table, brass dividers, candle light, unexplored blank areas, ink, parchment, close-up",
+     "file": "assets/generated/g09.png"
+    },
+    {
+     "source": "archive",
+     "id": "map_route",
+     "label": "HARİTA · Seferin tahmini rotası",
+     "move": "in",
+     "file": "assets/archive/map_route"
+    }
+   ],
+   "prev": "S08",
+   "next": "S10"
+  },
+  {
+   "id": "S10",
+   "chapter": 3,
+   "chapter_title": "1845 İngiltere'si",
+   "narration": "Amirallik'te seksen iki yaşındaki John Barrow, bu geçidi bulmayı hayatının işi saymış. Bu sefer, onun son büyük hamlesi. Başında elli dokuz yaşındaki Sir John Franklin var. Kuzeyi daha önce de görmüş bir adam. Yıllar önceki bir kara seferinde açlıktan çizmelerinin derisini yediği anlatılır.",
+   "camera": "Portre üzerinde yavaş itme",
+   "avatar": "Yok",
+   "place": "Arşiv",
+   "lighting": "Arşiv",
+   "atmosphere": "Ciddi",
+   "sfx": [
+    "room_tone"
+   ],
+   "music": "theme_warm",
+   "transition": "crossfade",
+   "tts_text": "Amirallik'te seksen iki yaşındaki Con Barrow, bu geçidi bulmayı hayatının işi saymış. Bu sefer, onun son büyük hamlesi. Başında elli dokuz yaşındaki Sör Con Frenklin var. Kuzeyi daha önce de görmüş bir adam. Yıllar önceki bir kara seferinde açlıktan çizmelerinin derisini yediği anlatılır.",
+   "shots": [
+    {
+     "source": "archive",
+     "id": "franklin_1845_dag",
+     "label": "ARŞİV · Sir John Franklin, dagerreyotip, 1845",
+     "move": "in",
+     "file": "assets/archive/franklin_1845_dag"
+    }
+   ],
+   "prev": "S09",
+   "next": "S11"
+  },
+  {
+   "id": "S11",
+   "chapter": 3,
+   "chapter_title": "1845 İngiltere'si",
+   "narration": "Yanında iki deneyimli kaptan var: Erebus'ta James Fitzjames, Terror'da ise daha önce Antarktika buzlarını görmüş İrlandalı Francis Crozier.",
+   "camera": "Portreler",
+   "avatar": "Yok",
+   "place": "Arşiv",
+   "lighting": "Arşiv",
+   "atmosphere": "Tanıtım",
+   "sfx": [
+    "room_tone"
+   ],
+   "music": "theme_warm",
+   "transition": "crossfade",
+   "tts_text": "Yanında iki deneyimli kaptan var: Erebus'ta Ceyms Fitsceyms, Teror'da ise daha önce Antarktika buzlarını görmüş İrlandalı Frensis Krozyır.",
+   "shots": [
+    {
+     "source": "archive",
+     "id": "fitzjames",
+     "label": "ARŞİV · James Fitzjames, 1845",
+     "move": "in",
+     "file": "assets/archive/fitzjames"
+    },
+    {
+     "source": "archive",
+     "id": "crozier",
+     "label": "ARŞİV · Francis Crozier",
+     "move": "in",
+     "file": "assets/archive/crozier"
+    }
+   ],
+   "prev": "S10",
+   "next": "S12"
+  },
+  {
+   "id": "S12",
+   "chapter": 3,
+   "chapter_title": "1845 İngiltere'si",
+   "narration": "Gemiler de sıradan değil. Erebus ve Terror, düşman kıyılarını bombalamak için yapılmış, kalın gövdeli bomba gemileri. İkisi de birkaç yıl önce Antarktika'dan sağ salim dönmüştü. Terror ise daha da yaşlı: Bin sekiz yüz on üçte denize indirilmiş ve bin sekiz yüz on iki Savaşı'nda Amerikan kıyılarında çarpışmış bir gemi.",
+   "camera": "Tablolar üzerinde pan",
+   "avatar": "Yok",
+   "place": "Arşiv",
+   "lighting": "Arşiv",
+   "atmosphere": "Güç",
+   "sfx": [
+    "waves_mid",
+    "ship_creak"
+   ],
+   "music": "theme_warm",
+   "transition": "crossfade",
+   "tts_text": "Gemiler de sıradan değil. Erebus ve Teror, düşman kıyılarını bombalamak için yapılmış, kalın gövdeli bomba gemileri. İkisi de birkaç yıl önce Antarktika'dan sağ salim dönmüştü. Teror ise daha da yaşlı: Bin sekiz yüz on üçte denize indirilmiş ve bin sekiz yüz on iki Savaşı'nda Amerikan kıyılarında çarpışmış bir gemi.",
+   "shots": [
+    {
+     "source": "archive",
+     "id": "erebus_terror_antarctic",
+     "label": "ARŞİV · J. W. Carmichael, Antarktika'da Erebus ve Terror",
+     "move": "left",
+     "file": "assets/archive/erebus_terror_antarctic"
+    },
+    {
+     "source": "archive",
+     "id": "terror_back_iceberg",
+     "label": "ARŞİV · George Back, HMS Terror, 1836–37",
+     "move": "in",
+     "file": "assets/archive/terror_back_iceberg"
+    }
+   ],
+   "prev": "S11",
+   "next": "S13"
+  },
+  {
+   "id": "S13",
+   "chapter": 3,
+   "chapter_title": "1845 İngiltere'si",
+   "narration": "Bu sefer için ikisine de demiryolundan alınmış birer lokomotif motoru takıldı. Pruvalar demir plakalarla güçlendirildi. Kamaraları ısıtan bir buhar sistemi, binden fazla kitaplık bir kütüphane ve üç yıl yetecek erzak var.",
+   "camera": "İç mekân, yan kaydırma",
+   "avatar": "Yok",
+   "place": "Erebus, ambar",
+   "lighting": "Yağ lambaları, sıcak",
+   "atmosphere": "Teknoloji, güven",
+   "sfx": [
+    "engine_steam",
+    "ship_creak"
+   ],
+   "music": "theme_warm",
+   "transition": "crossfade",
+   "tts_text": "Bu sefer için ikisine de demiryolundan alınmış birer lokomotif motoru takıldı. Pruvalar demir plakalarla güçlendirildi. Kamaraları ısıtan bir buhar sistemi, binden fazla kitaplık bir kütüphane ve üç yıl yetecek erzak var.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g10",
+     "label": "CANLANDIRMA",
+     "move": "right",
+     "image_prompt": "interior of an 1840s wooden ship hold with a converted railway steam locomotive engine installed, brass gauges, iron pistons, oil lamps, coal, sailors in 1840s navy clothing working, 1840s",
+     "seed": 17,
+     "video_prompt": "slow cinematic camera move, interior of an 1840s wooden ship hold with a converted railway steam locomotive engine installed, brass gauges, iron pistons, oil lamps, coal, sailors in 1840s navy clothing working, 1840s",
+     "file": "assets/generated/g10.png"
+    },
+    {
+     "source": "generated",
+     "id": "g11",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "image_prompt": "cramped 1840s ship officers' cabin with a wooden bookshelf full of leather books, oil lamp, small stove, frost on the porthole, 1840s",
+     "seed": 6,
+     "video_prompt": "slow cinematic camera move, cramped 1840s ship officers' cabin with a wooden bookshelf full of leather books, oil lamp, small stove, frost on the porthole, 1840s",
+     "file": "assets/generated/g11.png"
+    }
+   ],
+   "prev": "S12",
+   "next": "S14"
+  },
+  {
+   "id": "S14",
+   "chapter": 3,
+   "chapter_title": "1845 İngiltere'si",
+   "narration": "Ambarlarda yaklaşık sekiz bin teneke konserve. O dönem için büyük bir yenilik. Ama bu konserveler, sefer kalkmadan yalnızca yedi hafta önce, aceleyle hazırlandı. Bu ayrıntıyı unutmayın.",
+   "camera": "Yakın plan, itme",
+   "avatar": "Yok",
+   "place": "Erebus, kiler",
+   "lighting": "Fener",
+   "atmosphere": "Uğursuz ipucu",
+   "sfx": [
+    "ship_creak",
+    "hit_low"
+   ],
+   "music": "tension_soft",
+   "transition": "crossfade",
+   "tts_text": "Ambarlarda yaklaşık sekiz bin teneke konserve. O dönem için büyük bir yenilik. Ama bu konserveler, sefer kalkmadan yalnızca yedi hafta önce, aceleyle hazırlandı. Bu ayrıntıyı unutmayın.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g12",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "image_prompt": "rows of hand-soldered 1840s tin food cans stacked in a dark wooden ship hold, lantern light, close-up of rough lead solder seams, 1840s",
+     "seed": 12,
+     "video_prompt": "slow cinematic camera move, rows of hand-soldered 1840s tin food cans stacked in a dark wooden ship hold, lantern light, close-up of rough lead solder seams, 1840s",
+     "file": "assets/generated/g12.png"
+    }
+   ],
+   "prev": "S13",
+   "next": "S15"
+  },
+  {
+   "id": "S15",
+   "chapter": 3,
+   "chapter_title": "1845 İngiltere'si",
+   "narration": "Gemilerde toplam yüz otuz dört kişi var. Rıhtımdaki kalabalığın içinde hiç kimse, bu adamların bir daha görülmeyeceğini düşünmüyor.",
+   "camera": "Geniş, geri çekilme",
+   "avatar": "Kalabalıkta",
+   "place": "Thames ağzı",
+   "lighting": "Sabah",
+   "atmosphere": "Veda",
+   "sfx": [
+    "crowd_harbor",
+    "gulls",
+    "waves_mid"
+   ],
+   "music": "theme_warm",
+   "transition": "dip_black",
+   "tts_text": "Gemilerde toplam yüz otuz dört kişi var. Rıhtımdaki kalabalığın içinde hiç kimse, bu adamların bir daha görülmeyeceğini düşünmüyor.",
+   "shots": [
+    {
+     "source": "archive",
+     "id": "crew_1845",
+     "label": "ARŞİV · Sefer subayları, 1845",
+     "move": "in",
+     "file": "assets/archive/crew_1845"
+    },
+    {
+     "source": "generated",
+     "id": "g13",
+     "label": "CANLANDIRMA",
+     "move": "out",
+     "image_prompt": "two 1840s three-masted wooden naval ships with sails set leaving the river Thames estuary in 1845, small boats, waving crowd on the shore, morning light, wide shot, 1840s",
+     "seed": 23,
+     "video_prompt": "slow cinematic camera move, two 1840s three-masted wooden naval ships with sails set leaving the river Thames estuary in 1845, small boats, waving crowd on the shore, morning light, wide shot, 1840s",
+     "file": "assets/generated/g13.png"
+    }
+   ],
+   "prev": "S14",
+   "next": "S16"
+  },
+  {
+   "id": "S16",
+   "chapter": 4,
+   "chapter_title": "Gemide Yaşam ve Keşif Hedefi",
+   "narration": "Orkney Adaları'nda son kez temiz su alınıyor. Otuz gün sonra Grönland kıyıları beliriyor.",
+   "camera": "Arkadan, küpeşte",
+   "avatar": "Küpeştede, sırtı dönük",
+   "place": "Davis Boğazı",
+   "lighting": "Bulutlu",
+   "atmosphere": "Uzaklaşma",
+   "sfx": [
+    "waves_mid",
+    "wind_mid",
+    "ship_creak"
+   ],
+   "music": "theme_sea",
+   "transition": "crossfade",
+   "tts_text": "Orkni Adaları'nda son kez temiz su alınıyor. Otuz gün sonra Grönland kıyıları beliriyor.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g14",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "image_prompt": "lone man seen from behind in a long dark wool greatcoat and scarf, standing at the wooden rail of an 1840s ship, looking at giant icebergs and the mountainous coast of Greenland, grey sea, cold blue tones",
+     "seed": 41,
+     "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf, standing at the wooden rail of an 1840s ship, looking at giant icebergs and the mountainous coast of Greenland, grey sea, cold blue tones",
+     "file": "assets/generated/g14.png"
+    },
+    {
+     "source": "archive",
+     "id": "erebus_terror_nz_1841",
+     "label": "ARŞİV · J. W. Carmichael, Erebus ve Terror, 1841",
+     "move": "left",
+     "file": "assets/archive/erebus_terror_nz_1841"
+    }
+   ],
+   "prev": "S15",
+   "next": "S17"
+  },
+  {
+   "id": "S17",
+   "chapter": 4,
+   "chapter_title": "Gemide Yaşam ve Keşif Hedefi",
+   "narration": "Disko Körfezi'nde, ikmal gemisinden on öküz kesilip taze et olarak gemilere taşınıyor. Beş adam hastalık nedeniyle eve gönderiliyor. Geriye yüz yirmi dokuz kişi kalıyor.",
+   "camera": "Geniş",
+   "avatar": "Yok",
+   "place": "Disko Körfezi, Grönland",
+   "lighting": "Kutup gündüzü",
+   "atmosphere": "Son temas",
+   "sfx": [
+    "waves_mid",
+    "gulls",
+    "oars"
+   ],
+   "music": "theme_sea",
+   "transition": "crossfade",
+   "tts_text": "Disko Körfezi'nde, ikmal gemisinden on öküz kesilip taze et olarak gemilere taşınıyor. Beş adam hastalık nedeniyle eve gönderiliyor. Geriye yüz yirmi dokuz kişi kalıyor.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g15",
+     "label": "CANLANDIRMA",
+     "move": "right",
+     "image_prompt": "1845 Disko Bay Greenland, two 1840s wooden naval ships and a supply ship anchored among small icebergs, rowing boats ferrying cargo, sailors in 1840s navy clothing, 1840s, cold blue tones",
+     "seed": 27,
+     "video_prompt": "slow cinematic camera move, 1845 Disko Bay Greenland, two 1840s wooden naval ships and a supply ship anchored among small icebergs, rowing boats ferrying cargo, sailors in 1840s navy clothing, 1840s, cold blue tones",
+     "file": "assets/generated/g15.png"
+    }
+   ],
+   "prev": "S16",
+   "next": "S18"
+  },
+  {
+   "id": "S18",
+   "chapter": 4,
+   "chapter_title": "Gemide Yaşam ve Keşif Hedefi",
+   "narration": "Denizciler burada ailelerine son mektuplarını yazıyor. Bu mektuplardan, Franklin'in gemide küfrü ve sarhoşluğu yasakladığını ve moralin yüksek olduğunu biliyoruz.",
+   "camera": "Yakın plan",
+   "avatar": "Yok",
+   "place": "Güverte altı",
+   "lighting": "Mum",
+   "atmosphere": "Duygusal",
+   "sfx": [
+    "quill",
+    "ship_creak"
+   ],
+   "music": "theme_soft",
+   "transition": "crossfade",
+   "tts_text": "Denizciler burada ailelerine son mektuplarını yazıyor. Bu mektuplardan, Frenklin'in gemide küfrü ve sarhoşluğu yasakladığını ve moralin yüksek olduğunu biliyoruz.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g16",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "image_prompt": "close-up of a sailor's hand writing a letter with a quill pen on paper by candle light below deck of an 1840s ship, ink pot, wooden table, 1840s",
+     "seed": 33,
+     "video_prompt": "slow cinematic camera move, close-up of a sailor's hand writing a letter with a quill pen on paper by candle light below deck of an 1840s ship, ink pot, wooden table, 1840s",
+     "file": "assets/generated/g16.png"
+    }
+   ],
+   "prev": "S17",
+   "next": "S19"
+  },
+  {
+   "id": "S19",
+   "chapter": 4,
+   "chapter_title": "Gemide Yaşam ve Keşif Hedefi",
+   "narration": "Güverte altındayım. Yağ lambalarının isi, ıslak yün ve katran kokusu. Hamaklar sıra sıra. Burada yüz kişiden fazlası, bir koridordan daha dar bir dünyada yaşıyor.",
+   "camera": "POV, ileri yürüme",
+   "avatar": "POV",
+   "place": "Erebus, alt güverte",
+   "lighting": "Loş lamba",
+   "atmosphere": "Klostrofobik",
+   "sfx": [
+    "ship_creak",
+    "crew_murmur",
+    "footsteps_wood"
+   ],
+   "music": "theme_soft",
+   "transition": "crossfade",
+   "tts_text": "Güverte altındayım. Yağ lambalarının isi, ıslak yün ve katran kokusu. Hamaklar sıra sıra. Burada yüz kişiden fazlası, bir koridordan daha dar bir dünyada yaşıyor.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g17",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "image_prompt": "first-person view walking through the cramped lower deck of an 1840s Royal Navy ship, rows of hanging hammocks, sailors resting, oil lamps, low wooden beams, 1840s",
+     "seed": 19,
+     "video_prompt": "slow cinematic camera move, first-person view walking through the cramped lower deck of an 1840s Royal Navy ship, rows of hanging hammocks, sailors resting, oil lamps, low wooden beams, 1840s",
+     "file": "assets/generated/g17.png"
+    }
+   ],
+   "prev": "S18",
+   "next": "S20"
+  },
+  {
+   "id": "S20",
+   "chapter": 4,
+   "chapter_title": "Gemide Yaşam ve Keşif Hedefi",
+   "narration": "Temmuz sonunda, Baffin Körfezi'nde iki balina gemisi Erebus ve Terror'a rastlıyor. Gemiler, Lancaster Boğazı'na geçmek için buzun açılmasını bekliyor.",
+   "camera": "Geniş",
+   "avatar": "Yok",
+   "place": "Baffin Körfezi",
+   "lighting": "Gece yarısı güneşi",
+   "atmosphere": "Bekleyiş",
+   "sfx": [
+    "waves_soft",
+    "ice_light"
+   ],
+   "music": "theme_sea",
+   "transition": "crossfade",
+   "tts_text": "Temmuz sonunda, Bafın Körfezi'nde iki balina gemisi Erebus ve Teror'a rastlıyor. Gemiler, Lenkıstır Boğazı'na geçmek için buzun açılmasını bekliyor.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g18",
+     "label": "CANLANDIRMA",
+     "move": "left",
+     "image_prompt": "two 1840s three-masted wooden naval ships moored to an ice floe in Baffin Bay, a whaling ship in the distance, calm water, low midnight sun, cold blue tones",
+     "seed": 13,
+     "video_prompt": "slow cinematic camera move, two 1840s three-masted wooden naval ships moored to an ice floe in Baffin Bay, a whaling ship in the distance, calm water, low midnight sun, cold blue tones",
+     "file": "assets/generated/g18.png"
+    }
+   ],
+   "prev": "S19",
+   "next": "S21"
+  },
+  {
+   "id": "S21",
+   "chapter": 4,
+   "chapter_title": "Gemide Yaşam ve Keşif Hedefi",
+   "narration": "Bu, Avrupalıların onları son görüşü. Bundan sonrası için elimizde neredeyse hiçbir yazılı belge yok.",
+   "camera": "Geri çekilme, sis",
+   "avatar": "Yok",
+   "place": "Lancaster Boğazı",
+   "lighting": "Sis",
+   "atmosphere": "Kayboluş",
+   "sfx": [
+    "fog_horn_far",
+    "wind_mid"
+   ],
+   "music": "hit_low",
+   "transition": "dip_black",
+   "tts_text": "Bu, Avrupalıların onları son görüşü. Bundan sonrası için elimizde neredeyse hiçbir yazılı belge yok.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g19",
+     "label": "CANLANDIRMA",
+     "move": "out",
+     "image_prompt": "two 1840s three-masted wooden naval ships sailing away into thick arctic fog, silhouettes fading, dark water, ominous, cold blue tones",
+     "seed": 7,
+     "video_prompt": "slow cinematic camera move, two 1840s three-masted wooden naval ships sailing away into thick arctic fog, silhouettes fading, dark water, ominous, cold blue tones",
+     "file": "assets/generated/g19.png"
+    }
+   ],
+   "prev": "S20",
+   "next": "S22"
+  },
+  {
+   "id": "S22",
+   "chapter": 4,
+   "chapter_title": "Gemide Yaşam ve Keşif Hedefi",
+   "narration": "İlk kış Beechey Adası'nda geçiyor. Üç genç adam burada ölüyor: John Torrington, John Hartnell ve William Braine. Mezarları bugün hâlâ orada.",
+   "camera": "Mezarlara itme",
+   "avatar": "Yok",
+   "place": "Beechey Adası",
+   "lighting": "Kutup alacakaranlığı",
+   "atmosphere": "Yas",
+   "sfx": [
+    "wind_strong"
+   ],
+   "music": "lament",
+   "transition": "crossfade",
+   "tts_text": "İlk kış Biçi Adası'nda geçiyor. Üç genç adam burada ölüyor: Con Torinktın, Con Hartnıl ve Vilyım Breyn. Mezarları bugün hâlâ orada.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g20",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "image_prompt": "1846 winter camp on a barren snowy Arctic island, three wooden grave markers in the foreground, two frozen 1840s ships in the bay behind, dim polar light, cold blue tones",
+     "seed": 25,
+     "video_prompt": "slow cinematic camera move, 1846 winter camp on a barren snowy Arctic island, three wooden grave markers in the foreground, two frozen 1840s ships in the bay behind, dim polar light, cold blue tones",
+     "file": "assets/generated/g20.png"
+    },
+    {
+     "source": "archive",
+     "id": "beechey_island",
+     "label": "GÜNÜMÜZ · Beechey Adası mezarları",
+     "move": "right",
+     "file": "assets/archive/beechey_island"
+    }
+   ],
+   "prev": "S21",
+   "next": "S23"
+  },
+  {
+   "id": "S23",
+   "chapter": 4,
+   "chapter_title": "Gemide Yaşam ve Keşif Hedefi",
+   "narration": "Yaklaşık yüz kırk yıl sonra bu mezarlar açıldığında, bilim insanları cesetlerde yüksek miktarda kurşun buldu. Kaynağı konservelerin lehimi miydi, yoksa geminin su sistemi mi? Kurşunun ölümlerdeki payı bugün hâlâ tartışılıyor.",
+   "camera": "Makro",
+   "avatar": "Yok",
+   "place": "Laboratuvar / canlandırma",
+   "lighting": "Yan ışık",
+   "atmosphere": "Soru",
+   "sfx": [
+    "hit_low",
+    "room_tone"
+   ],
+   "music": "tension_soft",
+   "transition": "crossfade",
+   "tts_text": "Yaklaşık yüz kırk yıl sonra bu mezarlar açıldığında, bilim insanları cesetlerde yüksek miktarda kurşun buldu. Kaynağı konservelerin lehimi miydi, yoksa geminin su sistemi mi? Kurşunun ölümlerdeki payı bugün hâlâ tartışılıyor.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g21",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "image_prompt": "macro close-up of an old corroded 1840s tin can with thick dripping lead solder seam, dark background, dramatic side light",
+     "seed": 44,
+     "video_prompt": "slow cinematic camera move, macro close-up of an old corroded 1840s tin can with thick dripping lead solder seam, dark background, dramatic side light",
+     "file": "assets/generated/g21.png"
+    }
+   ],
+   "prev": "S22",
+   "next": "S24"
+  },
+  {
+   "id": "S24",
+   "chapter": 5,
+   "chapter_title": "Buzun Mengenesi",
+   "narration": "Bin sekiz yüz kırk altı yazı. Gemiler güneye, Kral William Adası'na doğru ilerliyor. Franklin adanın batısından geçmeye karar veriyor.",
+   "camera": "Harita, sonra havadan geniş",
+   "avatar": "Yok",
+   "place": "Peel Boğazı",
+   "lighting": "Bulutlu yaz",
+   "atmosphere": "Kararlılık",
+   "sfx": [
+    "waves_mid",
+    "ice_light"
+   ],
+   "music": "theme_sea",
+   "transition": "crossfade",
+   "tts_text": "Bin sekiz yüz kırk altı yazı. Gemiler güneye, Kral Vilyım Adası'na doğru ilerliyor. Frenklin adanın batısından geçmeye karar veriyor.",
+   "shots": [
+    {
+     "source": "archive",
+     "id": "map_route",
+     "label": "HARİTA · Seferin tahmini rotası",
+     "move": "drift",
+     "file": "assets/archive/map_route"
+    },
+    {
+     "source": "generated",
+     "id": "g22",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "image_prompt": "two 1840s three-masted wooden naval ships sailing south through a narrow channel between broken sea ice floes, overcast summer arctic sky, aerial wide view, cold blue tones",
+     "seed": 16,
+     "video_prompt": "slow cinematic camera move, two 1840s three-masted wooden naval ships sailing south through a narrow channel between broken sea ice floes, overcast summer arctic sky, aerial wide view, cold blue tones",
+     "file": "assets/generated/g22.png"
+    }
+   ],
+   "prev": "S23",
+   "next": "S25"
+  },
+  {
+   "id": "S25",
+   "chapter": 5,
+   "chapter_title": "Buzun Mengenesi",
+   "narration": "Bugün biliyoruz ki bu yanlış taraftı. Adanın batısına kuzeyden sürekli kalın buz akıyor ve bu buz, kısa Arktik yazlarında bile çoğu zaman çözülmüyor. Yıllar sonra Amundsen, geçidi adanın doğusundan aşacaktı.",
+   "camera": "Havadan pan",
+   "avatar": "Yok",
+   "place": "Victoria Boğazı",
+   "lighting": "Gri",
+   "atmosphere": "Kaçınılmazlık",
+   "sfx": [
+    "wind_mid",
+    "ice_creak"
+   ],
+   "music": "tension_soft",
+   "transition": "crossfade",
+   "tts_text": "Bugün biliyoruz ki bu yanlış taraftı. Adanın batısına kuzeyden sürekli kalın buz akıyor ve bu buz, kısa Arktik yazlarında bile çoğu zaman çözülmüyor. Yıllar sonra Amundsın, geçidi adanın doğusundan aşacaktı.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g23",
+     "label": "CANLANDIRMA",
+     "move": "right",
+     "image_prompt": "vast field of thick multi-year pack ice with pressure ridges stretching to the horizon, aerial view, grey sky, cold blue tones",
+     "seed": 3,
+     "video_prompt": "slow cinematic camera move, vast field of thick multi-year pack ice with pressure ridges stretching to the horizon, aerial view, grey sky, cold blue tones",
+     "file": "assets/generated/g23.png"
+    }
+   ],
+   "prev": "S24",
+   "next": "S26"
+  },
+  {
+   "id": "S26",
+   "chapter": 5,
+   "chapter_title": "Buzun Mengenesi",
+   "narration": "On iki Eylül bin sekiz yüz kırk altı. Buz gemilerin etrafında kapanıyor.",
+   "camera": "Tablolar",
+   "avatar": "Yok",
+   "place": "Kral William Adası kuzeybatısı",
+   "lighting": "Fırtına",
+   "atmosphere": "Dram",
+   "sfx": [
+    "ice_crack",
+    "wind_strong"
+   ],
+   "music": "tension_hit",
+   "transition": "crossfade",
+   "tts_text": "On iki Eylül bin sekiz yüz kırk altı. Buz gemilerin etrafında kapanıyor.",
+   "shots": [
+    {
+     "source": "user",
+     "id": "u08",
+     "label": "ARŞİV · F.-A. Biard, Buzdaki Erebus, 1846 (sanatçı yorumu)",
+     "move": "in",
+     "file": "assets/user/u08"
+    },
+    {
+     "source": "archive",
+     "id": "musin_erebus_ice",
+     "label": "ARŞİV · F. E. Musin, Buzdaki Erebus, 1846 (sanatçı yorumu)",
+     "move": "left",
+     "file": "assets/archive/musin_erebus_ice"
+    }
+   ],
+   "prev": "S25",
+   "next": "S27"
+  },
+  {
+   "id": "S27",
+   "chapter": 5,
+   "chapter_title": "Buzun Mengenesi",
+   "narration": "Bu bir kilit değil, bir mengene. Buz gövdeyi sıkıştırdıkça ahşap inliyor. Geceleri bu sesler, geminin bir ucundan öbür ucuna yankılanıyor.",
+   "camera": "İç mekân, sallanan lamba",
+   "avatar": "Yok",
+   "place": "Terror, ambar",
+   "lighting": "Tek lamba",
+   "atmosphere": "Korku",
+   "sfx": [
+    "ship_groan",
+    "ice_crack"
+   ],
+   "music": "tension_soft",
+   "transition": "crossfade",
+   "tts_text": "Bu bir kilit değil, bir mengene. Buz gövdeyi sıkıştırdıkça ahşap inliyor. Geceleri bu sesler, geminin bir ucundan öbür ucuna yankılanıyor.",
+   "shots": [
+    {
+     "source": "archive",
+     "id": "terror_thrown_up",
+     "label": "ARŞİV · Buzun sıkıştırdığı HMS Terror, 1837",
+     "move": "in",
+     "file": "assets/archive/terror_thrown_up"
+    },
+    {
+     "source": "generated",
+     "id": "g24",
+     "label": "CANLANDIRMA",
+     "move": "drift",
+     "image_prompt": "inside the dark wooden hull of an 1840s ship, frost covering the beams and planks, a single oil lamp swinging, cracks in the planking, eerie, cold blue tones",
+     "seed": 29,
+     "video_prompt": "slow cinematic camera move, inside the dark wooden hull of an 1840s ship, frost covering the beams and planks, a single oil lamp swinging, cracks in the planking, eerie, cold blue tones",
+     "file": "assets/generated/g24.png"
+    }
+   ],
+   "prev": "S26",
+   "next": "S28"
+  },
+  {
+   "id": "S28",
+   "chapter": 5,
+   "chapter_title": "Buzun Mengenesi",
+   "narration": "Ve kış geliyor. Güneş aylarca ufkun altında kalıyor. Sıcaklık eksi kırk dereceye kadar düşebiliyor.",
+   "camera": "Gökyüzüne tilt",
+   "avatar": "Yok",
+   "place": "Victoria Boğazı",
+   "lighting": "Kutup gecesi, aurora",
+   "atmosphere": "Yalnızlık",
+   "sfx": [
+    "wind_strong",
+    "ice_creak"
+   ],
+   "music": "drone_low",
+   "transition": "crossfade",
+   "tts_text": "Ve kış geliyor. Güneş aylarca ufkun altında kalıyor. Sıcaklık eksi kırk dereceye kadar düşebiliyor.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g25",
+     "label": "CANLANDIRMA",
+     "move": "up",
+     "image_prompt": "two 1840s three-masted wooden naval ships frozen in pack ice during polar night, green aurora borealis in the starry sky, faint lantern light in the stern windows, snow, cold blue tones",
+     "seed": 51,
+     "video_prompt": "slow cinematic camera move, two 1840s three-masted wooden naval ships frozen in pack ice during polar night, green aurora borealis in the starry sky, faint lantern light in the stern windows, snow, cold blue tones",
+     "file": "assets/generated/g25.png"
+    },
+    {
+     "source": "user",
+     "id": "u03",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "file": "assets/user/u03"
+    }
+   ],
+   "prev": "S27",
+   "next": "S29"
+  },
+  {
+   "id": "S29",
+   "chapter": 5,
+   "chapter_title": "Buzun Mengenesi",
+   "narration": "Gemiler en yakın kıyıdan yaklaşık yirmi kilometre uzakta, buzun ortasında. Avlanacak hayvan neredeyse yok. Adamlar neredeyse tamamen ambardaki erzağa mahkûm.",
+   "camera": "Geniş, geri çekilme",
+   "avatar": "Küçük figür, sırtı dönük",
+   "place": "Buz",
+   "lighting": "Karanlık",
+   "atmosphere": "Tecrit",
+   "sfx": [
+    "wind_strong"
+   ],
+   "music": "drone_low",
+   "transition": "dip_black",
+   "tts_text": "Gemiler en yakın kıyıdan yaklaşık yirmi kilometre uzakta, buzun ortasında. Avlanacak hayvan neredeyse yok. Adamlar neredeyse tamamen ambardaki erzağa mahkûm.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g26",
+     "label": "CANLANDIRMA",
+     "move": "out",
+     "image_prompt": "lone man seen from behind in a long dark wool greatcoat and scarf, standing alone on the frozen sea between two ice-bound ships under a dark polar sky, endless white ice to the horizon, tiny figure, cold blue tones",
+     "seed": 37,
+     "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf, standing alone on the frozen sea between two ice-bound ships under a dark polar sky, endless white ice to the horizon, tiny figure, cold blue tones",
+     "file": "assets/generated/g26.png"
+    }
+   ],
+   "prev": "S28",
+   "next": "S30"
+  },
+  {
+   "id": "S30",
+   "chapter": 6,
+   "chapter_title": "Hayatta Kalma Mücadelesi",
+   "narration": "Bin sekiz yüz kırk yedi baharı. Teğmen Graham Gore liderliğinde sekiz kişilik bir ekip kızaklarla adaya çıkıyor ve bir taş yığınının içine bir not bırakıyor.",
+   "camera": "Portre, sonra geniş",
+   "avatar": "Uzakta, gözlemci",
+   "place": "Kral William Adası",
+   "lighting": "Bulutlu",
+   "atmosphere": "Umut",
+   "sfx": [
+    "wind_mid",
+    "sledge",
+    "footsteps_snow"
+   ],
+   "music": "theme_soft",
+   "transition": "crossfade",
+   "tts_text": "Bin sekiz yüz kırk yedi baharı. Teğmen Greyım Gor liderliğinde sekiz kişilik bir ekip kızaklarla adaya çıkıyor ve bir taş yığınının içine bir not bırakıyor.",
+   "shots": [
+    {
+     "source": "archive",
+     "id": "gore",
+     "label": "ARŞİV · Graham Gore, 1845",
+     "move": "in",
+     "file": "assets/archive/gore"
+    },
+    {
+     "source": "generated",
+     "id": "g27",
+     "label": "CANLANDIRMA",
+     "move": "left",
+     "image_prompt": "small party of 1840s British naval sailors in heavy wool coats hauling a wooden sledge across snow toward a stone cairn on a low gravel shore, overcast, 1840s, cold blue tones",
+     "seed": 61,
+     "video_prompt": "slow cinematic camera move, small party of 1840s British naval sailors in heavy wool coats hauling a wooden sledge across snow toward a stone cairn on a low gravel shore, overcast, 1840s, cold blue tones",
+     "file": "assets/generated/g27.png"
+    }
+   ],
+   "prev": "S29",
+   "next": "S31"
+  },
+  {
+   "id": "S31",
+   "chapter": 6,
+   "chapter_title": "Hayatta Kalma Mücadelesi",
+   "narration": "Not yirmi sekiz Mayıs tarihli. İçinde küçük bir hata bile var: Beechey Adası'ndaki kışın yılı yanlış yazılmış. Ve not, iki kelimeyle bitiyor: Her şey yolunda.",
+   "camera": "Belgeye itme",
+   "avatar": "Yok",
+   "place": "Arşiv",
+   "lighting": "Arşiv",
+   "atmosphere": "İroni",
+   "sfx": [
+    "paper"
+   ],
+   "music": "silence_hit",
+   "transition": "crossfade",
+   "tts_text": "Not yirmi sekiz Mayıs tarihli. İçinde küçük bir hata bile var: Biçi Adası'ndaki kışın yılı yanlış yazılmış. Ve not, iki kelimeyle bitiyor: Her şey yolunda.",
+   "shots": [
+    {
+     "source": "archive",
+     "id": "victory_point_note",
+     "label": "ARŞİV · Victory Point notu, 1847–1848",
+     "move": "in",
+     "file": "assets/archive/victory_point_note"
+    }
+   ],
+   "prev": "S30",
+   "next": "S32"
+  },
+  {
+   "id": "S32",
+   "chapter": 6,
+   "chapter_title": "Hayatta Kalma Mücadelesi",
+   "narration": "Yaklaşık iki hafta sonra, on bir Haziran bin sekiz yüz kırk yedide, Sir John Franklin ölüyor. Neden öldüğünü bilmiyoruz. Mezarı bugüne kadar bulunamadı.",
+   "camera": "Boş sandalyeye itme",
+   "avatar": "Yok",
+   "place": "Erebus, kaptan kamarası",
+   "lighting": "Sönmüş mum",
+   "atmosphere": "Kayıp",
+   "sfx": [
+    "room_tone",
+    "bell_toll"
+   ],
+   "music": "lament",
+   "transition": "crossfade",
+   "tts_text": "Yaklaşık iki hafta sonra, on bir Haziran bin sekiz yüz kırk yedide, Sör Con Frenklin ölüyor. Neden öldüğünü bilmiyoruz. Mezarı bugüne kadar bulunamadı.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g28",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "image_prompt": "empty captain's cabin of an 1840s ship, an empty wooden chair at a desk with charts and a cocked hat, a candle just extinguished with a wisp of smoke, cold blue light from the window, 1840s",
+     "seed": 15,
+     "video_prompt": "slow cinematic camera move, empty captain's cabin of an 1840s ship, an empty wooden chair at a desk with charts and a cocked hat, a candle just extinguished with a wisp of smoke, cold blue light from the window, 1840s",
+     "file": "assets/generated/g28.png"
+    },
+    {
+     "source": "archive",
+     "id": "franklin_1845_dag",
+     "label": "ARŞİV · Sir John Franklin, dagerreyotip, 1845",
+     "move": "out",
+     "file": "assets/archive/franklin_1845_dag"
+    }
+   ],
+   "prev": "S31",
+   "next": "S33"
+  },
+  {
+   "id": "S33",
+   "chapter": 6,
+   "chapter_title": "Hayatta Kalma Mücadelesi",
+   "narration": "Komuta artık Francis Crozier'de. Yaz geliyor, ama buz çözülmüyor. Gemiler ikinci bir kışa hapsoluyor.",
+   "camera": "Portre, sonra geniş",
+   "avatar": "Yok",
+   "place": "Victoria Boğazı",
+   "lighting": "Sisli yaz",
+   "atmosphere": "Umutsuzluk",
+   "sfx": [
+    "wind_mid",
+    "ice_creak"
+   ],
+   "music": "tension_soft",
+   "transition": "crossfade",
+   "tts_text": "Komuta artık Frensis Krozyır'de. Yaz geliyor, ama buz çözülmüyor. Gemiler ikinci bir kışa hapsoluyor.",
+   "shots": [
+    {
+     "source": "archive",
+     "id": "crozier",
+     "label": "ARŞİV · Francis Crozier",
+     "move": "in",
+     "file": "assets/archive/crozier"
+    },
+    {
+     "source": "generated",
+     "id": "g29",
+     "label": "CANLANDIRMA",
+     "move": "right",
+     "image_prompt": "two 1840s three-masted wooden naval ships still trapped in ice in summer, meltwater pools on the ice, grey fog, sailors standing on deck looking out, cold blue tones",
+     "seed": 38,
+     "video_prompt": "slow cinematic camera move, two 1840s three-masted wooden naval ships still trapped in ice in summer, meltwater pools on the ice, grey fog, sailors standing on deck looking out, cold blue tones",
+     "file": "assets/generated/g29.png"
+    }
+   ],
+   "prev": "S32",
+   "next": "S34"
+  },
+  {
+   "id": "S34",
+   "chapter": 6,
+   "chapter_title": "Hayatta Kalma Mücadelesi",
+   "narration": "Sonraki aylarda tam olarak ne yaşandığını bilmiyoruz. Sadece sonuçlarını biliyoruz. Adamlar ölmeye başlıyor. İskorbüt, belki tüberküloz, belki kurşun. Araştırmacılar, taze yiyecekten yoksun bu beslenmenin C vitamininin yanında B1 vitamini eksikliğine de yol açmış olabileceğini düşünüyor.",
+   "camera": "Yavaş kayma",
+   "avatar": "Yok",
+   "place": "Revir",
+   "lighting": "Fener",
+   "atmosphere": "Kasvet",
+   "sfx": [
+    "ship_creak",
+    "cough_far",
+    "wind_soft"
+   ],
+   "music": "lament",
+   "transition": "crossfade",
+   "tts_text": "Sonraki aylarda tam olarak ne yaşandığını bilmiyoruz. Sadece sonuçlarını biliyoruz. Adamlar ölmeye başlıyor. İskorbüt, belki tüberküloz, belki kurşun. Araştırmacılar, taze yiyecekten yoksun bu beslenmenin C vitamininin yanında B1 vitamini eksikliğine de yol açmış olabileceğini düşünüyor.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g30",
+     "label": "CANLANDIRMA",
+     "move": "drift",
+     "image_prompt": "dim sick bay below deck of an 1840s ship, pale exhausted sailors lying in hammocks under wool blankets, a surgeon with a lantern, somber, no gore, 1840s",
+     "seed": 47,
+     "video_prompt": "slow cinematic camera move, dim sick bay below deck of an 1840s ship, pale exhausted sailors lying in hammocks under wool blankets, a surgeon with a lantern, somber, no gore, 1840s",
+     "file": "assets/generated/g30.png"
+    }
+   ],
+   "prev": "S33",
+   "next": "S35"
+  },
+  {
+   "id": "S35",
+   "chapter": 6,
+   "chapter_title": "Hayatta Kalma Mücadelesi",
+   "narration": "Gece güvertedeyim. Kimse yüksek sesle söylemiyor ama sessizlik bir şey anlatıyor: Buz onları bırakmazsa, onlar gemileri bırakmak zorunda kalacak.",
+   "camera": "Arkadan, gece güvertesi",
+   "avatar": "Sırtı dönük, küpeştede",
+   "place": "Erebus güvertesi",
+   "lighting": "Fener, gece",
+   "atmosphere": "Karar",
+   "sfx": [
+    "wind_strong",
+    "rope_creak"
+   ],
+   "music": "drone_rise",
+   "transition": "dip_black",
+   "tts_text": "Gece güvertedeyim. Kimse yüksek sesle söylemiyor ama sessizlik bir şey anlatıyor: Buz onları bırakmazsa, onlar gemileri bırakmak zorunda kalacak.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g31",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "image_prompt": "lone man seen from behind in a long dark wool greatcoat and scarf, standing on the snow-covered deck of an 1840s ship at night among frozen ropes and rigging, lantern light, looking out at dark ice, cold blue tones",
+     "seed": 53,
+     "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf, standing on the snow-covered deck of an 1840s ship at night among frozen ropes and rigging, lantern light, looking out at dark ice, cold blue tones",
+     "file": "assets/generated/g31.png"
+    }
+   ],
+   "prev": "S34",
+   "next": "S36"
+  },
+  {
+   "id": "S36",
+   "chapter": 7,
+   "chapter_title": "Gemilerin Terk Edilmesi",
+   "narration": "Yirmi iki Nisan bin sekiz yüz kırk sekiz. Karar verildi. Erebus ve Terror terk ediliyor.",
+   "camera": "Geniş, yan kaydırma",
+   "avatar": "Kenarda izliyor",
+   "place": "Victoria Boğazı",
+   "lighting": "Tipi",
+   "atmosphere": "Ağır",
+   "sfx": [
+    "wind_strong",
+    "sledge",
+    "footsteps_snow"
+   ],
+   "music": "march",
+   "transition": "crossfade",
+   "tts_text": "Yirmi iki Nisan bin sekiz yüz kırk sekiz. Karar verildi. Erebus ve Teror terk ediliyor.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g32",
+     "label": "CANLANDIRMA",
+     "move": "left",
+     "image_prompt": "long line of 1840s British sailors in heavy coats leaving two ice-bound ships, hauling wooden boats mounted on sledges across the snow, blizzard, wide shot, 1840s, cold blue tones",
+     "seed": 71,
+     "video_prompt": "slow cinematic camera move, long line of 1840s British sailors in heavy coats leaving two ice-bound ships, hauling wooden boats mounted on sledges across the snow, blizzard, wide shot, 1840s, cold blue tones",
+     "file": "assets/generated/g32.png"
+    },
+    {
+     "source": "user",
+     "id": "u07",
+     "label": "CANLANDIRMA",
+     "move": "right",
+     "file": "assets/user/u07"
+    }
+   ],
+   "prev": "S35",
+   "next": "S37"
+  },
+  {
+   "id": "S37",
+   "chapter": 7,
+   "chapter_title": "Gemilerin Terk Edilmesi",
+   "narration": "Üç gün sonra, Victory Point'te o eski notu çıkarıyorlar ve kâğıdın kenarlarına yeni satırlar ekliyorlar. Bu, seferden bize kalan son yazılı belge.",
+   "camera": "POV, sonra belge",
+   "avatar": "Eller",
+   "place": "Victory Point",
+   "lighting": "Gri",
+   "atmosphere": "Gerilim",
+   "sfx": [
+    "metal_tin",
+    "paper",
+    "wind_mid"
+   ],
+   "music": "tension_soft",
+   "transition": "crossfade",
+   "tts_text": "Üç gün sonra, Viktıri Poynt'te o eski notu çıkarıyorlar ve kâğıdın kenarlarına yeni satırlar ekliyorlar. Bu, seferden bize kalan son yazılı belge.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g33",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "image_prompt": "first-person view, gloved hands opening a small tin canister found inside a stone cairn, a folded paper document inside, snow, 1840s, cold blue tones",
+     "seed": 22,
+     "video_prompt": "slow cinematic camera move, first-person view, gloved hands opening a small tin canister found inside a stone cairn, a folded paper document inside, snow, 1840s, cold blue tones",
+     "file": "assets/generated/g33.png"
+    },
+    {
+     "source": "archive",
+     "id": "victory_point_note",
+     "label": "ARŞİV · Victory Point notu, 1847–1848",
+     "move": "up",
+     "file": "assets/archive/victory_point_note"
+    }
+   ],
+   "prev": "S36",
+   "next": "S38"
+  },
+  {
+   "id": "S38",
+   "chapter": 7,
+   "chapter_title": "Gemilerin Terk Edilmesi",
+   "narration": "Notta şunlar yazıyor: Franklin on bir Haziran'da öldü. O güne kadar dokuz subay ve on beş denizci hayatını kaybetti. Kaptan Crozier komutasındaki yüz beş kişi, yarın, yirmi altı Nisan'da, Back Nehri'ne doğru yola çıkıyor.",
+   "camera": "Belge üzerinde satır satır",
+   "avatar": "Yok",
+   "place": "Arşiv",
+   "lighting": "Arşiv",
+   "atmosphere": "Ağırlık",
+   "sfx": [
+    "paper",
+    "room_tone"
+   ],
+   "music": "lament",
+   "transition": "crossfade",
+   "tts_text": "Notta şunlar yazıyor: Frenklin on bir Haziran'da öldü. O güne kadar dokuz subay ve on beş denizci hayatını kaybetti. Kaptan Krozyır komutasındaki yüz beş kişi, yarın, yirmi altı Nisan'da, Bek Nehri'ne doğru yola çıkıyor.",
+   "shots": [
+    {
+     "source": "archive",
+     "id": "victory_point_note",
+     "label": "ARŞİV · Victory Point notu, 1847–1848",
+     "move": "down",
+     "file": "assets/archive/victory_point_note"
+    }
+   ],
+   "prev": "S37",
+   "next": "S39"
+  },
+  {
+   "id": "S39",
+   "chapter": 7,
+   "chapter_title": "Gemilerin Terk Edilmesi",
+   "narration": "Back Nehri yüzlerce kilometre güneyde. Oraya varsalar bile, en yakın karakola ulaşmak için haftalarca, belki aylarca yol gerekiyor.",
+   "camera": "Geniş, geri çekilme",
+   "avatar": "Yok",
+   "place": "Adelaide Yarımadası yönü",
+   "lighting": "Alçak güneş",
+   "atmosphere": "Umutsuz mesafe",
+   "sfx": [
+    "wind_strong"
+   ],
+   "music": "drone_low",
+   "transition": "crossfade",
+   "tts_text": "Bek Nehri yüzlerce kilometre güneyde. Oraya varsalar bile, en yakın karakola ulaşmak için haftalarca, belki aylarca yol gerekiyor.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g34",
+     "label": "CANLANDIRMA",
+     "move": "out",
+     "image_prompt": "vast empty snowy arctic landscape stretching to the horizon, a faint frozen river in the far distance, low sun, overwhelming scale, cold blue tones",
+     "seed": 18,
+     "video_prompt": "slow cinematic camera move, vast empty snowy arctic landscape stretching to the horizon, a faint frozen river in the far distance, low sun, overwhelming scale, cold blue tones",
+     "file": "assets/generated/g34.png"
+    }
+   ],
+   "prev": "S38",
+   "next": "S40"
+  },
+  {
+   "id": "S40",
+   "chapter": 7,
+   "chapter_title": "Gemilerin Terk Edilmesi",
+   "narration": "Ve yanlarında götürdüklerine bakın: Kızaklara bağlı ağır filikalar. İçlerinde gümüş çatal bıçaklar, kitaplar, sabunlar, terlikler. On bir yıl sonra bulunan bir filikada, bu eşyaların yanında iki iskelet vardı.",
+   "camera": "Nesnelere itme",
+   "avatar": "Yok",
+   "place": "Erebus Koyu",
+   "lighting": "Bulutlu",
+   "atmosphere": "Trajedi",
+   "sfx": [
+    "wind_mid",
+    "hit_low"
+   ],
+   "music": "lament",
+   "transition": "crossfade",
+   "tts_text": "Ve yanlarında götürdüklerine bakın: Kızaklara bağlı ağır filikalar. İçlerinde gümüş çatal bıçaklar, kitaplar, sabunlar, terlikler. On bir yıl sonra bulunan bir filikada, bu eşyaların yanında iki iskelet vardı.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g35",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "image_prompt": "an abandoned heavy wooden ship's boat mounted on a sledge half-buried in snow on a barren shore, scattered silver cutlery, old books, a pair of slippers in the snow, overcast, 1840s, cold blue tones",
+     "seed": 35,
+     "video_prompt": "slow cinematic camera move, an abandoned heavy wooden ship's boat mounted on a sledge half-buried in snow on a barren shore, scattered silver cutlery, old books, a pair of slippers in the snow, overcast, 1840s, cold blue tones",
+     "file": "assets/generated/g35.png"
+    }
+   ],
+   "prev": "S39",
+   "next": "S41"
+  },
+  {
+   "id": "S41",
+   "chapter": 7,
+   "chapter_title": "Gemilerin Terk Edilmesi",
+   "narration": "Bu adamlar denizciydi. Karada yüzlerce kilometre yürümek için eğitilmemişlerdi. Yine de yürüdüler.",
+   "camera": "Arkadan, geniş",
+   "avatar": "Yok",
+   "place": "Kral William Adası",
+   "lighting": "Alçak güneş",
+   "atmosphere": "Onur, hüzün",
+   "sfx": [
+    "footsteps_snow",
+    "wind_mid"
+   ],
+   "music": "march",
+   "transition": "dip_black",
+   "tts_text": "Bu adamlar denizciydi. Karada yüzlerce kilometre yürümek için eğitilmemişlerdi. Yine de yürüdüler.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g36",
+     "label": "CANLANDIRMA",
+     "move": "left",
+     "image_prompt": "line of exhausted 1840s sailors walking in single file across a snowy plain toward the horizon, seen from behind, low sun, long shadows, 1840s, cold blue tones",
+     "seed": 59,
+     "video_prompt": "slow cinematic camera move, line of exhausted 1840s sailors walking in single file across a snowy plain toward the horizon, seen from behind, low sun, long shadows, 1840s, cold blue tones",
+     "file": "assets/generated/g36.png"
+    }
+   ],
+   "prev": "S40",
+   "next": "S42"
+  },
+  {
+   "id": "S42",
+   "chapter": 8,
+   "chapter_title": "Kayıp Mürettebatın İzinde",
+   "narration": "Ben de onların izini takip ediyorum. Kral William Adası'nın batı kıyısı boyunca, güneye.",
+   "camera": "Arkadan takip",
+   "avatar": "Sırtı dönük, yürüyor",
+   "place": "Kral William Adası batı kıyısı",
+   "lighting": "Bulutlu",
+   "atmosphere": "Arayış",
+   "sfx": [
+    "footsteps_snow",
+    "wind_mid"
+   ],
+   "music": "theme_soft",
+   "transition": "crossfade",
+   "tts_text": "Ben de onların izini takip ediyorum. Kral Vilyım Adası'nın batı kıyısı boyunca, güneye.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g37",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "image_prompt": "lone man seen from behind in a long dark wool greatcoat and scarf, walking away along a desolate snowy gravel coastline following old boot tracks, overcast, wide shot, cold blue tones",
+     "seed": 64,
+     "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf, walking away along a desolate snowy gravel coastline following old boot tracks, overcast, wide shot, cold blue tones",
+     "file": "assets/generated/g37.png"
+    }
+   ],
+   "prev": "S41",
+   "next": "S43"
+  },
+  {
+   "id": "S43",
+   "chapter": 8,
+   "chapter_title": "Kayıp Mürettebatın İzinde",
+   "narration": "İngiltere'de ise iki yıl boyunca hiçbir haber gelmiyor. Lady Jane Franklin; Amiralliği, gazeteleri, bütün ülkeyi harekete geçiriyor.",
+   "camera": "Portre, sonra sokak",
+   "avatar": "Yok",
+   "place": "Londra",
+   "lighting": "Yağmurlu gün",
+   "atmosphere": "Endişe",
+   "sfx": [
+    "rain_city",
+    "crowd_far"
+   ],
+   "music": "theme_warm",
+   "transition": "crossfade",
+   "tts_text": "İngiltere'de ise iki yıl boyunca hiçbir haber gelmiyor. Leydi Ceyn Frenklin; Amiralliği, gazeteleri, bütün ülkeyi harekete geçiriyor.",
+   "shots": [
+    {
+     "source": "archive",
+     "id": "lady_jane",
+     "label": "ARŞİV · Lady Jane Franklin",
+     "move": "in",
+     "file": "assets/archive/lady_jane"
+    },
+    {
+     "source": "generated",
+     "id": "g38",
+     "label": "CANLANDIRMA",
+     "move": "right",
+     "image_prompt": "1840s London street, Victorian newsboys and crowd reading newspapers about the missing Arctic expedition, gas lamps, rain, 1840s",
+     "seed": 48,
+     "video_prompt": "slow cinematic camera move, 1840s London street, Victorian newsboys and crowd reading newspapers about the missing Arctic expedition, gas lamps, rain, 1840s",
+     "file": "assets/generated/g38.png"
+    }
+   ],
+   "prev": "S42",
+   "next": "S44"
+  },
+  {
+   "id": "S44",
+   "chapter": 8,
+   "chapter_title": "Kayıp Mürettebatın İzinde",
+   "narration": "Bin sekiz yüz kırk sekizden sonra Arktik'e onlarca arama seferi gönderiliyor. Ödül ilanları basılıyor. Kuzeybatı Geçidi'ni arayan gemiler, bu kez Franklin'i arıyor.",
+   "camera": "Belgeler",
+   "avatar": "Yok",
+   "place": "Arşiv",
+   "lighting": "Arşiv",
+   "atmosphere": "Arayış",
+   "sfx": [
+    "paper"
+   ],
+   "music": "theme_warm",
+   "transition": "crossfade",
+   "tts_text": "Bin sekiz yüz kırk sekizden sonra Arktik'e onlarca arama seferi gönderiliyor. Ödül ilanları basılıyor. Kuzeybatı Geçidi'ni arayan gemiler, bu kez Frenklin'i arıyor.",
+   "shots": [
+    {
+     "source": "archive",
+     "id": "reward_poster",
+     "label": "ARŞİV · Ödül ilanı, 1850",
+     "move": "down",
+     "file": "assets/archive/reward_poster"
+    },
+    {
+     "source": "archive",
+     "id": "arctic_council",
+     "label": "ARŞİV · S. Pearce, Arktik Konseyi, 1851",
+     "move": "left",
+     "file": "assets/archive/arctic_council"
+    }
+   ],
+   "prev": "S43",
+   "next": "S45"
+  },
+  {
+   "id": "S45",
+   "chapter": 8,
+   "chapter_title": "Kayıp Mürettebatın İzinde",
+   "narration": "Bin sekiz yüz elli dörtte İskoç kâşif John Rae, Pelly Körfezi'nde İnuit avcılarla karşılaşıyor. Anlattıkları korkunç: Otuz beş, kırk kadar beyaz adam, büyük bir nehrin ağzına yakın bir yerde açlıktan ölmüş.",
+   "camera": "Portre, sonra canlandırma",
+   "avatar": "Yok",
+   "place": "Pelly Körfezi",
+   "lighting": "Bahar ışığı",
+   "atmosphere": "Şok",
+   "sfx": [
+    "wind_soft"
+   ],
+   "music": "tension_soft",
+   "transition": "crossfade",
+   "tts_text": "Bin sekiz yüz elli dörtte İskoç kâşif Con Rey, Peli Körfezi'nde İnuit avcılarla karşılaşıyor. Anlattıkları korkunç: Otuz beş, kırk kadar beyaz adam, büyük bir nehrin ağzına yakın bir yerde açlıktan ölmüş.",
+   "shots": [
+    {
+     "source": "archive",
+     "id": "john_rae",
+     "label": "ARŞİV · John Rae",
+     "move": "in",
+     "file": "assets/archive/john_rae"
+    },
+    {
+     "source": "generated",
+     "id": "g39",
+     "label": "CANLANDIRMA",
+     "move": "left",
+     "image_prompt": "1850s Arctic, a European explorer in fur clothing listening to Inuit hunters in traditional caribou-skin parkas beside a snow igloo, respectful, documentary realism, cold blue tones",
+     "seed": 66,
+     "video_prompt": "slow cinematic camera move, 1850s Arctic, a European explorer in fur clothing listening to Inuit hunters in traditional caribou-skin parkas beside a snow igloo, respectful, documentary realism, cold blue tones",
+     "file": "assets/generated/g39.png"
+    }
+   ],
+   "prev": "S44",
+   "next": "S46"
+  },
+  {
+   "id": "S46",
+   "chapter": 8,
+   "chapter_title": "Kayıp Mürettebatın İzinde",
+   "narration": "İnuit, Rae'ye seferden kalan eşyaları gösteriyor: Franklin'in, Crozier'in, Fitzjames'in izlerini taşıyan gümüş çatal ve kaşıklar. Ve son bir ayrıntı: Bazı adamların hayatta kalmak için ölen arkadaşlarının bedenlerine başvurduğunu.",
+   "camera": "Makro",
+   "avatar": "Yok",
+   "place": "Canlandırma",
+   "lighting": "Doğal",
+   "atmosphere": "Karanlık gerçek",
+   "sfx": [
+    "hit_low",
+    "room_tone"
+   ],
+   "music": "tension_soft",
+   "transition": "crossfade",
+   "tts_text": "İnuit, Rey'ye seferden kalan eşyaları gösteriyor: Frenklin'in, Krozyır'in, Fitsceyms'in izlerini taşıyan gümüş çatal ve kaşıklar. Ve son bir ayrıntı: Bazı adamların hayatta kalmak için ölen arkadaşlarının bedenlerine başvurduğunu.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g40",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "image_prompt": "Victorian silver forks and spoons with engraved family crests laid out on a caribou fur, close-up, natural light, museum realism",
+     "seed": 72,
+     "video_prompt": "slow cinematic camera move, Victorian silver forks and spoons with engraved family crests laid out on a caribou fur, close-up, natural light, museum realism",
+     "file": "assets/generated/g40.png"
+    }
+   ],
+   "prev": "S45",
+   "next": "S47"
+  },
+  {
+   "id": "S47",
+   "chapter": 8,
+   "chapter_title": "Kayıp Mürettebatın İzinde",
+   "narration": "Victoria dönemi İngiltere'si bu habere öfkeyle tepki veriyor. Rae suçlanıyor. Lady Franklin'in yanında yer alan romancı Charles Dickens bile, İnuit'e güvenilemeyeceğini yazıyor. Ama yüz yılı aşkın süre sonra yapılan kemik analizleri, İnuit'in doğruyu söylediğini gösterdi.",
+   "camera": "Tablo üzerinde pan",
+   "avatar": "Yok",
+   "place": "Arşiv",
+   "lighting": "Arşiv",
+   "atmosphere": "Adalet",
+   "sfx": [
+    "room_tone"
+   ],
+   "music": "lament",
+   "transition": "crossfade",
+   "tts_text": "Viktorya dönemi İngiltere'si bu habere öfkeyle tepki veriyor. Rey suçlanıyor. Leydi Frenklin'in yanında yer alan romancı Charles Dickens bile, İnuit'e güvenilemeyeceğini yazıyor. Ama yüz yılı aşkın süre sonra yapılan kemik analizleri, İnuit'in doğruyu söylediğini gösterdi.",
+   "shots": [
+    {
+     "source": "archive",
+     "id": "man_proposes",
+     "label": "ARŞİV · E. Landseer, 1864 (sanatçı yorumu)",
+     "move": "right",
+     "file": "assets/archive/man_proposes"
+    }
+   ],
+   "prev": "S46",
+   "next": "S48"
+  },
+  {
+   "id": "S48",
+   "chapter": 8,
+   "chapter_title": "Kayıp Mürettebatın İzinde",
+   "narration": "Bin sekiz yüz elli dokuz. Lady Franklin'in desteklediği Fox seferinden Teğmen William Hobson, Victory Point'teki taş yığınını buluyor. Ve içindeki notu.",
+   "camera": "Gravür, belge",
+   "avatar": "Yok",
+   "place": "Victory Point",
+   "lighting": "Arşiv",
+   "atmosphere": "Keşif",
+   "sfx": [
+    "wind_mid",
+    "paper"
+   ],
+   "music": "theme_soft",
+   "transition": "crossfade",
+   "tts_text": "Bin sekiz yüz elli dokuz. Leydi Frenklin'in desteklediği Foks seferinden Teğmen Vilyım Hapsın, Viktıri Poynt'teki taş yığınını buluyor. Ve içindeki notu.",
+   "shots": [
+    {
+     "source": "user",
+     "id": "u06",
+     "label": "ARŞİV · Taş yığınındaki notun bulunuşu, 19. yy gravürü",
+     "move": "in",
+     "file": "assets/user/u06"
+    },
+    {
+     "source": "archive",
+     "id": "victory_point_note",
+     "label": "ARŞİV · Victory Point notu, 1847–1848",
+     "move": "in",
+     "file": "assets/archive/victory_point_note"
+    }
+   ],
+   "prev": "S47",
+   "next": "S49"
+  },
+  {
+   "id": "S49",
+   "chapter": 8,
+   "chapter_title": "Kayıp Mürettebatın İzinde",
+   "narration": "On bir yıl sonra ilk kez, dünya gemilerin terk edildiğini ve Franklin'in öldüğünü öğreniyor.",
+   "camera": "Geniş, arkadan",
+   "avatar": "Taş yığınının yanında",
+   "place": "Victory Point",
+   "lighting": "Alacakaranlık",
+   "atmosphere": "Hüzün",
+   "sfx": [
+    "wind_strong"
+   ],
+   "music": "lament",
+   "transition": "crossfade",
+   "tts_text": "On bir yıl sonra ilk kez, dünya gemilerin terk edildiğini ve Frenklin'in öldüğünü öğreniyor.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g41",
+     "label": "CANLANDIRMA",
+     "move": "out",
+     "image_prompt": "lone man seen from behind in a long dark wool greatcoat and scarf, standing beside a tall stone cairn on a snowy windswept point overlooking frozen sea, dusk, cold blue tones",
+     "seed": 81,
+     "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf, standing beside a tall stone cairn on a snowy windswept point overlooking frozen sea, dusk, cold blue tones",
+     "file": "assets/generated/g41.png"
+    }
+   ],
+   "prev": "S48",
+   "next": "S50"
+  },
+  {
+   "id": "S50",
+   "chapter": 8,
+   "chapter_title": "Kayıp Mürettebatın İzinde",
+   "narration": "İzler güneye, Adelaide Yarımadası'na kadar uzanıyor. Bugün Starvation Cove, yani Açlık Koyu olarak bilinen yere kadar. Bazı adamlar Simpson Boğazı'nı geçip anakaraya ulaştı. Ama Back Nehri'ne kimse varamadı. Adanın güney kıyısında, McClintock'un ekibi yüzüstü yatan bir iskelet buldu. Üzerindeki kâğıtlar Terror'dan Harry Peglar adlı bir denizciye aitti. Yüz altmış yedi yıl sonra, iki bin yirmi altıda yapılan DNA testi, bu adamın gerçekten Peglar olduğunu doğruladı.",
+   "camera": "Geniş pan",
+   "avatar": "Yok",
+   "place": "Starvation Cove",
+   "lighting": "Gri",
+   "atmosphere": "Son",
+   "sfx": [
+    "wind_mid",
+    "waves_soft"
+   ],
+   "music": "lament",
+   "transition": "crossfade",
+   "tts_text": "İzler güneye, Edıleyd Yarımadası'na kadar uzanıyor. Bugün Starveyşın Kov, yani Açlık Koyu olarak bilinen yere kadar. Bazı adamlar Simpsın Boğazı'nı geçip anakaraya ulaştı. Ama Bek Nehri'ne kimse varamadı. Adanın güney kıyısında, McClintock'un ekibi yüzüstü yatan bir iskelet buldu. Üzerindeki kâğıtlar Teror'dan Harry Peglar adlı bir denizciye aitti. Yüz altmış yedi yıl sonra, iki bin yirmi altıda yapılan DNA testi, bu adamın gerçekten Peglar olduğunu doğruladı.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g42",
+     "label": "CANLANDIRMA",
+     "move": "right",
+     "image_prompt": "desolate shallow arctic cove with low barren gravel shore, scattered weathered wooden debris, grey sky, melancholic, wide, cold blue tones",
+     "seed": 77,
+     "video_prompt": "slow cinematic camera move, desolate shallow arctic cove with low barren gravel shore, scattered weathered wooden debris, grey sky, melancholic, wide, cold blue tones",
+     "file": "assets/generated/g42.png"
+    }
+   ],
+   "prev": "S49",
+   "next": "S51"
+  },
+  {
+   "id": "S51",
+   "chapter": 8,
+   "chapter_title": "Kayıp Mürettebatın İzinde",
+   "narration": "Crozier'e ne oldu? Son hayatta kalan kimdi? Bazı İnuit anlatıları, küçük grupların bir süre daha yaşamış olabileceğini düşündürüyor. Bunu kesin olarak bilmiyoruz. Belki hiçbir zaman bilemeyeceğiz.",
+   "camera": "Uzak figüre itme",
+   "avatar": "Yok",
+   "place": "Bilinmeyen",
+   "lighting": "Tipi",
+   "atmosphere": "Gizem",
+   "sfx": [
+    "wind_strong"
+   ],
+   "music": "drone_low",
+   "transition": "dip_black",
+   "tts_text": "Krozyır'e ne oldu? Son hayatta kalan kimdi? Bazı İnuit anlatıları, küçük grupların bir süre daha yaşamış olabileceğini düşündürüyor. Bunu kesin olarak bilmiyoruz. Belki hiçbir zaman bilemeyeceğiz.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g43",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "image_prompt": "a single distant human figure in an 1840s naval greatcoat walking away into a white blizzard, barely visible, vast emptiness, cold blue tones",
+     "seed": 88,
+     "video_prompt": "slow cinematic camera move, a single distant human figure in an 1840s naval greatcoat walking away into a white blizzard, barely visible, vast emptiness, cold blue tones",
+     "file": "assets/generated/g43.png"
+    }
+   ],
+   "prev": "S50",
+   "next": "S52"
+  },
+  {
+   "id": "S52",
+   "chapter": 9,
+   "chapter_title": "Enkazların Keşfi",
+   "narration": "Ama hikâyenin bir parçası, denizin altında bekliyordu.",
+   "camera": "Su altına dalış",
+   "avatar": "Yok",
+   "place": "Kraliçe Maud Körfezi",
+   "lighting": "Su altı ışınları",
+   "atmosphere": "Geçiş",
+   "sfx": [
+    "splash",
+    "underwater"
+   ],
+   "music": "theme_deep",
+   "transition": "crossfade",
+   "tts_text": "Ama hikâyenin bir parçası, denizin altında bekliyordu.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g44",
+     "label": "CANLANDIRMA",
+     "move": "down",
+     "image_prompt": "underwater view looking up at the surface of a cold arctic sea, light rays through the water, floating ice above, blue-green, cold blue tones",
+     "seed": 91,
+     "video_prompt": "slow cinematic camera move, underwater view looking up at the surface of a cold arctic sea, light rays through the water, floating ice above, blue-green, cold blue tones",
+     "file": "assets/generated/g44.png"
+    }
+   ],
+   "prev": "S51",
+   "next": "S53"
+  },
+  {
+   "id": "S53",
+   "chapter": 9,
+   "chapter_title": "Enkazların Keşfi",
+   "narration": "İnuit anlatıları yıllardır Adelaide Yarımadası açıklarında batan bir gemiden söz ediyordu. Gjoa Haven'lı İnuk tarihçi Louie Kamookak gibi isimler, bu hikâyeleri aramalara taşıdı.",
+   "camera": "Maket, insanlar",
+   "avatar": "Yok",
+   "place": "Gjoa Haven",
+   "lighting": "Doğal",
+   "atmosphere": "Saygı",
+   "sfx": [
+    "room_tone",
+    "wind_soft"
+   ],
+   "music": "theme_deep",
+   "transition": "crossfade",
+   "tts_text": "İnuit anlatıları yıllardır Edıleyd Yarımadası açıklarında batan bir gemiden söz ediyordu. Coa Heyvın'lı İnuk tarihçi Lui Kamukak gibi isimler, bu hikâyeleri aramalara taşıdı.",
+   "shots": [
+    {
+     "source": "archive",
+     "id": "erebus_model_ice",
+     "label": "GÜNÜMÜZ · Buzdaki Erebus maketi, Gjoa Haven",
+     "move": "in",
+     "file": "assets/archive/erebus_model_ice"
+    },
+    {
+     "source": "archive",
+     "id": "inuit_guardians",
+     "label": "GÜNÜMÜZ · Gjoa Haven'lı İnuit koruyucular, 2019",
+     "move": "right",
+     "file": "assets/archive/inuit_guardians"
+    }
+   ],
+   "prev": "S52",
+   "next": "S54"
+  },
+  {
+   "id": "S54",
+   "chapter": 9,
+   "chapter_title": "Enkazların Keşfi",
+   "narration": "Eylül iki bin on dört. Arama, birkaç gün önce Hat Adası'nda bulunan bir donanma parçasıyla daralmıştı. Ve Parks Canada liderliğindeki ekip, Wilmot ve Crampton Körfezi'nde, yalnızca on bir metre derinlikte bir enkaz buldu. Erebus.",
+   "camera": "Su altı",
+   "avatar": "Yok",
+   "place": "Wilmot ve Crampton Körfezi",
+   "lighting": "Su altı",
+   "atmosphere": "Zafer, huşu",
+   "sfx": [
+    "underwater",
+    "bubbles",
+    "hit_low"
+   ],
+   "music": "reveal",
+   "transition": "crossfade",
+   "tts_text": "Eylül iki bin on dört. Arama, birkaç gün önce Hat Adası'nda bulunan bir donanma parçasıyla daralmıştı. Ve Parks Kanada liderliğindeki ekip, Vilmıt ve Kremptın Körfezi'nde, yalnızca on bir metre derinlikte bir enkaz buldu. Erebus.",
+   "shots": [
+    {
+     "source": "user",
+     "id": "u02",
+     "label": "GÜNÜMÜZ · Arktik'te enkaz dalışı",
+     "move": "in",
+     "file": "assets/user/u02"
+    },
+    {
+     "source": "user",
+     "id": "u05",
+     "label": "GÜNÜMÜZ · Enkazda arkeolojik dalış",
+     "move": "left",
+     "file": "assets/user/u05"
+    }
+   ],
+   "prev": "S53",
+   "next": "S55"
+  },
+  {
+   "id": "S55",
+   "chapter": 9,
+   "chapter_title": "Enkazların Keşfi",
+   "narration": "Gemi şaşırtıcı derecede sağlamdı. Güverte kalasları, toplar ve geminin çanı. O çan, bugün yeniden su yüzünde.",
+   "camera": "Su altı, sonra çan",
+   "avatar": "Yok",
+   "place": "Erebus enkazı",
+   "lighting": "Su altı / müze",
+   "atmosphere": "Huşu",
+   "sfx": [
+    "underwater",
+    "bell_soft"
+   ],
+   "music": "reveal",
+   "transition": "crossfade",
+   "tts_text": "Gemi şaşırtıcı derecede sağlamdı. Güverte kalasları, toplar ve geminin çanı. O çan, bugün yeniden su yüzünde.",
+   "shots": [
+    {
+     "source": "user",
+     "id": "u14",
+     "label": "GÜNÜMÜZ · Enkaz içinden bir görüntü",
+     "move": "drift",
+     "file": "assets/user/u14"
+    },
+    {
+     "source": "archive",
+     "id": "erebus_bell",
+     "label": "GÜNÜMÜZ · Erebus'un çanı, Gjoa Haven, 2019",
+     "move": "in",
+     "file": "assets/archive/erebus_bell"
+    }
+   ],
+   "prev": "S54",
+   "next": "S56"
+  },
+  {
+   "id": "S56",
+   "chapter": 9,
+   "chapter_title": "Enkazların Keşfi",
+   "narration": "İki yıl sonra sıra Terror'daydı. Arama gemisindeki İnuk avcı Sammy Kogvik, yıllar önce buzun içinden yükselen bir direk gördüğünü anlattı. Ekip, onun anlattıklarına güvendi ve rotasını Terror Körfezi'ne çevirdi.",
+   "camera": "Geniş",
+   "avatar": "Yok",
+   "place": "Terror Körfezi, 2016",
+   "lighting": "Bulutlu",
+   "atmosphere": "İpucu",
+   "sfx": [
+    "waves_soft",
+    "engine_boat"
+   ],
+   "music": "theme_deep",
+   "transition": "crossfade",
+   "tts_text": "İki yıl sonra sıra Teror'daydı. Arama gemisindeki İnuk avcı Semi Kogvik, yıllar önce buzun içinden yükselen bir direk gördüğünü anlattı. Ekip, onun anlattıklarına güvendi ve rotasını Teror Körfezi'ne çevirdi.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g45",
+     "label": "CANLANDIRMA",
+     "move": "left",
+     "image_prompt": "small modern research vessel sailing into a calm arctic bay surrounded by low barren hills, present day, overcast, cold blue tones",
+     "seed": 95,
+     "video_prompt": "slow cinematic camera move, small modern research vessel sailing into a calm arctic bay surrounded by low barren hills, present day, overcast, cold blue tones",
+     "file": "assets/generated/g45.png"
+    }
+   ],
+   "prev": "S55",
+   "next": "S57"
+  },
+  {
+   "id": "S57",
+   "chapter": 9,
+   "chapter_title": "Enkazların Keşfi",
+   "narration": "İki buçuk saat sonra, yirmi dört metre derinlikte, Terror bulundu. Ambar kapakları kapalı, pencere camları yerinde. Neredeyse terk edildiği gün gibi.",
+   "camera": "Su altı, itme",
+   "avatar": "Yok",
+   "place": "Terror enkazı",
+   "lighting": "Dalgıç ışıkları",
+   "atmosphere": "Huşu",
+   "sfx": [
+    "underwater",
+    "bubbles"
+   ],
+   "music": "reveal",
+   "transition": "crossfade",
+   "tts_text": "İki buçuk saat sonra, yirmi dört metre derinlikte, Teror bulundu. Ambar kapakları kapalı, pencere camları yerinde. Neredeyse terk edildiği gün gibi.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g46",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "image_prompt": "underwater wreck of a 19th century wooden sailing ship resting upright on the seabed in cold green water, intact deck, stern windows, covered in kelp and sea anemones, divers lights, cold blue tones",
+     "seed": 99,
+     "video_prompt": "slow cinematic camera move, underwater wreck of a 19th century wooden sailing ship resting upright on the seabed in cold green water, intact deck, stern windows, covered in kelp and sea anemones, divers lights, cold blue tones",
+     "file": "assets/generated/g46.png"
+    },
+    {
+     "source": "user",
+     "id": "u15",
+     "label": "GÜNÜMÜZ · Parks Canada su altı arkeoloğu",
+     "move": "right",
+     "file": "assets/user/u15"
+    }
+   ],
+   "prev": "S56",
+   "next": "S58"
+  },
+  {
+   "id": "S58",
+   "chapter": 9,
+   "chapter_title": "Enkazların Keşfi",
+   "narration": "Ve yeni bir soru doğdu. Erebus, terk edildiği yerin çok daha güneyinde bulundu. Bazı araştırmacılar, adamların bir kısmının gemiye geri dönmüş olabileceğini düşünüyor. Bu henüz kanıtlanmış değil.",
+   "camera": "Harita, canlandırma",
+   "avatar": "Yok",
+   "place": "Kraliçe Maud Körfezi",
+   "lighting": "Alacakaranlık",
+   "atmosphere": "Gizem",
+   "sfx": [
+    "ice_light",
+    "wind_mid"
+   ],
+   "music": "tension_soft",
+   "transition": "crossfade",
+   "tts_text": "Ve yeni bir soru doğdu. Erebus, terk edildiği yerin çok daha güneyinde bulundu. Bazı araştırmacılar, adamların bir kısmının gemiye geri dönmüş olabileceğini düşünüyor. Bu henüz kanıtlanmış değil.",
+   "shots": [
+    {
+     "source": "archive",
+     "id": "map_route",
+     "label": "HARİTA · Seferin tahmini rotası",
+     "move": "drift",
+     "file": "assets/archive/map_route"
+    },
+    {
+     "source": "generated",
+     "id": "g47",
+     "label": "CANLANDIRMA",
+     "move": "right",
+     "image_prompt": "a lone 1840s three-masted wooden naval ship drifting south through broken sea ice with a few figures on deck, dusk, mysterious, cold blue tones",
+     "seed": 102,
+     "video_prompt": "slow cinematic camera move, a lone 1840s three-masted wooden naval ship drifting south through broken sea ice with a few figures on deck, dusk, mysterious, cold blue tones",
+     "file": "assets/generated/g47.png"
+    }
+   ],
+   "prev": "S57",
+   "next": "S59"
+  },
+  {
+   "id": "S59",
+   "chapter": 9,
+   "chapter_title": "Enkazların Keşfi",
+   "narration": "Bugün iki enkaz da Kanada'nın ve İnuit'in ortak mirası. Alanı Gjoa Haven'lı İnuit koruyucular gözetliyor. Dalgıçlar her yıl yeni eserler çıkarıyor. DNA analizleri de mürettebattan birkaç kişiye isimlerini geri verdi. İki bin yirmi dörtte bunlardan biri, Kaptan James Fitzjames oldu.",
+   "camera": "Eserler, insanlar, portre",
+   "avatar": "Yok",
+   "place": "Günümüz",
+   "lighting": "Doğal",
+   "atmosphere": "Kapanış",
+   "sfx": [
+    "room_tone",
+    "waves_soft"
+   ],
+   "music": "theme_deep",
+   "transition": "dip_black",
+   "tts_text": "Bugün iki enkaz da Kanada'nın ve İnuit'in ortak mirası. Alanı Coa Heyvın'lı İnuit koruyucular gözetliyor. Dalgıçlar her yıl yeni eserler çıkarıyor. DNA analizleri de mürettebattan birkaç kişiye isimlerini geri verdi. İki bin yirmi dörtte bunlardan biri, Kaptan Ceyms Fitsceyms oldu.",
+   "shots": [
+    {
+     "source": "archive",
+     "id": "terror_plate",
+     "label": "GÜNÜMÜZ · Terror'dan çıkarılan tabak",
+     "move": "in",
+     "file": "assets/archive/terror_plate"
+    },
+    {
+     "source": "archive",
+     "id": "erebus_barge_2019",
+     "label": "GÜNÜMÜZ · Erebus enkazı üzerinde Parks Canada, 2019",
+     "move": "left",
+     "file": "assets/archive/erebus_barge_2019"
+    },
+    {
+     "source": "archive",
+     "id": "fitzjames",
+     "label": "ARŞİV · James Fitzjames, 1845",
+     "move": "in",
+     "file": "assets/archive/fitzjames"
+    }
+   ],
+   "prev": "S58",
+   "next": "S60"
+  },
+  {
+   "id": "S60",
+   "chapter": 10,
+   "chapter_title": "Dönüş ve Final",
+   "narration": "Saati yeniden çeviriyorum. Buz, kızaklar, mektuplar. Hepsi geride kalıyor.",
+   "camera": "POV saat",
+   "avatar": "Eller",
+   "place": "Zaman geçişi",
+   "lighting": "Mavi parlama",
+   "atmosphere": "Dönüş",
+   "sfx": [
+    "clock_tick",
+    "whoosh_big"
+   ],
+   "music": "rise_hit",
+   "transition": "flash_white",
+   "tts_text": "Saati yeniden çeviriyorum. Buz, kızaklar, mektuplar. Hepsi geride kalıyor.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g07",
+     "label": "CANLANDIRMA",
+     "move": "out",
+     "image_prompt": "extreme close-up of an antique brass pocket watch, hands spinning backwards, glowing blue light, gloved fingers turning the crown, motion blur, dark background",
+     "seed": 9,
+     "video_prompt": "slow cinematic camera move, extreme close-up of an antique brass pocket watch, hands spinning backwards, glowing blue light, gloved fingers turning the crown, motion blur, dark background",
+     "file": "assets/generated/g07.png"
+    }
+   ],
+   "prev": "S59",
+   "next": "S61"
+  },
+  {
+   "id": "S61",
+   "chapter": 10,
+   "chapter_title": "Dönüş ve Final",
+   "narration": "Franklin seferi bir başarısızlık hikâyesi olarak anılıyor. Ama belki asıl ders başka. En gelişmiş teknoloji, en sağlam gemiler, üç yıllık erzak. Hiçbiri, o toprakları tanıyanları dinlemenin yerini tutmadı.",
+   "camera": "Arkadan, gün batımı",
+   "avatar": "Tepede, sırtı dönük",
+   "place": "Kral William Adası, günümüz",
+   "lighting": "Gün batımı",
+   "atmosphere": "Tefekkür",
+   "sfx": [
+    "wind_soft",
+    "waves_soft"
+   ],
+   "music": "finale",
+   "transition": "crossfade",
+   "tts_text": "Frenklin seferi bir başarısızlık hikâyesi olarak anılıyor. Ama belki asıl ders başka. En gelişmiş teknoloji, en sağlam gemiler, üç yıllık erzak. Hiçbiri, o toprakları tanıyanları dinlemenin yerini tutmadı.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g48",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "image_prompt": "lone man seen from behind in a long dark wool greatcoat and scarf, standing on a hill at sunset looking over a calm arctic sea with drifting ice, present day, warm low light mixed with cold blue, cold blue tones",
+     "seed": 105,
+     "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf, standing on a hill at sunset looking over a calm arctic sea with drifting ice, present day, warm low light mixed with cold blue, cold blue tones",
+     "file": "assets/generated/g48.png"
+    }
+   ],
+   "prev": "S60",
+   "next": "S62"
+  },
+  {
+   "id": "S62",
+   "chapter": 10,
+   "chapter_title": "Dönüş ve Final",
+   "narration": "Yüz altmış yıl boyunca cevabın bir kısmı İnuit'in hikâyelerindeydi. Sadece birinin dinlemesini bekliyordu.",
+   "camera": "Yavaş itme",
+   "avatar": "Yok",
+   "place": "Gjoa Haven",
+   "lighting": "Doğal",
+   "atmosphere": "Saygı",
+   "sfx": [
+    "wind_soft"
+   ],
+   "music": "finale",
+   "transition": "crossfade",
+   "tts_text": "Yüz altmış yıl boyunca cevabın bir kısmı İnuit'in hikâyelerindeydi. Sadece birinin dinlemesini bekliyordu.",
+   "shots": [
+    {
+     "source": "archive",
+     "id": "inuit_guardians",
+     "label": "GÜNÜMÜZ · Gjoa Haven'lı İnuit koruyucular, 2019",
+     "move": "in",
+     "file": "assets/archive/inuit_guardians"
+    }
+   ],
+   "prev": "S61",
+   "next": "S63"
+  },
+  {
+   "id": "S63",
+   "chapter": 10,
+   "chapter_title": "Dönüş ve Final",
+   "narration": "Ve hâlâ cevapsız sorular var. Belki gemilerin içinde, çamurun altında, seferin kayıp kayıtları duruyor. Belki bir gün, o yüz yirmi dokuz kişinin son günlerini kendi kelimeleriyle okuyacağız.",
+   "camera": "Su altı, karanlık",
+   "avatar": "Yok",
+   "place": "Erebus içi (canlandırma)",
+   "lighting": "El feneri",
+   "atmosphere": "Umut, gizem",
+   "sfx": [
+    "underwater"
+   ],
+   "music": "finale",
+   "transition": "crossfade",
+   "tts_text": "Ve hâlâ cevapsız sorular var. Belki gemilerin içinde, çamurun altında, seferin kayıp kayıtları duruyor. Belki bir gün, o yüz yirmi dokuz kişinin son günlerini kendi kelimeleriyle okuyacağız.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g49",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "image_prompt": "underwater inside a 19th century shipwreck cabin, silt-covered wooden drawers and a desk, a diver's torch beam revealing shapes in the darkness, mysterious, cold blue tones",
+     "seed": 109,
+     "video_prompt": "slow cinematic camera move, underwater inside a 19th century shipwreck cabin, silt-covered wooden drawers and a desk, a diver's torch beam revealing shapes in the darkness, mysterious, cold blue tones",
+     "file": "assets/generated/g49.png"
+    }
+   ],
+   "prev": "S62",
+   "next": "S64"
+  },
+  {
+   "id": "S64",
+   "chapter": 10,
+   "chapter_title": "Dönüş ve Final",
+   "narration": "Ben bir zaman yolcusuyum. Bir sonraki yolculukta sizi başka bir gizemin içine götüreceğim. Bir Garip Tarih'e hoş geldiniz.",
+   "camera": "Arkadan, uzaklaşma",
+   "avatar": "Uzaklaşan figür",
+   "place": "Buz",
+   "lighting": "Yıldızlı gece, ufuk ışığı",
+   "atmosphere": "Kapanış",
+   "sfx": [
+    "wind_soft",
+    "footsteps_snow"
+   ],
+   "music": "finale",
+   "transition": "fade_out",
+   "tts_text": "Ben bir zaman yolcusuyum. Bir sonraki yolculukta sizi başka bir gizemin içine götüreceğim. Bir Garip Tarih'e hoş geldiniz.",
+   "shots": [
+    {
+     "source": "generated",
+     "id": "g50",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "image_prompt": "lone man seen from behind in a long dark wool greatcoat and scarf, walking away across snowy sea ice toward a glowing horizon under a starry sky with faint aurora, wide, cold blue tones",
+     "seed": 113,
+     "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf, walking away across snowy sea ice toward a glowing horizon under a starry sky with faint aurora, wide, cold blue tones",
+     "file": "assets/generated/g50.png"
+    },
+    {
+     "source": "user",
+     "id": "u01",
+     "label": "CANLANDIRMA",
+     "move": "in",
+     "file": "assets/user/u01"
+    }
+   ],
+   "prev": "S63",
+   "next": null
+  }
+ ],
+ "generated_images": {
+  "g01": {
+   "prompt": "wide shot, lone man seen from behind in a long dark wool greatcoat and scarf, standing on frozen sea ice looking at two 1840s three-masted wooden naval ships locked in pack ice in the distance, pale dawn, blowing snow, cold blue tones",
+   "seed": 21,
+   "video_prompt": "slow cinematic camera move, wide shot, lone man seen from behind in a long dark wool greatcoat and scarf, standing on frozen sea ice looking at two 1840s three-masted wooden naval ships locked in pack ice in the distance, pale dawn, blowing snow, cold blue tones"
+  },
+  "g02": {
+   "prompt": "two 1840s three-masted wooden naval ships abandoned and locked in pack ice, empty decks, snow drifting over the bulwarks, no people, grey arctic dawn, cold blue tones",
+   "seed": 5,
+   "video_prompt": "slow cinematic camera move, two 1840s three-masted wooden naval ships abandoned and locked in pack ice, empty decks, snow drifting over the bulwarks, no people, grey arctic dawn, cold blue tones"
+  },
+  "g03": {
+   "prompt": "first-person view looking down at deep sledge runner tracks and many boot prints in snow leading south across sea ice toward the horizon, overcast arctic light, cold blue tones",
+   "seed": 8,
+   "video_prompt": "slow cinematic camera move, first-person view looking down at deep sledge runner tracks and many boot prints in snow leading south across sea ice toward the horizon, overcast arctic light, cold blue tones"
+  },
+  "g04": {
+   "prompt": "first-person view, dark leather gloved hands holding an ornate antique brass pocket watch with glowing blue light inside its face, snow falling, arctic ice background out of focus, cold blue tones",
+   "seed": 3,
+   "video_prompt": "slow cinematic camera move, first-person view, dark leather gloved hands holding an ornate antique brass pocket watch with glowing blue light inside its face, snow falling, arctic ice background out of focus, cold blue tones"
+  },
+  "g05": {
+   "prompt": "lone man seen from behind in a long dark wool greatcoat and scarf, walking along a rocky arctic shoreline in summer, small modern Inuit hamlet with colorful houses in the distance, calm grey sea, present day, cold blue tones",
+   "seed": 14,
+   "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf, walking along a rocky arctic shoreline in summer, small modern Inuit hamlet with colorful houses in the distance, calm grey sea, present day, cold blue tones"
+  },
+  "g06": {
+   "prompt": "vast empty arctic tundra coastline at golden hour, inukshuk stone figure in the foreground, sea with floating ice, present day, cold blue tones",
+   "seed": 4,
+   "video_prompt": "slow cinematic camera move, vast empty arctic tundra coastline at golden hour, inukshuk stone figure in the foreground, sea with floating ice, present day, cold blue tones"
+  },
+  "g07": {
+   "prompt": "extreme close-up of an antique brass pocket watch, hands spinning backwards, glowing blue light, gloved fingers turning the crown, motion blur, dark background",
+   "seed": 9,
+   "video_prompt": "slow cinematic camera move, extreme close-up of an antique brass pocket watch, hands spinning backwards, glowing blue light, gloved fingers turning the crown, motion blur, dark background"
+  },
+  "g08": {
+   "prompt": "lone man seen from behind in a long dark wool greatcoat and scarf on a crowded 1845 Thames quayside, two 1840s three-masted wooden naval ships moored, Victorian crowd in top hats, morning mist, warm sun",
+   "seed": 31,
+   "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf on a crowded 1845 Thames quayside, two 1840s three-masted wooden naval ships moored, Victorian crowd in top hats, morning mist, warm sun"
+  },
+  "g09": {
+   "prompt": "antique 1840s nautical chart of the Canadian Arctic archipelago on a wooden table, brass dividers, candle light, unexplored blank areas, ink, parchment, close-up",
+   "seed": 2,
+   "video_prompt": "slow cinematic camera move, antique 1840s nautical chart of the Canadian Arctic archipelago on a wooden table, brass dividers, candle light, unexplored blank areas, ink, parchment, close-up"
+  },
+  "g10": {
+   "prompt": "interior of an 1840s wooden ship hold with a converted railway steam locomotive engine installed, brass gauges, iron pistons, oil lamps, coal, sailors in 1840s navy clothing working, 1840s",
+   "seed": 17,
+   "video_prompt": "slow cinematic camera move, interior of an 1840s wooden ship hold with a converted railway steam locomotive engine installed, brass gauges, iron pistons, oil lamps, coal, sailors in 1840s navy clothing working, 1840s"
+  },
+  "g11": {
+   "prompt": "cramped 1840s ship officers' cabin with a wooden bookshelf full of leather books, oil lamp, small stove, frost on the porthole, 1840s",
+   "seed": 6,
+   "video_prompt": "slow cinematic camera move, cramped 1840s ship officers' cabin with a wooden bookshelf full of leather books, oil lamp, small stove, frost on the porthole, 1840s"
+  },
+  "g12": {
+   "prompt": "rows of hand-soldered 1840s tin food cans stacked in a dark wooden ship hold, lantern light, close-up of rough lead solder seams, 1840s",
+   "seed": 12,
+   "video_prompt": "slow cinematic camera move, rows of hand-soldered 1840s tin food cans stacked in a dark wooden ship hold, lantern light, close-up of rough lead solder seams, 1840s"
+  },
+  "g13": {
+   "prompt": "two 1840s three-masted wooden naval ships with sails set leaving the river Thames estuary in 1845, small boats, waving crowd on the shore, morning light, wide shot, 1840s",
+   "seed": 23,
+   "video_prompt": "slow cinematic camera move, two 1840s three-masted wooden naval ships with sails set leaving the river Thames estuary in 1845, small boats, waving crowd on the shore, morning light, wide shot, 1840s"
+  },
+  "g14": {
+   "prompt": "lone man seen from behind in a long dark wool greatcoat and scarf, standing at the wooden rail of an 1840s ship, looking at giant icebergs and the mountainous coast of Greenland, grey sea, cold blue tones",
+   "seed": 41,
+   "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf, standing at the wooden rail of an 1840s ship, looking at giant icebergs and the mountainous coast of Greenland, grey sea, cold blue tones"
+  },
+  "g15": {
+   "prompt": "1845 Disko Bay Greenland, two 1840s wooden naval ships and a supply ship anchored among small icebergs, rowing boats ferrying cargo, sailors in 1840s navy clothing, 1840s, cold blue tones",
+   "seed": 27,
+   "video_prompt": "slow cinematic camera move, 1845 Disko Bay Greenland, two 1840s wooden naval ships and a supply ship anchored among small icebergs, rowing boats ferrying cargo, sailors in 1840s navy clothing, 1840s, cold blue tones"
+  },
+  "g16": {
+   "prompt": "close-up of a sailor's hand writing a letter with a quill pen on paper by candle light below deck of an 1840s ship, ink pot, wooden table, 1840s",
+   "seed": 33,
+   "video_prompt": "slow cinematic camera move, close-up of a sailor's hand writing a letter with a quill pen on paper by candle light below deck of an 1840s ship, ink pot, wooden table, 1840s"
+  },
+  "g17": {
+   "prompt": "first-person view walking through the cramped lower deck of an 1840s Royal Navy ship, rows of hanging hammocks, sailors resting, oil lamps, low wooden beams, 1840s",
+   "seed": 19,
+   "video_prompt": "slow cinematic camera move, first-person view walking through the cramped lower deck of an 1840s Royal Navy ship, rows of hanging hammocks, sailors resting, oil lamps, low wooden beams, 1840s"
+  },
+  "g18": {
+   "prompt": "two 1840s three-masted wooden naval ships moored to an ice floe in Baffin Bay, a whaling ship in the distance, calm water, low midnight sun, cold blue tones",
+   "seed": 13,
+   "video_prompt": "slow cinematic camera move, two 1840s three-masted wooden naval ships moored to an ice floe in Baffin Bay, a whaling ship in the distance, calm water, low midnight sun, cold blue tones"
+  },
+  "g19": {
+   "prompt": "two 1840s three-masted wooden naval ships sailing away into thick arctic fog, silhouettes fading, dark water, ominous, cold blue tones",
+   "seed": 7,
+   "video_prompt": "slow cinematic camera move, two 1840s three-masted wooden naval ships sailing away into thick arctic fog, silhouettes fading, dark water, ominous, cold blue tones"
+  },
+  "g20": {
+   "prompt": "1846 winter camp on a barren snowy Arctic island, three wooden grave markers in the foreground, two frozen 1840s ships in the bay behind, dim polar light, cold blue tones",
+   "seed": 25,
+   "video_prompt": "slow cinematic camera move, 1846 winter camp on a barren snowy Arctic island, three wooden grave markers in the foreground, two frozen 1840s ships in the bay behind, dim polar light, cold blue tones"
+  },
+  "g21": {
+   "prompt": "macro close-up of an old corroded 1840s tin can with thick dripping lead solder seam, dark background, dramatic side light",
+   "seed": 44,
+   "video_prompt": "slow cinematic camera move, macro close-up of an old corroded 1840s tin can with thick dripping lead solder seam, dark background, dramatic side light"
+  },
+  "g22": {
+   "prompt": "two 1840s three-masted wooden naval ships sailing south through a narrow channel between broken sea ice floes, overcast summer arctic sky, aerial wide view, cold blue tones",
+   "seed": 16,
+   "video_prompt": "slow cinematic camera move, two 1840s three-masted wooden naval ships sailing south through a narrow channel between broken sea ice floes, overcast summer arctic sky, aerial wide view, cold blue tones"
+  },
+  "g23": {
+   "prompt": "vast field of thick multi-year pack ice with pressure ridges stretching to the horizon, aerial view, grey sky, cold blue tones",
+   "seed": 3,
+   "video_prompt": "slow cinematic camera move, vast field of thick multi-year pack ice with pressure ridges stretching to the horizon, aerial view, grey sky, cold blue tones"
+  },
+  "g24": {
+   "prompt": "inside the dark wooden hull of an 1840s ship, frost covering the beams and planks, a single oil lamp swinging, cracks in the planking, eerie, cold blue tones",
+   "seed": 29,
+   "video_prompt": "slow cinematic camera move, inside the dark wooden hull of an 1840s ship, frost covering the beams and planks, a single oil lamp swinging, cracks in the planking, eerie, cold blue tones"
+  },
+  "g25": {
+   "prompt": "two 1840s three-masted wooden naval ships frozen in pack ice during polar night, green aurora borealis in the starry sky, faint lantern light in the stern windows, snow, cold blue tones",
+   "seed": 51,
+   "video_prompt": "slow cinematic camera move, two 1840s three-masted wooden naval ships frozen in pack ice during polar night, green aurora borealis in the starry sky, faint lantern light in the stern windows, snow, cold blue tones"
+  },
+  "g26": {
+   "prompt": "lone man seen from behind in a long dark wool greatcoat and scarf, standing alone on the frozen sea between two ice-bound ships under a dark polar sky, endless white ice to the horizon, tiny figure, cold blue tones",
+   "seed": 37,
+   "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf, standing alone on the frozen sea between two ice-bound ships under a dark polar sky, endless white ice to the horizon, tiny figure, cold blue tones"
+  },
+  "g27": {
+   "prompt": "small party of 1840s British naval sailors in heavy wool coats hauling a wooden sledge across snow toward a stone cairn on a low gravel shore, overcast, 1840s, cold blue tones",
+   "seed": 61,
+   "video_prompt": "slow cinematic camera move, small party of 1840s British naval sailors in heavy wool coats hauling a wooden sledge across snow toward a stone cairn on a low gravel shore, overcast, 1840s, cold blue tones"
+  },
+  "g28": {
+   "prompt": "empty captain's cabin of an 1840s ship, an empty wooden chair at a desk with charts and a cocked hat, a candle just extinguished with a wisp of smoke, cold blue light from the window, 1840s",
+   "seed": 15,
+   "video_prompt": "slow cinematic camera move, empty captain's cabin of an 1840s ship, an empty wooden chair at a desk with charts and a cocked hat, a candle just extinguished with a wisp of smoke, cold blue light from the window, 1840s"
+  },
+  "g29": {
+   "prompt": "two 1840s three-masted wooden naval ships still trapped in ice in summer, meltwater pools on the ice, grey fog, sailors standing on deck looking out, cold blue tones",
+   "seed": 38,
+   "video_prompt": "slow cinematic camera move, two 1840s three-masted wooden naval ships still trapped in ice in summer, meltwater pools on the ice, grey fog, sailors standing on deck looking out, cold blue tones"
+  },
+  "g30": {
+   "prompt": "dim sick bay below deck of an 1840s ship, pale exhausted sailors lying in hammocks under wool blankets, a surgeon with a lantern, somber, no gore, 1840s",
+   "seed": 47,
+   "video_prompt": "slow cinematic camera move, dim sick bay below deck of an 1840s ship, pale exhausted sailors lying in hammocks under wool blankets, a surgeon with a lantern, somber, no gore, 1840s"
+  },
+  "g31": {
+   "prompt": "lone man seen from behind in a long dark wool greatcoat and scarf, standing on the snow-covered deck of an 1840s ship at night among frozen ropes and rigging, lantern light, looking out at dark ice, cold blue tones",
+   "seed": 53,
+   "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf, standing on the snow-covered deck of an 1840s ship at night among frozen ropes and rigging, lantern light, looking out at dark ice, cold blue tones"
+  },
+  "g32": {
+   "prompt": "long line of 1840s British sailors in heavy coats leaving two ice-bound ships, hauling wooden boats mounted on sledges across the snow, blizzard, wide shot, 1840s, cold blue tones",
+   "seed": 71,
+   "video_prompt": "slow cinematic camera move, long line of 1840s British sailors in heavy coats leaving two ice-bound ships, hauling wooden boats mounted on sledges across the snow, blizzard, wide shot, 1840s, cold blue tones"
+  },
+  "g33": {
+   "prompt": "first-person view, gloved hands opening a small tin canister found inside a stone cairn, a folded paper document inside, snow, 1840s, cold blue tones",
+   "seed": 22,
+   "video_prompt": "slow cinematic camera move, first-person view, gloved hands opening a small tin canister found inside a stone cairn, a folded paper document inside, snow, 1840s, cold blue tones"
+  },
+  "g34": {
+   "prompt": "vast empty snowy arctic landscape stretching to the horizon, a faint frozen river in the far distance, low sun, overwhelming scale, cold blue tones",
+   "seed": 18,
+   "video_prompt": "slow cinematic camera move, vast empty snowy arctic landscape stretching to the horizon, a faint frozen river in the far distance, low sun, overwhelming scale, cold blue tones"
+  },
+  "g35": {
+   "prompt": "an abandoned heavy wooden ship's boat mounted on a sledge half-buried in snow on a barren shore, scattered silver cutlery, old books, a pair of slippers in the snow, overcast, 1840s, cold blue tones",
+   "seed": 35,
+   "video_prompt": "slow cinematic camera move, an abandoned heavy wooden ship's boat mounted on a sledge half-buried in snow on a barren shore, scattered silver cutlery, old books, a pair of slippers in the snow, overcast, 1840s, cold blue tones"
+  },
+  "g36": {
+   "prompt": "line of exhausted 1840s sailors walking in single file across a snowy plain toward the horizon, seen from behind, low sun, long shadows, 1840s, cold blue tones",
+   "seed": 59,
+   "video_prompt": "slow cinematic camera move, line of exhausted 1840s sailors walking in single file across a snowy plain toward the horizon, seen from behind, low sun, long shadows, 1840s, cold blue tones"
+  },
+  "g37": {
+   "prompt": "lone man seen from behind in a long dark wool greatcoat and scarf, walking away along a desolate snowy gravel coastline following old boot tracks, overcast, wide shot, cold blue tones",
+   "seed": 64,
+   "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf, walking away along a desolate snowy gravel coastline following old boot tracks, overcast, wide shot, cold blue tones"
+  },
+  "g38": {
+   "prompt": "1840s London street, Victorian newsboys and crowd reading newspapers about the missing Arctic expedition, gas lamps, rain, 1840s",
+   "seed": 48,
+   "video_prompt": "slow cinematic camera move, 1840s London street, Victorian newsboys and crowd reading newspapers about the missing Arctic expedition, gas lamps, rain, 1840s"
+  },
+  "g39": {
+   "prompt": "1850s Arctic, a European explorer in fur clothing listening to Inuit hunters in traditional caribou-skin parkas beside a snow igloo, respectful, documentary realism, cold blue tones",
+   "seed": 66,
+   "video_prompt": "slow cinematic camera move, 1850s Arctic, a European explorer in fur clothing listening to Inuit hunters in traditional caribou-skin parkas beside a snow igloo, respectful, documentary realism, cold blue tones"
+  },
+  "g40": {
+   "prompt": "Victorian silver forks and spoons with engraved family crests laid out on a caribou fur, close-up, natural light, museum realism",
+   "seed": 72,
+   "video_prompt": "slow cinematic camera move, Victorian silver forks and spoons with engraved family crests laid out on a caribou fur, close-up, natural light, museum realism"
+  },
+  "g41": {
+   "prompt": "lone man seen from behind in a long dark wool greatcoat and scarf, standing beside a tall stone cairn on a snowy windswept point overlooking frozen sea, dusk, cold blue tones",
+   "seed": 81,
+   "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf, standing beside a tall stone cairn on a snowy windswept point overlooking frozen sea, dusk, cold blue tones"
+  },
+  "g42": {
+   "prompt": "desolate shallow arctic cove with low barren gravel shore, scattered weathered wooden debris, grey sky, melancholic, wide, cold blue tones",
+   "seed": 77,
+   "video_prompt": "slow cinematic camera move, desolate shallow arctic cove with low barren gravel shore, scattered weathered wooden debris, grey sky, melancholic, wide, cold blue tones"
+  },
+  "g43": {
+   "prompt": "a single distant human figure in an 1840s naval greatcoat walking away into a white blizzard, barely visible, vast emptiness, cold blue tones",
+   "seed": 88,
+   "video_prompt": "slow cinematic camera move, a single distant human figure in an 1840s naval greatcoat walking away into a white blizzard, barely visible, vast emptiness, cold blue tones"
+  },
+  "g44": {
+   "prompt": "underwater view looking up at the surface of a cold arctic sea, light rays through the water, floating ice above, blue-green, cold blue tones",
+   "seed": 91,
+   "video_prompt": "slow cinematic camera move, underwater view looking up at the surface of a cold arctic sea, light rays through the water, floating ice above, blue-green, cold blue tones"
+  },
+  "g45": {
+   "prompt": "small modern research vessel sailing into a calm arctic bay surrounded by low barren hills, present day, overcast, cold blue tones",
+   "seed": 95,
+   "video_prompt": "slow cinematic camera move, small modern research vessel sailing into a calm arctic bay surrounded by low barren hills, present day, overcast, cold blue tones"
+  },
+  "g46": {
+   "prompt": "underwater wreck of a 19th century wooden sailing ship resting upright on the seabed in cold green water, intact deck, stern windows, covered in kelp and sea anemones, divers lights, cold blue tones",
+   "seed": 99,
+   "video_prompt": "slow cinematic camera move, underwater wreck of a 19th century wooden sailing ship resting upright on the seabed in cold green water, intact deck, stern windows, covered in kelp and sea anemones, divers lights, cold blue tones"
+  },
+  "g47": {
+   "prompt": "a lone 1840s three-masted wooden naval ship drifting south through broken sea ice with a few figures on deck, dusk, mysterious, cold blue tones",
+   "seed": 102,
+   "video_prompt": "slow cinematic camera move, a lone 1840s three-masted wooden naval ship drifting south through broken sea ice with a few figures on deck, dusk, mysterious, cold blue tones"
+  },
+  "g48": {
+   "prompt": "lone man seen from behind in a long dark wool greatcoat and scarf, standing on a hill at sunset looking over a calm arctic sea with drifting ice, present day, warm low light mixed with cold blue, cold blue tones",
+   "seed": 105,
+   "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf, standing on a hill at sunset looking over a calm arctic sea with drifting ice, present day, warm low light mixed with cold blue, cold blue tones"
+  },
+  "g49": {
+   "prompt": "underwater inside a 19th century shipwreck cabin, silt-covered wooden drawers and a desk, a diver's torch beam revealing shapes in the darkness, mysterious, cold blue tones",
+   "seed": 109,
+   "video_prompt": "slow cinematic camera move, underwater inside a 19th century shipwreck cabin, silt-covered wooden drawers and a desk, a diver's torch beam revealing shapes in the darkness, mysterious, cold blue tones"
+  },
+  "g50": {
+   "prompt": "lone man seen from behind in a long dark wool greatcoat and scarf, walking away across snowy sea ice toward a glowing horizon under a starry sky with faint aurora, wide, cold blue tones",
+   "seed": 113,
+   "video_prompt": "slow cinematic camera move, lone man seen from behind in a long dark wool greatcoat and scarf, walking away across snowy sea ice toward a glowing horizon under a starry sky with faint aurora, wide, cold blue tones"
+  }
+ }
+}
