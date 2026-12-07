@@ -539,10 +539,10 @@ def build_audio() -> None:
 def mux() -> None:
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(BUILD / "video.mp4"), "-i", str(EP / "audio/mix.wav"),
                     "-i", str(EP / "subtitles.srt"), "-map", "0:v", "-map", "1:a", "-map", "2:s",
-                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-c:s", "mov_text",
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ac", "2", "-af", "volume=1.2dB", "-c:s", "mov_text",
                     "-metadata:s:s:0", "language=tur", "-metadata:s:a:0", "language=tur",
                     "-metadata", "title=Franklin Seferi (1845) — Bir Garip Tarih", "-movflags", "+faststart",
-                    "-shortest", str(EP / "final.mp4")], check=True)
+                    str(EP / "final.mp4")], check=True)
     print("final ok")
 
 
