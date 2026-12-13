@@ -245,3 +245,21 @@ async def test_publish_action_publish_delete_check(monkeypatch: pytest.MonkeyPat
     assert (await jobs.run_publish_action(Settings(), "check", ""))["channel"] == "Bir Garip Tarih"
     with pytest.raises(ValueError):
         await jobs.run_publish_action(Settings(), "publish", "")
+
+
+def test_search_command_prints_candidates_per_query(
+    monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
+) -> None:
+    from app.studio import cli, visual_search
+    from app.studio.models import Candidate
+
+    async def fake_search(query: str, *, limit: int = 3) -> list[Candidate]:
+        if query == "bad":
+            raise RuntimeError("boom")
+        return [Candidate(f"https://x/{query}.jpg", "", f"{query}.jpg", "PD", "PD")]
+
+    monkeypatch.setattr(visual_search, "search_commons", fake_search)
+    cli.main(["studio-search", "Wright Flyer", "bad"])
+    result = _result_line(capsys.readouterr().out)
+    assert result["results"]["Wright Flyer"][0]["url"] == "https://x/Wright Flyer.jpg"
+    assert "boom" in result["results"]["bad"]["error"]
