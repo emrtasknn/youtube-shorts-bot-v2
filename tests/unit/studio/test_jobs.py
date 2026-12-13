@@ -7,6 +7,7 @@ from app.config.settings import Settings
 from app.infrastructure.providers.youtube import YouTubePublishError
 from app.studio import jobs
 from app.studio.models import Line, Project, ProjectStatus, Visual
+from app.studio.publisher import UploadResult
 from app.studio.render.pipeline import RenderOutput
 
 
@@ -134,3 +135,113 @@ async def test_bad_token_is_reported_before_rendering(
     caption = bots[0].files[0][1]
     assert "invalid_grant" in caption and done.youtube_id == ""
     assert "plan:" not in str(bots[0].files[0][2])  # no Planla without an upload
+
+
+def _result_line(out: str) -> dict[str, Any]:
+    import json
+
+    lines = [ln for ln in out.splitlines() if ln.startswith(jobs.RESULT_MARK)]
+    assert len(lines) == 1
+    return json.loads(lines[0][len(jobs.RESULT_MARK) :])
+
+
+@pytest.mark.asyncio
+async def test_no_notify_prints_review_result_instead_of_telegram(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
+) -> None:
+    bots: list[FakeBot] = []
+
+    def make_bot(token: str) -> FakeBot:
+        bots.append(FakeBot(token))
+        return bots[-1]
+
+    async def fake_render(project: Project, workdir: Path, tts: Any, **kw: Any) -> RenderOutput:
+        names = ("final.mp4", "preview.mp4", "thumb_vertical.jpg", "thumb_horizontal.jpg")
+        paths = [workdir / n for n in names]
+        for path in paths:
+            path.write_bytes(b"x")
+        return RenderOutput(*paths, duration=41.23, tts_used="ema")  # type: ignore[call-arg]
+
+    class GoodYouTube:
+        async def check(self) -> str:
+            return "Kanal"
+
+        async def upload_private(self, *a: Any) -> Any:
+            return UploadResult("abc123", "https://youtube.com/shorts/abc123", ["uyarı"])
+
+    monkeypatch.setattr(jobs, "StudioTelegram", make_bot)
+    monkeypatch.setattr(jobs, "render_project", fake_render)
+    monkeypatch.setattr(jobs, "build_youtube", lambda s: GoodYouTube())
+    monkeypatch.setattr(jobs, "build_tts", lambda s, o="": object())
+    monkeypatch.setattr(jobs, "build_aligner", lambda m: None)
+
+    project = Project(
+        topic="Emu", title="Emu Savaşı", lines=[Line("Emular kazandı.")], visuals=[Visual("e")]
+    )
+    project.chat_id = 5
+    project.tags = ["tarih"]
+    await jobs.run_render_job(
+        project, Settings(telegram_bot_token="1:x", studio_dir=str(tmp_path)), notify=False
+    )
+    assert not bots[0].files and not bots[0].messages
+    result = _result_line(capsys.readouterr().out)
+    assert result["youtube_id"] == "abc123" and result["title"] == "Emu Savaşı"
+    assert result["url"] == "https://youtu.be/abc123" and result["warnings"] == ["uyarı"]
+    assert result["duration"] == 41.2 and result["tags"] == ["tarih"]
+
+
+class FakeYT:
+    def __init__(self) -> None:
+        self.calls: list[tuple[str, ...]] = []
+
+    async def check(self) -> str:
+        return "Bir Garip Tarih"
+
+    async def make_public(self, vid: str, comment: str = "") -> list[str]:
+        self.calls.append(("public", vid, comment))
+        return []
+
+    async def schedule(self, vid: str, at: str) -> None:
+        self.calls.append(("schedule", vid, at))
+
+    async def delete(self, vid: str) -> None:
+        self.calls.append(("delete", vid))
+
+
+@pytest.mark.asyncio
+async def test_publish_action_schedules_in_istanbul_time(monkeypatch: pytest.MonkeyPatch) -> None:
+    from datetime import datetime
+
+    from app.studio import schedule
+
+    yt = FakeYT()
+    monkeypatch.setattr(jobs, "build_youtube", lambda s: yt)
+    tz = schedule.local_tz("Europe/Istanbul")
+    now = datetime(2026, 12, 13, 23, 0, tzinfo=tz)
+    out = await jobs.run_publish_action(Settings(), "schedule", "abc", when="yarın 19:00", now=now)
+    assert yt.calls == [("schedule", "abc", "2026-12-14T16:00:00Z")]
+    assert out["publish_at_local"] == "14 Aralık 19:00"
+
+    out = await jobs.run_publish_action(
+        Settings(), "schedule", "abc", when="2026-12-20T18:30:00+03:00", now=now
+    )
+    assert yt.calls[-1] == ("schedule", "abc", "2026-12-20T15:30:00Z")
+
+    with pytest.raises(ValueError):
+        await jobs.run_publish_action(Settings(), "schedule", "abc", when="23:05", now=now)
+    with pytest.raises(ValueError):
+        await jobs.run_publish_action(Settings(), "schedule", "abc", when="sonra", now=now)
+
+
+@pytest.mark.asyncio
+async def test_publish_action_publish_delete_check(monkeypatch: pytest.MonkeyPatch) -> None:
+    yt = FakeYT()
+    monkeypatch.setattr(jobs, "build_youtube", lambda s: yt)
+    out = await jobs.run_publish_action(Settings(), "publish", "abc", comment="Sizce?")
+    assert yt.calls == [("public", "abc", "Sizce?")]
+    assert out["url"] == "https://youtube.com/shorts/abc"
+    await jobs.run_publish_action(Settings(), "delete", "abc")
+    assert yt.calls[-1] == ("delete", "abc")
+    assert (await jobs.run_publish_action(Settings(), "check", ""))["channel"] == "Bir Garip Tarih"
+    with pytest.raises(ValueError):
+        await jobs.run_publish_action(Settings(), "publish", "")

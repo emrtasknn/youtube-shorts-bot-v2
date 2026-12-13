@@ -80,6 +80,22 @@ Repo → Settings → Secrets and variables → Actions:
 Workflow: `.github/workflows/studio-render.yml`. Elle de tetiklenebilir; `project` girdisi
 `app.studio.jobs.encode_payload(project)` çıktısıdır. Render sonrası mp4 3 gün artifact olarak saklanır.
 
+### Telegram'sız onay (Claude ile)
+
+Onay Telegram yerine başka bir yerden (örneğin Claude projesindeki konuşmadan) verilebilir:
+
+1. `Studio Render` workflow'unu `notify=none` ile tetikle. Telegram'a hiçbir şey gitmez; video
+   yine **gizli** yüklenir ve log'un sonunda tek satırlık
+   `STUDIO_RESULT {"youtube_id": …, "title": …, "description": …, "tags": …, "warnings": …}`
+   olur.
+2. Karar `Studio Publish` workflow'u (`.github/workflows/studio-publish.yml`) ile verilir:
+   `action=publish` (herkese açık + isteğe bağlı `comment`), `action=schedule` + `when`
+   (`yarın 19:00`, `18:30`, `12.11 18:30` — `STUDIO_TIMEZONE` saatiyle — ya da ISO 8601),
+   `action=delete`, `action=check` (token testi). Sonuç yine `STUDIO_RESULT` satırında.
+
+Token'lar GitHub Secrets'ta kalır; tetikleyenin sadece Actions'ı çalıştırma izni olması yeterli.
+Komut satırı karşılığı: `python -m app studio-publish --action schedule --video-id ID --when "yarın 19:00"`.
+
 ### YouTube token'ı (YOUTUBE_REFRESH_TOKEN)
 
 Render "YouTube OAuth token yenilenemedi: invalid_grant" derse token düşmüştür:
