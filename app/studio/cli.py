@@ -5,6 +5,7 @@ python -m app studio-webhook                     run the bot behind a Telegram w
 python -m app studio-render --project-file p.json [--no-upload] [--no-notify]
 python -m app studio-render --payload <base64>   (used by GitHub Actions)
 python -m app studio-publish --action publish|schedule|delete|check --video-id ID [--when "yarın 19:00"]
+python -m app studio-search "Wright Flyer 1903" "Kitty Hawk"   Commons candidates per query
 python -m app studio-script "konu"               print a script JSON (LLM test)
 """
 
@@ -39,6 +40,9 @@ def _parser() -> argparse.ArgumentParser:
     p.add_argument("--video-id", default="")
     p.add_argument("--when", default="", help="'yarın 19:00', '18:30', '12.11 18:30' or ISO 8601")
     p.add_argument("--comment", default="", help="comment to add after publishing")
+    q = sub.add_parser("studio-search", help="Print Wikimedia Commons candidates per query")
+    q.add_argument("queries", nargs="+")
+    q.add_argument("--limit", type=int, default=6)
     s = sub.add_parser("studio-script", help="Write a script for a topic and print JSON")
     s.add_argument("topic")
     return ap
@@ -73,6 +77,20 @@ async def _amain(args: argparse.Namespace) -> None:
             width=args.width,
         )
         print(json.dumps({"id": done.id, "status": done.status, "youtube_id": done.youtube_id}))
+    elif args.command == "studio-search":
+        from app.studio.jobs import emit_result
+        from app.studio.visual_search import search_commons
+
+        found: dict[str, object] = {}
+        for query in args.queries:
+            try:
+                found[query] = [
+                    {"title": c.title, "url": c.url, "attribution": c.attribution}
+                    for c in await search_commons(query, limit=args.limit)
+                ]
+            except Exception as exc:  # one bad query should not hide the others
+                found[query] = {"error": f"{type(exc).__name__}: {exc}"[:200]}
+        emit_result({"action": "search", "results": found})
     elif args.command == "studio-publish":
         from app.studio.jobs import emit_result, run_publish_action
 

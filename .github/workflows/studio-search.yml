@@ -1,0 +1,47 @@
+name: Studio Search
+
+# Wikimedia Commons candidates for a script's visuals, for a reviewer that
+# cannot reach Commons itself. One query per line; the job log ends with a
+# "STUDIO_RESULT {json}" line. Picking stays a human/reviewer choice.
+
+on:
+  workflow_dispatch:
+    inputs:
+      queries:
+        description: "One Commons search per line (English works best)"
+        required: true
+        type: string
+      limit:
+        description: "Candidates per query"
+        required: false
+        default: "6"
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONUNBUFFERED: "1"
+      QUERIES: ${{ inputs.queries }}
+      LIMIT: ${{ inputs.limit }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install ".[studio]"
+
+      - name: Search
+        run: |
+          mapfile -t qs < <(printf '%s\n' "$QUERIES" | sed '/^[[:space:]]*$/d')
+          python -m app studio-search --limit "${LIMIT:-6}" -- "${qs[@]}"
