@@ -1,0 +1,67 @@
+name: Studio Publish
+
+# Publish, schedule or delete a video that Studio Render uploaded as PRIVATE,
+# without Telegram. Used when the review happens elsewhere (render with
+# notify=none). The job log ends with a "STUDIO_RESULT {json}" line.
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "publish = public now · schedule = YouTube opens it at 'when' · delete · check = token test"
+        required: true
+        type: choice
+        options: [publish, schedule, delete, check]
+      video_id:
+        description: "YouTube video id (not needed for check)"
+        required: false
+        default: ""
+        type: string
+      when:
+        description: "For schedule: 'yarın 19:00', '18:30', '12.11 18:30' (Europe/Istanbul) or ISO 8601"
+        required: false
+        default: ""
+        type: string
+      comment:
+        description: "For publish: comment to add after the video is public"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: studio-publish-${{ inputs.video_id }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONUNBUFFERED: "1"
+      YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+      YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+      ACTION: ${{ inputs.action }}
+      VIDEO_ID: ${{ inputs.video_id }}
+      WHEN: ${{ inputs.when }}
+      COMMENT: ${{ inputs.comment }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install ".[studio]"
+
+      - name: Run
+        run: |
+          python -m app studio-publish --action "$ACTION" --video-id "$VIDEO_ID" \
+            --when "$WHEN" --comment "$COMMENT"

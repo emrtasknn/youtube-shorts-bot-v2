@@ -4,6 +4,7 @@ python -m app studio-bot                         run the Telegram bot (long poll
 python -m app studio-webhook                     run the bot behind a Telegram webhook (free web hosts)
 python -m app studio-render --project-file p.json [--no-upload] [--no-notify]
 python -m app studio-render --payload <base64>   (used by GitHub Actions)
+python -m app studio-publish --action publish|schedule|delete|check --video-id ID [--when "yarın 19:00"]
 python -m app studio-script "konu"               print a script JSON (LLM test)
 """
 
@@ -33,6 +34,11 @@ def _parser() -> argparse.ArgumentParser:
     r.add_argument("--no-notify", action="store_true")
     r.add_argument("--tts", default="", help="override TTS chain, e.g. 'piper'")
     r.add_argument("--width", type=int, default=1080)
+    p = sub.add_parser("studio-publish", help="Publish / schedule / delete an uploaded video")
+    p.add_argument("--action", required=True, choices=["publish", "schedule", "delete", "check"])
+    p.add_argument("--video-id", default="")
+    p.add_argument("--when", default="", help="'yarın 19:00', '18:30', '12.11 18:30' or ISO 8601")
+    p.add_argument("--comment", default="", help="comment to add after publishing")
     s = sub.add_parser("studio-script", help="Write a script for a topic and print JSON")
     s.add_argument("topic")
     return ap
@@ -67,6 +73,19 @@ async def _amain(args: argparse.Namespace) -> None:
             width=args.width,
         )
         print(json.dumps({"id": done.id, "status": done.status, "youtube_id": done.youtube_id}))
+    elif args.command == "studio-publish":
+        from app.studio.jobs import emit_result, run_publish_action
+
+        try:
+            result = await run_publish_action(
+                settings, args.action, args.video_id, when=args.when, comment=args.comment
+            )
+        except Exception as exc:
+            emit_result(
+                {"action": args.action, "youtube_id": args.video_id, "error": f"{exc}"[:500]}
+            )
+            raise SystemExit(1) from exc
+        emit_result({**result, "ok": True})
     elif args.command == "studio-script":
         from app.studio.factory import build_llm
         from app.studio.script_writer import ScriptWriter

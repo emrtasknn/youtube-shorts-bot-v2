@@ -3,6 +3,9 @@ name: Studio Render
 # Triggered by the Studio Telegram bot (STUDIO_RENDER_MODE=github) via workflow_dispatch.
 # Renders the Short, uploads it to YouTube as PRIVATE and sends the preview with
 # "Yayınla / Yeniden render / İptal" buttons to Telegram.
+# With notify=none nothing goes to Telegram: the job log ends with a
+# "STUDIO_RESULT {json}" line (YouTube id, title, description, tags, warnings)
+# and the decision is made with the "Studio Publish" workflow.
 
 on:
   workflow_dispatch:
@@ -16,6 +19,12 @@ on:
         required: false
         default: ""
         type: string
+      notify:
+        description: "telegram = preview + buttons in Telegram; none = review elsewhere (result line in the log)"
+        required: false
+        default: telegram
+        type: choice
+        options: [telegram, none]
 
 permissions:
   contents: read
@@ -40,6 +49,7 @@ jobs:
       STUDIO_DIR: ${{ github.workspace }}/storage/studio
       PROJECT_PAYLOAD: ${{ inputs.project }}
       TTS_OVERRIDE: ${{ inputs.tts }}
+      NOTIFY: ${{ inputs.notify || 'telegram' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -70,7 +80,9 @@ jobs:
 
       - name: Render, upload private, notify Telegram
         run: |
-          python -m app studio-render --payload @PROJECT_PAYLOAD --tts "$TTS_OVERRIDE"
+          extra=""
+          if [ "$NOTIFY" = "none" ]; then extra="--no-notify"; fi
+          python -m app studio-render --payload @PROJECT_PAYLOAD --tts "$TTS_OVERRIDE" $extra
 
       - name: Keep the video for 3 days
         if: always()

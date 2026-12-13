@@ -6,12 +6,14 @@ import base64
 import gzip
 import json
 import time
+from datetime import datetime
 from pathlib import Path
 
 import httpx
 
 from app.config.settings import Settings
 from app.infrastructure.providers.youtube import YouTubePublishError
+from app.studio import schedule
 from app.studio.align import build_aligner
 from app.studio.factory import build_tts, build_youtube
 from app.studio.models import Project, ProjectStatus, ProjectStore
@@ -32,6 +34,34 @@ def with_attribution(project: Project) -> str:
     if not credits:
         return project.description
     return project.description.rstrip() + "\n\nGörseller (Wikimedia Commons): " + "; ".join(credits)
+
+
+RESULT_MARK = "STUDIO_RESULT "
+
+
+def emit_result(data: dict[str, object]) -> None:
+    """One machine-readable line in the job log.
+
+    Used when the review happens outside Telegram (``--no-notify``): whoever
+    dispatched the workflow reads this line from the run log.
+    """
+    print(RESULT_MARK + json.dumps(data, ensure_ascii=False), flush=True)
+
+
+def review_summary(project: Project, warnings: list[str], **extra: object) -> dict[str, object]:
+    return {
+        "id": project.id,
+        "status": str(project.status),
+        "youtube_id": project.youtube_id,
+        "url": f"https://youtu.be/{project.youtube_id}" if project.youtube_id else "",
+        "title": project.title,
+        "description": with_attribution(project),
+        "tags": project.tags,
+        "comment": project.pinned_comment,
+        "warnings": warnings,
+        "error": project.error,
+        **extra,
+    }
 
 
 def review_keyboard(project: Project) -> dict[str, object]:
@@ -147,6 +177,16 @@ async def run_render_job(
                 f"🏷 ETİKETLER\n{', '.join(project.tags)}\n\n💬 YORUM\n{project.pinned_comment}"
             )
             await bot.send_long(chat, meta)
+        if not notify:
+            emit_result(
+                review_summary(
+                    project,
+                    warnings,
+                    duration=round(out.duration, 1),
+                    tts=out.tts_used,
+                    alignment=out.alignment,
+                )
+            )
         return project
     except Exception as exc:  # report every failure back to the admin
         project.status = ProjectStatus.FAILED
@@ -154,6 +194,8 @@ async def run_render_job(
             str(exc) if isinstance(exc, VisualFetchError) else f"{type(exc).__name__}: {exc}"
         )[:500]
         store.save(project)
+        if not notify:
+            emit_result(review_summary(project, warnings))
         if notify and bot and chat:
             await bot.send_message(
                 chat,
@@ -186,3 +228,62 @@ async def dispatch_github(project: Project, settings: Settings) -> None:
 def write_project_file(project: Project, path: Path) -> Path:
     path.write_text(json.dumps(project.to_dict(), ensure_ascii=False), encoding="utf-8")
     return path
+
+
+async def run_publish_action(
+    settings: Settings,
+    action: str,
+    video_id: str,
+    *,
+    when: str = "",
+    comment: str = "",
+    now: datetime | None = None,
+) -> dict[str, object]:
+    """Publish / schedule / delete an uploaded private video, without Telegram.
+
+    ``when`` for ``schedule`` takes the bot's formats ("yarın 19:00", "18:30",
+    "12.11 18:30") in ``STUDIO_TIMEZONE`` or an ISO 8601 time with offset.
+    """
+    yt = build_youtube(settings)
+    if yt is None:
+        raise RuntimeError(
+            "YOUTUBE_CLIENT_ID / YOUTUBE_CLIENT_SECRET / YOUTUBE_REFRESH_TOKEN gerekli"
+        )
+    out: dict[str, object] = {"action": action, "youtube_id": video_id}
+    if action == "check":
+        out["channel"] = await yt.check()
+        return out
+    if not video_id or video_id == "-":
+        raise ValueError("video_id gerekli")
+    if action == "publish":
+        out["warnings"] = await yt.make_public(video_id, comment)
+        out["url"] = f"https://youtube.com/shorts/{video_id}"
+    elif action == "schedule":
+        tz = schedule.local_tz(settings.studio_timezone)
+        now = (now or datetime.now(tz)).astimezone(tz)
+        at = parse_publish_time(when, now)
+        if at is None:
+            raise ValueError(f"Saat anlaşılamadı: {when!r} (örn. 'yarın 19:00' ya da '18:30')")
+        if schedule.too_soon(at, now):
+            raise ValueError("Yayın saati en az 15 dakika sonrası olmalı")
+        await yt.schedule(video_id, schedule.to_rfc3339(at))
+        out["publish_at"] = schedule.to_rfc3339(at)
+        out["publish_at_local"] = schedule.human(at)
+    elif action == "delete":
+        await yt.delete(video_id)
+    else:
+        raise ValueError(f"Bilinmeyen işlem: {action}")
+    return out
+
+
+def parse_publish_time(text: str, now: datetime) -> datetime | None:
+    parsed = schedule.parse_when(text, now)
+    if parsed is not None:
+        return parsed
+    try:
+        iso = datetime.fromisoformat(text.strip().replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if iso.tzinfo is None:
+        iso = iso.replace(tzinfo=now.tzinfo)
+    return iso.astimezone(now.tzinfo)
