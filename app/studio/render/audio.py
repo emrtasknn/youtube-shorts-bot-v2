@@ -13,6 +13,8 @@ from app.studio.render.planner import Shot
 
 SR = 48000
 F64 = npt.NDArray[np.float64]
+# music bed level going into the mix (the bed arrives levelled at about -20 dBFS RMS)
+MUSIC_GAIN = 0.55
 
 
 def _lp(x: F64, f: float) -> F64:
@@ -80,44 +82,94 @@ class SoundDesigner:
         env = np.minimum(tt / 0.15, 1) * np.exp(-tt * 1.2)
         return np.asarray(_lp(hum, 2500) * env * 0.6 + sparks * np.exp(-tt * 2), np.float64)
 
-    def music(self, duration: float, card_times: list[float], cut_times: list[float]) -> F64:
+    def melodic_bed(self, duration: float) -> F64:
+        """A light, curious music bed that phone speakers can actually play.
+
+        The old ``music`` bed lives below 300 Hz (drone + heartbeat), which a phone
+        speaker barely reproduces. This one puts a soft pad, a plucked arpeggio and
+        a bass with harmonics in the 110 Hz - 2 kHz band, in a minor key that leans
+        towards wonder rather than gloom. Key, tempo and progression vary by seed.
+        """
         n = int(duration * SR)
         t = np.arange(n) / SR
-        bed = np.zeros(n)
-        for f, g in [(55, 0.5), (55.3, 0.4), (82.4, 0.3), (110, 0.18), (130.8, 0.12)]:
-            ph = 2 * np.pi * f * t + 0.3 * np.sin(2 * np.pi * 0.07 * t)
-            saw = 2 * ((f * t + 0.05 * np.sin(2 * np.pi * 0.1 * t)) % 1) - 1
-            bed += g * (0.6 * np.sin(ph) + 0.4 * saw)
-        bed = _lp(bed, 420)
-        bed += (
-            _bp(self.rng.standard_normal(n), 2500, 6000)
-            * 0.05
-            * (0.6 + 0.4 * np.sin(2 * np.pi * 0.13 * t))
-        )
-        # heartbeat pulse that speeds up through the story
+        rng = self.rng
+        root = float(rng.choice([57, 55, 60, 62]))  # A3, G3, C4, D4 (MIDI)
+        bpm = float(rng.choice([84, 90, 96]))
+        progressions = [
+            [(0, "m"), (8, "M"), (3, "M"), (10, "M")],  # i  VI  III VII
+            [(0, "m"), (5, "m"), (8, "M"), (10, "M")],  # i  iv  VI  VII
+            [(8, "M"), (3, "M"), (10, "M"), (0, "m")],  # VI III VII i
+        ]
+        prog = progressions[int(rng.integers(len(progressions)))]
+        beat = 60.0 / bpm
+        bar = 4 * beat
+
+        def hz(midi: float) -> float:
+            return float(440.0 * 2 ** ((midi - 69) / 12))
+
+        def chord(i: int) -> tuple[float, list[float]]:
+            off, q = prog[i % len(prog)]
+            r = root + off
+            third = 3 if q == "m" else 4
+            return r, [r, r + third, r + 7]
+
+        pad = np.zeros(n)
+        bass = np.zeros(n)
+        bars = int(np.ceil(duration / bar)) + 1
+        fade = int(0.35 * SR)
+        for b in range(bars):
+            a = int(b * bar * SR)
+            if a >= n:
+                break
+            e = min(int((b + 1) * bar * SR) + fade, n)
+            seg_t = t[a:e]
+            r, notes = chord(b)
+            env = np.ones(e - a)
+            k = min(fade, (e - a) // 2)
+            env[:k] = np.linspace(0, 1, k)
+            env[-k:] = np.minimum(env[-k:], np.linspace(1, 0, k))
+            voice = np.zeros(e - a)
+            for m in notes:
+                f = hz(m)
+                for det in (-0.12, 0.12):
+                    ph = 2 * np.pi * (f + det) * seg_t
+                    voice += np.sin(ph) + 0.3 * np.sin(2 * ph) + 0.12 * np.sin(3 * ph)
+            pad[a:e] += voice * env
+            fb = hz(r - 12)
+            ph = 2 * np.pi * fb * seg_t
+            bass[a:e] += (np.sin(ph) + 0.5 * np.sin(2 * ph) + 0.25 * np.sin(3 * ph)) * env
+        pad = _lp(pad, 2200) * (0.85 + 0.15 * np.sin(2 * np.pi * 0.11 * t))
+
+        # plucked eighth-note arpeggio an octave up; enters after the hook
+        pluck = np.zeros(n)
+        step = beat / 2
+        pattern = [0, 1, 2, 1, 2, 0, 1, 2]
+        start = min(2 * bar, duration * 0.15)
+        i = 0
+        at = start
+        pl_len = int(0.6 * SR)
+        pt = np.arange(pl_len) / SR
+        while at < duration:
+            _, notes = chord(int(at / bar))
+            m = notes[pattern[i % len(pattern)]] + 12
+            f = hz(m)
+            tone = np.sin(2 * np.pi * f * pt) + 0.35 * np.sin(4 * np.pi * f * pt)
+            accent = 1.0 if i % 2 == 0 else 0.7
+            _place(pluck, tone * np.exp(-pt * 7) * accent, at)
+            at += step
+            i += 1
+
+        # soft pulse (felt more than heard) builds through the second half
         pulse = np.zeros(n)
-        bt = min(duration * 0.22, 12.0)
-        while bt < duration - 0.5:
-            if any(abs(bt - c) < 1.6 for c in card_times):
-                bt += 0.5
-                continue
-            prog = bt / duration
-            bpm = 70 + 25 * prog
-            _place(pulse, 0.9 * self.thump(), bt)
-            _place(pulse, 0.5 * self.thump(), bt + 0.22)
-            bt += 60 / bpm
-        bed += pulse
-        # arrangement: dip into silence right before each card, then return
-        keys_t = [0.0, 2.0]
-        keys_v = [0.7, 0.55]
-        for c in sorted(card_times):
-            keys_t += [c - 1.4, c - 0.15, c + 0.25, c + 2.5]
-            keys_v += [1.0, 0.0, 0.0, 0.75]
-        keys_t += [max(duration - 3, keys_t[-1] + 0.1), duration]
-        keys_v += [1.0, 0.9]
-        order = np.argsort(keys_t)
-        gain = np.interp(t, np.array(keys_t)[order], np.array(keys_v)[order])
-        bed *= gain
+        at = max(duration * 0.45, start)
+        while at < duration:
+            _place(pulse, self.thump(70, 0.25) * 0.8, at)
+            hat = _hp(self.rng.standard_normal(int(0.04 * SR)), 6000)
+            _place(pulse, hat * np.exp(-np.arange(len(hat)) / SR * 90) * 0.25, at + beat / 2)
+            at += beat
+        build = np.clip((t - duration * 0.45) / max(duration * 0.3, 1e-3), 0, 1)
+
+        bed = 0.32 * pad + 0.28 * bass + 0.22 * pluck + 0.18 * pulse * build
         return np.asarray(bed / (np.max(np.abs(bed)) + 1e-9), np.float64)
 
     def sfx(self, duration: float, shots: list[Shot]) -> F64:
@@ -145,13 +197,14 @@ def write_wav(path: Path, x: npt.NDArray[np.floating], sr: int = SR) -> None:
     sf.write(str(path), np.asarray(x, np.float32), sr, subtype="PCM_16")
 
 
-def mix(voice: Path, music: Path, sfx: Path, out: Path) -> None:
+def mix(voice: Path, music: Path, sfx: Path, out: Path, music_gain: float = MUSIC_GAIN) -> None:
+    """Voice on top, music ducked under it (sidechain), effects, then -14 LUFS."""
     graph = (
         "[0:a]aresample=48000,highpass=f=70,"
         "acompressor=threshold=-18dB:ratio=3:attack=5:release=80,"
         "equalizer=f=3500:t=q:w=1.2:g=2,equalizer=f=200:t=q:w=1:g=1.5,asplit=2[v][vsc];"
-        "[1:a]volume=0.28[m];[m][vsc]sidechaincompress=threshold=0.03:ratio=6:"
-        "attack=20:release=350[md];[2:a]volume=0.6[s];"
+        f"[1:a]volume={music_gain}[m];[m][vsc]sidechaincompress=threshold=0.05:ratio=4:"
+        "attack=15:release=400[md];[2:a]volume=0.6[s];"
         "[v][md][s]amix=inputs=3:normalize=0:duration=longest,"
         "loudnorm=I=-14:TP=-1.5:LRA=9[out]"
     )

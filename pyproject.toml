@@ -20,7 +20,7 @@ align=["faster-whisper>=1.0,<2"]
 include=["app*"]
 
 [tool.setuptools.package-data]
-"app.studio"=["assets/fonts/*"]
+"app.studio"=["assets/fonts/*","assets/music/*","assets/music/**/*"]
 
 [tool.ruff]
 line-length=100

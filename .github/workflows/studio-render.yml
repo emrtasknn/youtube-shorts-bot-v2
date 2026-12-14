@@ -47,6 +47,7 @@ jobs:
       FISH_AUDIO_API_KEY: ${{ secrets.FISH_AUDIO_API_KEY }}
       STUDIO_TTS: ${{ vars.STUDIO_TTS || 'ema,fish' }}
       STUDIO_DIR: ${{ github.workspace }}/storage/studio
+      STUDIO_MUSIC_DIR: ${{ github.workspace }}/app/studio/assets/music
       PROJECT_PAYLOAD: ${{ inputs.project }}
       TTS_OVERRIDE: ${{ inputs.tts }}
       NOTIFY: ${{ inputs.notify || 'telegram' }}

@@ -39,7 +39,7 @@ Telegram'a önizleme + başlık/açıklama/etiket/yorum
 | M10–M13 optimizasyon/deney/karar katmanları video kalitesi oturmadan üretimi yönlendiriyor | `LEGACY_INTELLIGENCE_ENABLED=false` (varsayılan): eski hatta karar, konu seçimi, deney ve optimizasyon override'ları yok sayılıyor. Studio bu katmanları hiç kullanmıyor |
 | Docker'da Arial yok | Poppins (OFL) repoda: `app/studio/assets/fonts` |
 | Pexels modern stok, Wikimedia gürültülü, üstüne doğrulayıcı katmanları | Görseli insan verir; eksikler için aday gösterilir, insan seçer |
-| Kurgu dili yok | Kesmede zoom-punch + flash + whoosh, sepia/altın/soğuk grade, grain, vinyet, üst bağlam etiketi, dev "kart" anı, loop'lu kapanış, prosedürel (telifsiz) müzik + otomatik ducking, -14 LUFS |
+| Kurgu dili yok | Kesmede zoom-punch + flash + whoosh, sepia/altın/soğuk grade, grain, vinyet, üst bağlam etiketi, dev "kart" anı, loop'lu kapanış, arka plan müziği (kütüphaneden parça ya da telefonda duyulan melodik prosedürel altyapı, `app/studio/assets/music/README.md`) + otomatik ducking, -14 LUFS |
 
 ## Kurulum
 
@@ -185,7 +185,8 @@ app/studio/
   visual_search.py  Wikimedia Commons aday araması
   render/planner.py satır zamanlaması → planlar (kamera hareketleri, kart anları)
   render/engine.py  kare çizici + plan başına ffmpeg
-  render/audio.py   prosedürel müzik, efektler, ducking'li miks
+  render/audio.py   prosedürel altyapı, efektler, ducking'li miks
+  render/music.py   müzik seçimi: kütüphane parçası / prosedürel / kapalı (Project.music)
   render/thumbnail.py dikey + yatay kapak
   render/pipeline.py uçtan uca render
   jobs.py           render + gizli yükleme + Telegram önizleme (local ve Actions ortak)
