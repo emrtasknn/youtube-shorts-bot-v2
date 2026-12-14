@@ -127,6 +127,7 @@ async def run_render_job(
             progress=progress,
             aligner=build_aligner(settings.studio_align_model),
         )
+        warnings += out.warnings
         if yt is not None:
             await progress("📤 YouTube'a gizli olarak yükleniyor")
             original = project.description

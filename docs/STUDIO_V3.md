@@ -96,6 +96,16 @@ Onay Telegram yerine başka bir yerden (örneğin Claude projesindeki konuşmada
 Token'lar GitHub Secrets'ta kalır; tetikleyenin sadece Actions'ı çalıştırma izni olması yeterli.
 Komut satırı karşılığı: `python -m app studio-publish --action schedule --video-id ID --when "yarın 19:00"`.
 
+### Klip modu (hazır video klipler)
+
+Proje JSON'unda `clips` doluysa (`["file:media/x/01.mp4", "url:https://…"]`) görsel motoru
+devre dışı kalır: klipler sırayla oynar, toplam süreleri seslendirmeye eşitlenecek şekilde
+birlikte hızlandırılır/yavaşlatılır, 9:16'ya kırpılır, kendi sesleri atılır. Üstüne EMA sesi,
+müzik, karaoke altyazı (ASS, Poppins) ve kart anı eklenir; kapak ilk saniyelerden bir kareden
+çıkar. 1,6×'ten fazla yavaşlatma ya da hızlandırma önizlemede uyarı olarak yazılır.
+Klipleri Actions'a ulaştırmanın kolay yolu: `main`'den bir dal açıp klipleri o dala koymak ve
+`Studio Render`'ı o dal (`ref`) ile tetiklemek; `file:` yolları depo köküne görelidir.
+
 ### YouTube token'ı (YOUTUBE_REFRESH_TOKEN)
 
 Render "YouTube OAuth token yenilenemedi: invalid_grant" derse token düşmüştür:

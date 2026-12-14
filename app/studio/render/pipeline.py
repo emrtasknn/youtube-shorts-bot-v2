@@ -9,7 +9,7 @@ import os
 import re
 import subprocess
 from collections.abc import Awaitable, Callable
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
 import httpx
@@ -19,6 +19,7 @@ from app.studio.align import Aligner
 from app.studio.http import USER_AGENT
 from app.studio.models import Project
 from app.studio.render.audio import SoundDesigner, mix, write_wav
+from app.studio.render.clips import captions_ass, grab_frame, render_clips_video
 from app.studio.render.engine import FrameRenderer, encode_shot, prepare_visuals
 from app.studio.render.music import build_music
 from app.studio.render.planner import plan_shots
@@ -39,6 +40,20 @@ class RenderOutput:
     tts_used: str
     alignment: str = "syllable"
     music: str = ""
+    warnings: list[str] = field(default_factory=list)
+
+
+async def fetch_clip(source: str, dest: Path, telegram: TelegramDownloader | None) -> Path:
+    kind, _, ref = source.partition(":")
+    if kind == "url":
+        async with httpx.AsyncClient(
+            timeout=300, follow_redirects=True, headers={"User-Agent": USER_AGENT}
+        ) as client:
+            r = await client.get(ref)
+            r.raise_for_status()
+        dest.write_bytes(r.content)
+        return dest
+    return await fetch_visual(source, dest, telegram)
 
 
 async def fetch_visual(source: str, dest: Path, telegram: TelegramDownloader | None) -> Path:
@@ -148,6 +163,10 @@ async def render_project(
 
     workdir = workdir.resolve()
     workdir.mkdir(parents=True, exist_ok=True)
+    if project.clips:
+        return await _render_clip_project(
+            project, workdir, tts, telegram, width, height, fps, say, aligner
+        )
     img_dir = workdir / "images"
     img_dir.mkdir(exist_ok=True)
     shots_dir = workdir / "shots"
@@ -321,4 +340,122 @@ async def render_project(
         getattr(tts, "used", "") or tts.name,
         voice.alignment,
         bed.label,
+    )
+
+
+async def _render_clip_project(
+    project: Project,
+    workdir: Path,
+    tts: TTSBackend,
+    telegram: TelegramDownloader | None,
+    width: int,
+    height: int,
+    fps: int,
+    say: Callable[[str], Awaitable[None]],
+    aligner: Aligner | None,
+) -> RenderOutput:
+    clip_dir = workdir / "clips"
+    clip_dir.mkdir(exist_ok=True)
+    await say(f"🎞 {len(project.clips)} klip alınıyor")
+    clips: list[Path] = []
+    for i, src in enumerate(project.clips, 1):
+        try:
+            clips.append(await fetch_clip(src, clip_dir / f"{i:02d}.mp4", telegram))
+        except (httpx.HTTPError, OSError, ValueError) as exc:
+            raise VisualFetchError(f"Klip {i} alınamadı: {exc}") from exc
+
+    await say(f"🎙 Seslendirme ({tts.name})")
+    voice = await build_voice_track(project.lines, tts, aligner=aligner)
+    total = voice.duration
+    voice_wav = workdir / "voice.wav"
+    write_wav(voice_wav, voice.audio, SAMPLE_RATE)
+
+    card_times = [
+        voice.lines[i].start
+        for i, ln in enumerate(project.lines)
+        if ln.card and i < len(voice.lines)
+    ]
+    bed = build_music(project.music, project.id, total + 0.15, card_times)
+    await say(f"🎶 Müzik: {bed.label}")
+    write_wav(workdir / "music.wav", bed.audio)
+    write_wav(workdir / "sfx.wav", np.zeros(int((total + 0.15) * 48000), dtype=np.float32))
+    mix_wav = workdir / "mix.wav"
+    mix(voice_wav, workdir / "music.wav", workdir / "sfx.wav", mix_wav)
+
+    await say("🎬 Klipler birleştiriliyor, altyazı ekleniyor")
+    ass = workdir / "captions.ass"
+    ass.write_text(
+        captions_ass(
+            project.lines,
+            voice.words,
+            width,
+            height,
+            [(lt.start, lt.end) for lt in voice.lines],
+        ),
+        encoding="utf-8",
+    )
+    silent = workdir / "video_only.mp4"
+    warnings = render_clips_video(clips, total, ass, silent, width=width, height=height, fps=fps)
+    video = workdir / "final.mp4"
+    _ffmpeg(
+        "-i",
+        str(silent),
+        "-i",
+        str(mix_wav),
+        "-map",
+        "0:v",
+        "-map",
+        "1:a",
+        "-c:v",
+        "copy",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "192k",
+        "-shortest",
+        "-movflags",
+        "+faststart",
+        str(video),
+    )
+    preview = workdir / "preview.mp4"
+    _ffmpeg(
+        "-i",
+        str(video),
+        "-vf",
+        "scale=720:1280",
+        "-c:v",
+        "libx264",
+        "-crf",
+        "27",
+        "-preset",
+        "veryfast",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "128k",
+        "-movflags",
+        "+faststart",
+        str(preview),
+    )
+
+    await say("🖌 Thumbnail")
+    frame = grab_frame(video, min(2.0, total / 2), workdir / "thumb_frame.jpg")
+    label = next((ln.kicker for ln in project.lines if ln.kicker), "")
+    text = project.thumbnail_text or project.title
+    thumb_v = make_thumbnail(
+        frame, text, workdir / "thumb_vertical.jpg", width=1080, height=1920, label=label
+    )
+    thumb_h = make_thumbnail(
+        frame, text, workdir / "thumb_horizontal.jpg", width=1280, height=720, label=label
+    )
+    return RenderOutput(
+        video,
+        preview,
+        thumb_v,
+        thumb_h,
+        float(np.round(total, 2)),
+        getattr(tts, "used", "") or tts.name,
+        voice.alignment,
+        bed.label,
+        warnings,
     )
