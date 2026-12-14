@@ -178,3 +178,55 @@ async def test_chain_reports_backend_that_spoke(fake_ema: type[_FakeEMA]) -> Non
     syn = await chain.synth_detailed("merhaba dünya")
     assert chain.used == "ema"
     assert syn.words is not None
+
+
+@pytest.mark.asyncio
+async def test_gemini_tts_decodes_pcm_and_retries(monkeypatch: pytest.MonkeyPatch) -> None:
+    import base64
+
+    import httpx
+
+    from app.studio.tts import SAMPLE_RATE, GeminiTTS
+
+    pcm = (np.sin(np.linspace(0, 100, 2400)) * 10000).astype("<i2").tobytes()
+    calls: list[dict[str, object]] = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        import json
+
+        calls.append({"url": str(request.url), "body": json.loads(request.content)})
+        if len(calls) == 1:
+            return httpx.Response(429, json={"error": "rate"})
+        data = base64.b64encode(pcm).decode()
+        return httpx.Response(
+            200, json={"candidates": [{"content": {"parts": [{"inlineData": {"data": data}}]}}]}
+        )
+
+    real = httpx.AsyncClient
+    monkeypatch.setattr(
+        httpx, "AsyncClient", lambda **kw: real(transport=httpx.MockTransport(handler), **kw)
+    )
+    tts = GeminiTTS("k", models=["m1"], voice="Charon", style="Oku:", backoff=0)
+    audio = await tts.synth("Merhaba")
+    assert len(calls) == 2 and "models/m1:generateContent" in str(calls[1]["url"])
+    body = calls[1]["body"]
+    assert isinstance(body, dict)
+    assert body["contents"][0]["parts"][0]["text"] == "Oku:\nMerhaba"
+    assert abs(len(audio) - 2400 * SAMPLE_RATE / 24000) < 2
+
+
+@pytest.mark.asyncio
+async def test_gemini_tts_falls_back_to_next_model(monkeypatch: pytest.MonkeyPatch) -> None:
+    import httpx
+
+    from app.studio.tts import GeminiTTS, TTSError
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        return httpx.Response(404, text="no such model")
+
+    real = httpx.AsyncClient
+    monkeypatch.setattr(
+        httpx, "AsyncClient", lambda **kw: real(transport=httpx.MockTransport(handler), **kw)
+    )
+    with pytest.raises(TTSError, match="m2 HTTP 404"):
+        await GeminiTTS("k", models=["m1", "m2"], backoff=0).synth("x")

@@ -28,13 +28,50 @@ def probe_duration(path: Path) -> float:
     return float(json.loads(out)["format"]["duration"])
 
 
-def clip_speeds(durations: list[float], total: float) -> list[float]:
-    """PTS factor per clip so that the clips together last ``total`` seconds."""
-    natural = sum(durations)
-    if natural <= 0:
-        raise ValueError("Kliplerin süresi okunamadı")
-    factor = total / natural
-    return [factor for _ in durations]
+def footage_segments(
+    marks: list[float], line_starts: list[float], footage: float, total: float
+) -> list[tuple[float, float, float, float]]:
+    """Pair stretches of footage with stretches of narration.
+
+    ``marks[i]`` is where line ``i``'s picture starts in the joined footage and
+    ``line_starts[i]`` where line ``i`` starts in the narration. Lines that share a
+    mark share one stretch. Returns ``(src_start, src_end, out_start, out_end)``;
+    the first stretch starts at 0 in the output and the last one ends at ``total``.
+    """
+    if len(marks) != len(line_starts) or not marks:
+        raise ValueError("Klip işaretleri satır sayısıyla aynı olmalı")
+    bounds: list[tuple[float, float]] = []
+    for i, (m, t) in enumerate(zip(marks, line_starts, strict=True)):
+        m = min(max(m, 0.0), footage)
+        if i == 0:
+            bounds.append((m, 0.0))
+        elif m > bounds[-1][0] + 1e-3:
+            bounds.append((m, t))
+    segs = []
+    for j, (src, out) in enumerate(bounds):
+        src_end, out_end = bounds[j + 1] if j + 1 < len(bounds) else (footage, total)
+        if src_end - src > 1e-3 and out_end - out > 1e-3:
+            segs.append((src, src_end, out, out_end))
+    if not segs:
+        raise ValueError("Klip işaretlerinden kurgu çıkmadı")
+    return segs
+
+
+def segments_warning(segs: list[tuple[float, float, float, float]]) -> str:
+    worst = max(segs, key=lambda s: abs(_log_ratio((s[3] - s[2]) / (s[1] - s[0]))))
+    factor = (worst[3] - worst[2]) / (worst[1] - worst[0])
+    if factor > MAX_STRETCH or factor < 1 / MAX_STRETCH:
+        return (
+            f"Klipte {worst[0]:.1f}-{worst[1]:.1f} sn arası {factor:.1f}× "
+            f"{'yavaşlatıldı' if factor > 1 else 'hızlandırıldı'}; işaretleri gözden geçir."
+        )
+    return ""
+
+
+def _log_ratio(x: float) -> float:
+    import math
+
+    return math.log(max(x, 1e-6))
 
 
 def stretch_warning(durations: list[float], total: float) -> str:
@@ -118,24 +155,42 @@ def render_clips_video(
     width: int,
     height: int,
     fps: int,
+    marks: list[float] | None = None,
+    line_starts: list[float] | None = None,
 ) -> list[str]:
-    """Retime, crop to 9:16, join and caption the clips into a silent video."""
+    """Retime, crop to 9:16, join and caption the clips into a silent video.
+
+    Without ``marks`` every clip is stretched by the same factor. With them (one per
+    line, see ``footage_segments``) each stretch of footage spans its own lines.
+    """
     durations = [probe_duration(c) for c in clips]
-    speeds = clip_speeds(durations, total)
-    warn = stretch_warning(durations, total)
     inputs: list[str] = []
     graph: list[str] = []
-    for i, (clip, speed) in enumerate(zip(clips, speeds, strict=True)):
+    for i, clip in enumerate(clips):
         inputs += ["-i", str(clip)]
         graph.append(
             f"[{i}:v]scale={width}:{height}:force_original_aspect_ratio=increase,"
-            f"crop={width}:{height},setsar=1,setpts={speed:.5f}*(PTS-STARTPTS),fps={fps}[v{i}]"
+            f"crop={width}:{height},setsar=1,fps={fps},setpts=PTS-STARTPTS[c{i}]"
         )
-    joined = "".join(f"[v{i}]" for i in range(len(clips)))
+    joined = "".join(f"[c{i}]" for i in range(len(clips)))
+    graph.append(f"{joined}concat=n={len(clips)}:v=1:a=0[raw]")
+    if marks and line_starts:
+        segs = footage_segments(marks, line_starts, sum(durations), total)
+        warn = segments_warning(segs)
+    else:
+        segs = [(0.0, sum(durations), 0.0, total)]
+        warn = stretch_warning(durations, total)
+    graph.append(f"[raw]split={len(segs)}" + "".join(f"[r{j}]" for j in range(len(segs))))
+    for j, (a, b, oa, ob) in enumerate(segs):
+        graph.append(
+            f"[r{j}]trim=start={a:.3f}:end={b:.3f},"
+            f"setpts={(ob - oa) / (b - a):.5f}*(PTS-STARTPTS),fps={fps}[s{j}]"
+        )
+    cat = "".join(f"[s{j}]" for j in range(len(segs)))
     ass_arg = str(ass).replace("\\", "/").replace(":", "\\:")
     fonts = str(FONT_DIR).replace("\\", "/").replace(":", "\\:")
     graph.append(
-        f"{joined}concat=n={len(clips)}:v=1:a=0[cat];"
+        f"{cat}concat=n={len(segs)}:v=1:a=0[cat];"
         f"[cat]ass='{ass_arg}':fontsdir='{fonts}',format=yuv420p[out]"
     )
     subprocess.run(

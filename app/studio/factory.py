@@ -9,7 +9,14 @@ from app.studio.llm import FallbackLLM, GeminiLLM, GroqLLM, JsonLLM
 from app.studio.models import ProjectStore
 from app.studio.publisher import StudioYouTube
 from app.studio.store_sql import SqlProjectStore
-from app.studio.tts import ChainTTS, EmaLightningTTS, FishAudioTTS, PiperTTS, TTSBackend
+from app.studio.tts import (
+    ChainTTS,
+    EmaLightningTTS,
+    FishAudioTTS,
+    GeminiTTS,
+    PiperTTS,
+    TTSBackend,
+)
 
 
 def build_store(settings: Settings) -> ProjectStore | SqlProjectStore:
@@ -50,6 +57,23 @@ def build_tts(settings: Settings, override: str = "") -> ChainTTS:
                     speed=settings.studio_ema_speed,
                     seed=settings.studio_ema_seed,
                     device=settings.studio_ema_device,
+                )
+            )
+        elif name == "gemini" and settings.gemini_api_key:
+            backends.append(
+                GeminiTTS(
+                    settings.gemini_api_key,
+                    models=[
+                        m
+                        for m in (
+                            settings.studio_gemini_tts_model,
+                            settings.studio_gemini_tts_fallback_model,
+                        )
+                        if m
+                    ],
+                    voice=settings.studio_gemini_tts_voice,
+                    style=settings.studio_gemini_tts_style,
+                    base_url=settings.gemini_base_url,
                 )
             )
         elif name == "fish" and settings.fish_audio_api_key:

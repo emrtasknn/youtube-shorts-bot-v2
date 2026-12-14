@@ -106,6 +106,20 @@ müzik, karaoke altyazı (ASS, Poppins) ve kart anı eklenir; kapak ilk saniyele
 Klipleri Actions'a ulaştırmanın kolay yolu: `main`'den bir dal açıp klipleri o dala koymak ve
 `Studio Render`'ı o dal (`ref`) ile tetiklemek; `file:` yolları depo köküne görelidir.
 
+Görüntünün anlatımı takip etmesi için `clip_marks` ver: her satır için, birleştirilmiş
+kliplerde o satırın görüntüsünün başladığı saniye (ör. `[2, 8, 12, 16, …]`). Her görüntü
+parçası kendi satırlarının süresine göre ayrı ayrı esnetilir; aynı işareti paylaşan satırlar
+tek parçayı paylaşır, ilk işaretten önceki görüntü atlanır. Boşsa klipler eşit esnetilir.
+
+### Gemini sesi
+
+`tts=gemini` (ya da `STUDIO_TTS=gemini,ema`) Gemini TTS ile seslendirir: EMA'dan çok daha
+doğal Türkçe. `GEMINI_API_KEY` secret'ını kullanır. Ses `STUDIO_GEMINI_TTS_VOICE`
+(varsayılan Charon), üslup `STUDIO_GEMINI_TTS_STYLE` (metnin önüne eklenen yönerge),
+model `STUDIO_GEMINI_TTS_MODEL` (yedek: `STUDIO_GEMINI_TTS_FALLBACK_MODEL`) ile seçilir.
+Kelime zamanları hizalayıcıdan (faster-whisper) gelir. 429/5xx cevaplarında bekleyip
+yeniden dener; olmazsa zincirdeki sıradaki sese geçer.
+
 ### YouTube token'ı (YOUTUBE_REFRESH_TOKEN)
 
 Render "YouTube OAuth token yenilenemedi: invalid_grant" derse token düşmüştür:

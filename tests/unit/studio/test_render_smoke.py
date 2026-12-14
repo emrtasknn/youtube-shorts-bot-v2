@@ -104,3 +104,28 @@ async def test_clip_mode_joins_clips_to_narration_length(tmp_path: Path) -> None
     assert out.thumb_vertical.is_file()
     ass = (tmp_path / "work" / "captions.ass").read_text(encoding="utf-8")
     assert "1087" in ass and "\\k" in ass
+
+    # with marks each line gets its own stretch of footage
+    project.clip_marks = [0.0, 1.5, 2.0]
+    assert project.validate() == []
+    out2 = await render_project(project, tmp_path / "w2", ToneTTS(), width=216, height=384, fps=10)
+    assert abs(out2.duration - out.duration) < 0.5
+
+
+def test_footage_segments_follow_the_lines() -> None:
+    from app.studio.render.clips import footage_segments, segments_warning
+
+    segs = footage_segments([2.0, 8.0, 8.0, 16.0], [0.0, 5.0, 8.0, 12.0], 20.0, 15.0)
+    # first line starts at its mark (footage before it is skipped), shared marks merge
+    assert segs == [(2.0, 8.0, 0.0, 5.0), (8.0, 16.0, 5.0, 12.0), (16.0, 20.0, 12.0, 15.0)]
+    assert segments_warning(segs) == ""
+    slow = footage_segments([0.0, 1.0], [0.0, 5.0], 2.0, 6.0)
+    assert "yavaşlatıldı" in segments_warning(slow)
+
+
+def test_clip_marks_are_validated() -> None:
+    p = Project(topic="t", lines=[Line("a"), Line("b")], clips=["file:x.mp4"], clip_marks=[3.0])
+    assert any("işaret" in m for m in p.validate())
+    p.clip_marks = [3.0, 1.0]
+    assert any("sıralı" in m for m in p.validate())
+    assert Project.from_dict(p.to_dict()).clip_marks == [3.0, 1.0]

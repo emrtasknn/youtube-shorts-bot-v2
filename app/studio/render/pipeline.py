@@ -395,7 +395,17 @@ async def _render_clip_project(
         encoding="utf-8",
     )
     silent = workdir / "video_only.mp4"
-    warnings = render_clips_video(clips, total, ass, silent, width=width, height=height, fps=fps)
+    warnings = render_clips_video(
+        clips,
+        total,
+        ass,
+        silent,
+        width=width,
+        height=height,
+        fps=fps,
+        marks=project.clip_marks or None,
+        line_starts=[lt.start for lt in voice.lines] if project.clip_marks else None,
+    )
     video = workdir / "final.mp4"
     _ffmpeg(
         "-i",
