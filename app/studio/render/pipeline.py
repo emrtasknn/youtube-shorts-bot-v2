@@ -20,6 +20,7 @@ from app.studio.http import USER_AGENT
 from app.studio.models import Project
 from app.studio.render.audio import SoundDesigner, mix, write_wav
 from app.studio.render.engine import FrameRenderer, encode_shot, prepare_visuals
+from app.studio.render.music import build_music
 from app.studio.render.planner import plan_shots
 from app.studio.render.thumbnail import make_thumbnail
 from app.studio.tts import SAMPLE_RATE, TTSBackend, build_voice_track
@@ -37,6 +38,7 @@ class RenderOutput:
     duration: float
     tts_used: str
     alignment: str = "syllable"
+    music: str = ""
 
 
 async def fetch_visual(source: str, dest: Path, telegram: TelegramDownloader | None) -> Path:
@@ -203,9 +205,9 @@ async def render_project(
     await say(f"🎵 Müzik ve efektler · {len(shots)} plan")
     sd = SoundDesigner()
     card_times = [s.start for s in shots if s.mode == "title"]
-    write_wav(
-        workdir / "music.wav", sd.music(total + 0.15, card_times, [s.start for s in shots]) * 0.6
-    )
+    bed = build_music(project.music, project.id, total + 0.15, card_times)
+    await say(f"🎶 Müzik: {bed.label}")
+    write_wav(workdir / "music.wav", bed.audio)
     write_wav(workdir / "sfx.wav", sd.sfx(total + 0.15, shots) * 0.8)
     mix_wav = workdir / "mix.wav"
     mix(voice_wav, workdir / "music.wav", workdir / "sfx.wav", mix_wav)
@@ -318,4 +320,5 @@ async def render_project(
         float(np.round(total, 2)),
         getattr(tts, "used", "") or tts.name,
         voice.alignment,
+        bed.label,
     )

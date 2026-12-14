@@ -113,6 +113,9 @@ class Project:
     chat_id: int = 0
     youtube_id: str = ""
     scheduled_at: str = ""  # RFC 3339 UTC, when YouTube makes it public
+    # background music: "" = a library track (procedural if none), "off", "procedural",
+    # or part of a track's file name; see app/studio/render/music.py
+    music: str = ""
     error: str = ""
     id: str = field(default_factory=lambda: uuid.uuid4().hex[:10])
     created_at: float = field(default_factory=time.time)
@@ -190,6 +193,7 @@ class Project:
             chat_id=int(data.get("chat_id", 0)),
             youtube_id=str(data.get("youtube_id", "")),
             scheduled_at=str(data.get("scheduled_at", "")),
+            music=str(data.get("music", "")),
             error=str(data.get("error", "")),
             id=str(data.get("id") or uuid.uuid4().hex[:10]),
             created_at=float(data.get("created_at", time.time())),

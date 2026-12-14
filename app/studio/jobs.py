@@ -149,6 +149,7 @@ async def run_render_job(
         if notify and bot and chat:
             caption = (
                 f"🎬 {project.title}\n⏱ {out.duration:.1f} sn · 🎙 {out.tts_used} · 🔤 {out.alignment}\n"
+                f"🎶 {out.music}\n"
                 + (
                     f"🔒 Gizli yüklendi: https://youtu.be/{project.youtube_id}\n"
                     if project.youtube_id
@@ -185,6 +186,7 @@ async def run_render_job(
                     duration=round(out.duration, 1),
                     tts=out.tts_used,
                     alignment=out.alignment,
+                    music=out.music,
                 )
             )
         return project
