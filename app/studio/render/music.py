@@ -2,8 +2,9 @@
 
 ``Project.music`` chooses what plays under the narration:
 
-* ``""`` (default): a track from the library, picked by the project id so every
-  Short gets the same track on a re-render; the procedural bed when the library is empty.
+* ``""`` (default): a track from the library (not from its ``ozel/`` sub-folder),
+  picked by the project id so every Short gets the same track on a re-render; the
+  procedural bed when the library is empty.
 * ``"off"``: no music (sound effects stay).
 * ``"procedural"``: the generated bed, even when tracks exist.
 * anything else: the first track whose file name contains it (case-insensitive),
@@ -32,6 +33,8 @@ LIBRARY = Path(__file__).resolve().parent.parent / "assets" / "music"
 EXTENSIONS = {".mp3", ".wav", ".ogg", ".m4a", ".flac", ".opus", ".aac"}
 TARGET_RMS = 0.1  # about -20 dBFS: every track and the procedural bed sit at the same level
 XFADE = 2.0  # seconds of crossfade where a short track loops
+# tracks in this sub-folder (Christmas, war marches, sad pieces) play only when named
+SPECIAL_DIR = "ozel"
 
 
 @dataclass(slots=True)
@@ -63,9 +66,12 @@ def pick_track(choice: str, project_id: str, tracks: list[Path]) -> Path | None:
     choice = choice.strip().lower()
     if choice in {"off", "procedural"} or not tracks:
         return None
+    general = [t for t in tracks if t.parent.name.lower() != SPECIAL_DIR] or tracks
     if choice:
         matches = [t for t in tracks if choice in t.stem.lower()]
-        tracks = matches or tracks  # unknown name: still play something from the library
+        tracks = matches or general  # unknown name: still play something from the library
+    else:
+        tracks = general
     digest = hashlib.sha1(project_id.encode("utf-8")).digest()
     return tracks[int.from_bytes(digest[:4], "big") % len(tracks)]
 

@@ -7,7 +7,15 @@ import pytest
 
 from app.studio.models import Project
 from app.studio.render.audio import SR, SoundDesigner, write_wav
-from app.studio.render.music import TARGET_RMS, arrange, build_music, fit_length, pick_track
+from app.studio.render.music import (
+    LIBRARY,
+    TARGET_RMS,
+    arrange,
+    build_music,
+    fit_length,
+    list_tracks,
+    pick_track,
+)
 
 needs_ffmpeg = pytest.mark.skipif(shutil.which("ffmpeg") is None, reason="ffmpeg not installed")
 
@@ -34,6 +42,21 @@ def test_pick_track_is_stable_and_honours_choice(tmp_path: Path) -> None:
     assert pick_track("off", "p1", tracks) is None
     assert pick_track("procedural", "p1", tracks) is None
     assert pick_track("", "p1", []) is None
+
+
+def test_special_tracks_play_only_when_named(tmp_path: Path) -> None:
+    general = tmp_path / "merak__a.mp3"
+    xmas = tmp_path / "ozel" / "noel__b.mp3"
+    tracks = [general, xmas]
+    assert all(pick_track("", pid, tracks) == general for pid in "abcdefgh")
+    assert pick_track("noel", "p", tracks) == xmas
+    assert pick_track("yok", "p", tracks) == general
+
+
+def test_packaged_library_has_the_christmas_track() -> None:
+    names = [t.name for t in list_tracks([LIBRARY])]
+    assert "noel__christmas-village__aaron-kenny.mp3" in names
+    assert pick_track("christmas-village", "p", list_tracks([LIBRARY])) is not None
 
 
 def test_fit_length_loops_short_tracks() -> None:

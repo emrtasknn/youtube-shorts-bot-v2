@@ -25,7 +25,7 @@ Proje JSON'undaki `"music"` alanı neyin çalacağını seçer:
 
 | `music` | Ne olur |
 |---|---|
-| `""` (boş, varsayılan) | Kütüphaneden bir parça; aynı proje her render'da aynı parçayı alır |
+| `""` (boş, varsayılan) | Kütüphaneden bir parça (`ozel/` hariç); aynı proje her render'da aynı parçayı alır |
 | `"merak"` | Adında "merak" geçen parçalardan biri |
 | `"epik__buyuk-kesif"` | O parça |
 | `"procedural"` | Üretilen melodik altyapı |
@@ -33,3 +33,27 @@ Proje JSON'undaki `"music"` alanı neyin çalacağını seçer:
 
 mp3, wav, ogg, m4a, flac ve opus çalışır. Kısa parçalar yumuşak geçişle döngüye alınır;
 seviye otomatik eşitlenir ve konuşma başlayınca müzik kendiliğinden kısılır.
+
+## `ozel/` klasörü
+
+Noel şarkıları, savaş marşları, hüzünlü parçalar gibi her konuya uymayan parçalar
+`ozel/` klasöründe durur. Bunlar otomatik seçilmez, sadece `"music"` alanında adı
+yazılınca çalar (ör. `"christmas-village"`).
+
+## Şu an kütüphanede olanlar (Aralık 2026, YouTube Ses Kitaplığı)
+
+Dosyalar mono 128 kbps'e çevrildi ve en fazla 150 saniyeye kısaltıldı.
+
+| Dosya | Sanatçı | Nerede |
+|---|---|---|
+| `merak__strange-stuff` | Matt Harris | genel |
+| `gizem__from-russia-with-love` | Huma-Huma | genel |
+| `tarihi__court-and-page` | Silent Partner | genel |
+| `sakin__to-pass-time` | Godmode | genel |
+| `epik__epic-battle-speech` | Wayne Jones | genel |
+| `eglenceli__cartoon-bank-heist` | Doug Maxwell / Media Right Productions | genel |
+| `noel__christmas-village` | Aaron Kenny | ozel |
+| `noel__carol-of-the-bells` | Quincas Moreira | ozel |
+| `savas__when-johnny-comes-marching-home` | Cooper Cannell | ozel |
+| `huzunlu__melancholia` | Godmode | ozel |
+| `duygusal__moonlight-sonata` | Beethoven | ozel |
