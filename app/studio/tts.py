@@ -3,6 +3,8 @@
 * ``ema``   — EMA Lightning (canberk7/ema-lightning, Apache-2.0). Turkish-only
   8.6M-parameter model; runs on CPU (~6x real time). ``pip install ema-lightning``.
   Besides the audio it returns exact word timings, which drive the captions.
+* ``gemini`` — Gemini TTS (``GEMINI_API_KEY``): the most natural Turkish voice; the
+  style prompt steers the delivery. Word timings come from the aligner.
 * ``fish``  — Fish Audio HTTP API (existing key in the repo).
 * ``piper`` — offline Piper voice through sherpa-onnx (fallback, lower quality).
 
@@ -158,6 +160,85 @@ class EmaLightningTTS:
         return (await self.synth_detailed(text)).audio
 
 
+class GeminiTTS:
+    """Gemini speech generation over REST (24 kHz 16-bit mono PCM in the response).
+
+    ``style`` is a natural-language direction put before the text ("read like ...:");
+    the model speaks only the text after it. Models are tried in order, and 429/5xx
+    answers are retried with backoff, because the preview models are rate-limited.
+    """
+
+    name = "gemini"
+
+    def __init__(
+        self,
+        api_key: str,
+        *,
+        models: list[str],
+        voice: str = "Charon",
+        style: str = "",
+        base_url: str = "https://generativelanguage.googleapis.com/v1beta",
+        timeout: float = 120.0,
+        retries: int = 5,
+        backoff: float = 8.0,
+    ) -> None:
+        if not api_key:
+            raise TTSError("GEMINI_API_KEY gerekli")
+        if not models:
+            raise TTSError("Gemini TTS modeli seçilmemiş")
+        self._key, self._models, self._voice, self._style = api_key, models, voice, style
+        self._url, self._timeout = base_url.rstrip("/"), timeout
+        self._retries, self._backoff = retries, backoff
+
+    def _payload(self, text: str) -> dict[str, Any]:
+        prompt = f"{self._style}\n{text}" if self._style else text
+        return {
+            "contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {
+                "responseModalities": ["AUDIO"],
+                "speechConfig": {
+                    "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": self._voice}}
+                },
+            },
+        }
+
+    async def synth(self, text: str) -> Audio:
+        errors: list[str] = []
+        async with httpx.AsyncClient(timeout=self._timeout) as client:
+            for model in self._models:
+                for attempt in range(self._retries):
+                    r = await client.post(
+                        f"{self._url}/models/{model}:generateContent",
+                        headers={"x-goog-api-key": self._key},
+                        json=self._payload(text),
+                    )
+                    if r.status_code == 429 or r.status_code >= 500:
+                        errors.append(f"{model} HTTP {r.status_code}")
+                        await asyncio.sleep(self._backoff * (attempt + 1))
+                        continue
+                    if r.status_code >= 400:
+                        errors.append(f"{model} HTTP {r.status_code}: {r.text[:200]}")
+                        break
+                    pcm = _gemini_pcm(r.json())
+                    if pcm is None:
+                        errors.append(f"{model}: ses dönmedi")
+                        break
+                    audio = np.frombuffer(pcm, dtype="<i2").astype(np.float32) / 32768.0
+                    return _resample(audio, 24000)
+        raise TTSError("Gemini TTS: " + "; ".join(errors[-4:]))
+
+
+def _gemini_pcm(body: dict[str, Any]) -> bytes | None:
+    import base64
+
+    for cand in body.get("candidates") or []:
+        for part in (cand.get("content") or {}).get("parts") or []:
+            data = (part.get("inlineData") or {}).get("data")
+            if data:
+                return base64.b64decode(data)
+    return None
+
+
 class FishAudioTTS:
     name = "fish"
 
@@ -241,6 +322,7 @@ class ChainTTS:
         self._backends = backends
         self.name = "+".join(b.name for b in backends)
         self.used = ""
+        self.failures: list[str] = []  # why an earlier backend was skipped, per line
 
     async def synth_detailed(self, text: str) -> Synthesis:
         errors = []
@@ -251,6 +333,7 @@ class ChainTTS:
                 errors.append(f"{b.name}: {exc}")
                 continue
             self.used = b.name
+            self.failures += errors
             return out
         raise TTSError(" | ".join(errors))
 

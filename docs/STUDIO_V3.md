@@ -96,6 +96,30 @@ Onay Telegram yerine başka bir yerden (örneğin Claude projesindeki konuşmada
 Token'lar GitHub Secrets'ta kalır; tetikleyenin sadece Actions'ı çalıştırma izni olması yeterli.
 Komut satırı karşılığı: `python -m app studio-publish --action schedule --video-id ID --when "yarın 19:00"`.
 
+### Klip modu (hazır video klipler)
+
+Proje JSON'unda `clips` doluysa (`["file:media/x/01.mp4", "url:https://…"]`) görsel motoru
+devre dışı kalır: klipler sırayla oynar, toplam süreleri seslendirmeye eşitlenecek şekilde
+birlikte hızlandırılır/yavaşlatılır, 9:16'ya kırpılır, kendi sesleri atılır. Üstüne EMA sesi,
+müzik, karaoke altyazı (ASS, Poppins) ve kart anı eklenir; kapak ilk saniyelerden bir kareden
+çıkar. 1,6×'ten fazla yavaşlatma ya da hızlandırma önizlemede uyarı olarak yazılır.
+Klipleri Actions'a ulaştırmanın kolay yolu: `main`'den bir dal açıp klipleri o dala koymak ve
+`Studio Render`'ı o dal (`ref`) ile tetiklemek; `file:` yolları depo köküne görelidir.
+
+Görüntünün anlatımı takip etmesi için `clip_marks` ver: her satır için, birleştirilmiş
+kliplerde o satırın görüntüsünün başladığı saniye (ör. `[2, 8, 12, 16, …]`). Her görüntü
+parçası kendi satırlarının süresine göre ayrı ayrı esnetilir; aynı işareti paylaşan satırlar
+tek parçayı paylaşır, ilk işaretten önceki görüntü atlanır. Boşsa klipler eşit esnetilir.
+
+### Gemini sesi
+
+`tts=gemini` (ya da `STUDIO_TTS=gemini,ema`) Gemini TTS ile seslendirir: EMA'dan çok daha
+doğal Türkçe. `GEMINI_API_KEY` secret'ını kullanır. Ses `STUDIO_GEMINI_TTS_VOICE`
+(varsayılan Charon), üslup `STUDIO_GEMINI_TTS_STYLE` (metnin önüne eklenen yönerge),
+model `STUDIO_GEMINI_TTS_MODEL` (yedek: `STUDIO_GEMINI_TTS_FALLBACK_MODEL`) ile seçilir.
+Kelime zamanları hizalayıcıdan (faster-whisper) gelir. 429/5xx cevaplarında bekleyip
+yeniden dener; olmazsa zincirdeki sıradaki sese geçer.
+
 ### YouTube token'ı (YOUTUBE_REFRESH_TOKEN)
 
 Render "YouTube OAuth token yenilenemedi: invalid_grant" derse token düşmüştür:

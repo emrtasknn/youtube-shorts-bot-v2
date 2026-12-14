@@ -62,6 +62,13 @@ class Settings(BaseSettings):
     studio_ema_speed: float = 1.0  # EMA Lightning tempo, 0.25-4
     studio_ema_seed: int = 0  # same seed = same voice take on re-render; -1 = random
     studio_ema_device: str = "auto"  # auto | cpu | cuda
+    # Gemini TTS (natural multi-speaker model, uses GEMINI_API_KEY)
+    studio_gemini_tts_model: str = "gemini-3.1-flash-tts-preview"
+    studio_gemini_tts_fallback_model: str = "gemini-2.5-flash-preview-tts"
+    studio_gemini_tts_voice: str = "Charon"
+    studio_gemini_tts_style: str = (
+        "Sıcak, merak uyandıran bir belgesel anlatıcısı gibi, doğal bir tempoyla oku:"
+    )
     studio_llm: str = "groq,gemini"  # fallback chain
     studio_gemini_model: str = ""  # empty = GEMINI_MODEL
     studio_groq_model: str = ""  # empty = GROQ_MODEL

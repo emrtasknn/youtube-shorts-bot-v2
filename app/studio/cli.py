@@ -4,7 +4,7 @@ python -m app studio-bot                         run the Telegram bot (long poll
 python -m app studio-webhook                     run the bot behind a Telegram webhook (free web hosts)
 python -m app studio-render --project-file p.json [--no-upload] [--no-notify]
 python -m app studio-render --payload <base64>   (used by GitHub Actions)
-python -m app studio-publish --action publish|schedule|delete|check --video-id ID [--when "yarın 19:00"]
+python -m app studio-publish --action publish|schedule|delete|check|thumbnail --video-id ID [--when "yarın 19:00"]
 python -m app studio-search "Wright Flyer 1903" "Kitty Hawk"   Commons candidates per query
 python -m app studio-script "konu"               print a script JSON (LLM test)
 """
@@ -36,10 +36,13 @@ def _parser() -> argparse.ArgumentParser:
     r.add_argument("--tts", default="", help="override TTS chain, e.g. 'piper'")
     r.add_argument("--width", type=int, default=1080)
     p = sub.add_parser("studio-publish", help="Publish / schedule / delete an uploaded video")
-    p.add_argument("--action", required=True, choices=["publish", "schedule", "delete", "check"])
+    p.add_argument(
+        "--action", required=True, choices=["publish", "schedule", "delete", "check", "thumbnail"]
+    )
     p.add_argument("--video-id", default="")
     p.add_argument("--when", default="", help="'yarın 19:00', '18:30', '12.11 18:30' or ISO 8601")
     p.add_argument("--comment", default="", help="comment to add after publishing")
+    p.add_argument("--image", default="", help="for thumbnail: JPEG path in the repo")
     q = sub.add_parser("studio-search", help="Print Wikimedia Commons candidates per query")
     q.add_argument("queries", nargs="+")
     q.add_argument("--limit", type=int, default=6)
@@ -96,7 +99,12 @@ async def _amain(args: argparse.Namespace) -> None:
 
         try:
             result = await run_publish_action(
-                settings, args.action, args.video_id, when=args.when, comment=args.comment
+                settings,
+                args.action,
+                args.video_id,
+                when=args.when,
+                comment=args.comment,
+                image=args.image,
             )
         except Exception as exc:
             emit_result(

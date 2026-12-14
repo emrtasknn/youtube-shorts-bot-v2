@@ -15,7 +15,7 @@ on:
         required: true
         type: string
       tts:
-        description: "TTS chain override (ema | fish | piper)"
+        description: "TTS chain override (ema | gemini | fish | piper)"
         required: false
         default: ""
         type: string
@@ -45,6 +45,7 @@ jobs:
       YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
       YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
       FISH_AUDIO_API_KEY: ${{ secrets.FISH_AUDIO_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       STUDIO_TTS: ${{ vars.STUDIO_TTS || 'ema,fish' }}
       STUDIO_DIR: ${{ github.workspace }}/storage/studio
       STUDIO_MUSIC_DIR: ${{ github.workspace }}/app/studio/assets/music

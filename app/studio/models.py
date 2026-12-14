@@ -116,12 +116,21 @@ class Project:
     # background music: "" = a library track (procedural if none), "off", "procedural",
     # or part of a track's file name; see app/studio/render/music.py
     music: str = ""
+    # clip mode: ready-made video clips (same source scheme as visuals) replace the
+    # picture engine; they play in order, retimed to the narration
+    clips: list[str] = field(default_factory=list)
+    # optional, one per line: where that line's picture starts in the joined clips
+    # (seconds). Each stretch of footage is then retimed to its own lines, so the
+    # picture follows the story; empty = the clips are stretched evenly.
+    clip_marks: list[float] = field(default_factory=list)
     error: str = ""
     id: str = field(default_factory=lambda: uuid.uuid4().hex[:10])
     created_at: float = field(default_factory=time.time)
 
     # ---------- helpers ----------
     def missing_visuals(self) -> list[int]:
+        if self.clips:
+            return []
         used = {ln.visual for ln in self.lines if not ln.card}
         return [
             i for i in sorted(used) if 0 <= i < len(self.visuals) and not self.visuals[i].filled
@@ -143,8 +152,13 @@ class Project:
         for i, ln in enumerate(self.lines, 1):
             if not ln.narration.strip():
                 problems.append(f"{i}. satırın anlatımı boş.")
-            if not ln.card and not 0 <= ln.visual < len(self.visuals):
+            if not self.clips and not ln.card and not 0 <= ln.visual < len(self.visuals):
                 problems.append(f"{i}. satır olmayan bir görsele bağlı ({ln.visual + 1}).")
+        if self.clip_marks:
+            if len(self.clip_marks) != len(self.lines):
+                problems.append("Klip işaretleri satır sayısıyla aynı olmalı.")
+            elif any(b < a for a, b in zip(self.clip_marks, self.clip_marks[1:], strict=False)):
+                problems.append("Klip işaretleri sıralı olmalı.")
         return problems
 
     # ---------- serialization ----------
@@ -194,6 +208,8 @@ class Project:
             youtube_id=str(data.get("youtube_id", "")),
             scheduled_at=str(data.get("scheduled_at", "")),
             music=str(data.get("music", "")),
+            clips=[str(c) for c in data.get("clips", [])],
+            clip_marks=[float(m) for m in data.get("clip_marks", [])],
             error=str(data.get("error", "")),
             id=str(data.get("id") or uuid.uuid4().hex[:10]),
             created_at=float(data.get("created_at", time.time())),
