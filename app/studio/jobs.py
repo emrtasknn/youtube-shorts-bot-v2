@@ -116,10 +116,11 @@ async def run_render_job(
             await progress(f"⚠️ YouTube token hatalı, video yine hazırlanacak:\n{exc}")
             yt = None
     try:
+        tts = build_tts(settings, tts_override)
         out = await render_project(
             project,
             store.workdir(project.id),
-            build_tts(settings, tts_override),
+            tts,
             telegram=(lambda fid, dest: bot.download_file(fid, dest)) if bot else None,
             width=width,
             height=width * 16 // 9,
@@ -128,6 +129,9 @@ async def run_render_job(
             aligner=build_aligner(settings.studio_align_model),
         )
         warnings += out.warnings
+        failures: list[str] = getattr(tts, "failures", [])
+        if failures:
+            warnings.append(f"Ses yedeğe geçti ({len(failures)} satır): {failures[0]}")
         if yt is not None:
             await progress("📤 YouTube'a gizli olarak yükleniyor")
             original = project.description

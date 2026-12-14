@@ -322,6 +322,7 @@ class ChainTTS:
         self._backends = backends
         self.name = "+".join(b.name for b in backends)
         self.used = ""
+        self.failures: list[str] = []  # why an earlier backend was skipped, per line
 
     async def synth_detailed(self, text: str) -> Synthesis:
         errors = []
@@ -332,6 +333,7 @@ class ChainTTS:
                 errors.append(f"{b.name}: {exc}")
                 continue
             self.used = b.name
+            self.failures += errors
             return out
         raise TTSError(" | ".join(errors))
 

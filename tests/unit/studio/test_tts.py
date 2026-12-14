@@ -178,6 +178,7 @@ async def test_chain_reports_backend_that_spoke(fake_ema: type[_FakeEMA]) -> Non
     syn = await chain.synth_detailed("merhaba dünya")
     assert chain.used == "ema"
     assert syn.words is not None
+    assert len(chain.failures) == 1
 
 
 @pytest.mark.asyncio
