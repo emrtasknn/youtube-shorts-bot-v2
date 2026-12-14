@@ -207,6 +207,9 @@ class FakeYT:
     async def delete(self, vid: str) -> None:
         self.calls.append(("delete", vid))
 
+    async def set_thumbnail(self, vid: str, path: Path) -> None:
+        self.calls.append(("thumb", vid, path.name))
+
 
 @pytest.mark.asyncio
 async def test_publish_action_schedules_in_istanbul_time(monkeypatch: pytest.MonkeyPatch) -> None:
@@ -245,6 +248,20 @@ async def test_publish_action_publish_delete_check(monkeypatch: pytest.MonkeyPat
     assert (await jobs.run_publish_action(Settings(), "check", ""))["channel"] == "Bir Garip Tarih"
     with pytest.raises(ValueError):
         await jobs.run_publish_action(Settings(), "publish", "")
+
+
+@pytest.mark.asyncio
+async def test_publish_action_sets_thumbnail(
+    monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+) -> None:
+    yt = FakeYT()
+    monkeypatch.setattr(jobs, "build_youtube", lambda s: yt)
+    img = tmp_path / "kapak.jpg"
+    img.write_bytes(b"jpg")
+    out = await jobs.run_publish_action(Settings(), "thumbnail", "abc", image=str(img))
+    assert yt.calls == [("thumb", "abc", "kapak.jpg")] and out["image"] == str(img)
+    with pytest.raises(ValueError, match="bulunamadı"):
+        await jobs.run_publish_action(Settings(), "thumbnail", "abc", image="yok.jpg")
 
 
 def test_search_command_prints_candidates_per_query(

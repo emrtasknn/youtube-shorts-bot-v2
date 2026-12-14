@@ -244,6 +244,7 @@ async def run_publish_action(
     *,
     when: str = "",
     comment: str = "",
+    image: str = "",
     now: datetime | None = None,
 ) -> dict[str, object]:
     """Publish / schedule / delete an uploaded private video, without Telegram.
@@ -278,6 +279,11 @@ async def run_publish_action(
         out["publish_at_local"] = schedule.human(at)
     elif action == "delete":
         await yt.delete(video_id)
+    elif action == "thumbnail":
+        if not image or not Path(image).is_file():
+            raise ValueError(f"Kapak dosyası bulunamadı: {image!r}")
+        await yt.set_thumbnail(video_id, Path(image))
+        out["image"] = image
     else:
         raise ValueError(f"Bilinmeyen işlem: {action}")
     return out
