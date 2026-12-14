@@ -8,10 +8,10 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "publish = public now · schedule = YouTube opens it at 'when' · delete · check = token test"
+        description: "publish = public now · schedule = YouTube opens it at 'when' · delete · check = token test · thumbnail = set 'image' (JPEG path in the repo)"
         required: true
         type: choice
-        options: [publish, schedule, delete, check]
+        options: [publish, schedule, delete, check, thumbnail]
       video_id:
         description: "YouTube video id (not needed for check)"
         required: false
@@ -24,6 +24,11 @@ on:
         type: string
       comment:
         description: "For publish: comment to add after the video is public"
+        required: false
+        default: ""
+        type: string
+      image:
+        description: "For thumbnail: JPEG path in the repo at the chosen ref"
         required: false
         default: ""
         type: string
@@ -48,6 +53,7 @@ jobs:
       VIDEO_ID: ${{ inputs.video_id }}
       WHEN: ${{ inputs.when }}
       COMMENT: ${{ inputs.comment }}
+      IMAGE: ${{ inputs.image }}
     steps:
       - uses: actions/checkout@v4
 
@@ -64,4 +70,4 @@ jobs:
       - name: Run
         run: |
           python -m app studio-publish --action "$ACTION" --video-id "$VIDEO_ID" \
-            --when "$WHEN" --comment "$COMMENT"
+            --when "$WHEN" --comment "$COMMENT" --image "$IMAGE"

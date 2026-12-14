@@ -127,6 +127,11 @@ class StudioYouTube:
                 content=path.read_bytes(),
             )
 
+    async def set_thumbnail(self, video_id: str, path: Path) -> None:
+        r = await self._set_thumbnail(await self._token(), video_id, path)
+        if r.status_code >= 400:
+            raise YouTubePublishError(f"Kapak yüklenemedi: {_api_message(r)}", retryable=False)
+
     async def check(self) -> str:
         """Refresh the token and read the channel name: a fast test of the credentials."""
         token = await self._token()
