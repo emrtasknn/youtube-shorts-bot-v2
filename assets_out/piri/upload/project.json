@@ -1,0 +1,393 @@
+{
+ "topic": "Piri Reis'in haritası",
+ "lines": [
+  {
+   "narration": "Bin dokuz yüz yirmi dokuz.",
+   "caption": "1929.",
+   "visual": 0,
+   "kicker": "TOPKAPI SARAYI · 1929",
+   "era": "old",
+   "card": ""
+  },
+  {
+   "narration": "Topkapı Sarayı müzeye dönüştürülürken, eski bir kütüphanede bir parşömen bulundu.",
+   "caption": "",
+   "visual": 1,
+   "kicker": "",
+   "era": "old",
+   "card": ""
+  },
+  {
+   "narration": "Ceylan derisine çizilmiş, renkli bir haritaydı.",
+   "caption": "",
+   "visual": 2,
+   "kicker": "CEYLAN DERİSİ",
+   "era": "gold",
+   "card": ""
+  },
+  {
+   "narration": "Üstünde Avrupa ve Afrika kıyıları vardı.",
+   "caption": "",
+   "visual": 3,
+   "kicker": "",
+   "era": "gold",
+   "card": ""
+  },
+  {
+   "narration": "Ama asıl şaşırtıcı olan, okyanusun öbür yakasıydı.",
+   "caption": "",
+   "visual": 4,
+   "kicker": "",
+   "era": "gold",
+   "card": ""
+  },
+  {
+   "narration": "Haritada Güney Amerika'nın kıyıları çizilmişti.",
+   "caption": "",
+   "visual": 5,
+   "kicker": "GÜNEY AMERİKA",
+   "era": "gold",
+   "card": ""
+  },
+  {
+   "narration": "Bin beş yüz on üç.",
+   "caption": "1513",
+   "visual": 6,
+   "kicker": "",
+   "era": "gold",
+   "card": "1513"
+  },
+  {
+   "narration": "Harita bin beş yüz on üçte, Gelibolu'da çizilmişti.",
+   "caption": "Harita 1513'te, Gelibolu'da çizilmişti.",
+   "visual": 6,
+   "kicker": "GELİBOLU",
+   "era": "gold",
+   "card": ""
+  },
+  {
+   "narration": "Kolomb'un Amerika'ya varışından sadece yirmi bir yıl sonra.",
+   "caption": "Kolomb'un Amerika'ya varışından sadece 21 yıl sonra.",
+   "visual": 7,
+   "kicker": "",
+   "era": "gold",
+   "card": ""
+  },
+  {
+   "narration": "Çizen, Osmanlı denizcisi Piri Reis'ti.",
+   "caption": "",
+   "visual": 8,
+   "kicker": "PİRİ REİS",
+   "era": "neutral",
+   "card": ""
+  },
+  {
+   "narration": "Haritanın kenarına bir not düşmüştü:",
+   "caption": "",
+   "visual": 9,
+   "kicker": "",
+   "era": "gold",
+   "card": ""
+  },
+  {
+   "narration": "Yirmi kadar eski haritayı birleştirerek çizdim.",
+   "caption": "“20 kadar eski haritayı birleştirerek çizdim.”",
+   "visual": 10,
+   "kicker": "",
+   "era": "gold",
+   "card": ""
+  },
+  {
+   "narration": "Bu kaynakların biri, kayıp bir Kolomb haritasıydı.",
+   "caption": "",
+   "visual": 11,
+   "kicker": "KRİSTOF KOLOMB",
+   "era": "neutral",
+   "card": ""
+  },
+  {
+   "narration": "Yani Kolomb'un kendi haritası kayboldu,",
+   "caption": "",
+   "visual": 12,
+   "kicker": "",
+   "era": "gold",
+   "card": ""
+  },
+  {
+   "narration": "ama izleri bir Osmanlı haritasında yaşadı.",
+   "caption": "",
+   "visual": 13,
+   "kicker": "",
+   "era": "gold",
+   "card": ""
+  },
+  {
+   "narration": "Bugün haritanın sadece üçte biri elimizde.",
+   "caption": "Bugün haritanın sadece 1/3'ü elimizde.",
+   "visual": 14,
+   "kicker": "",
+   "era": "gold",
+   "card": ""
+  },
+  {
+   "narration": "Gerisi hâlâ kayıp.",
+   "caption": "",
+   "visual": 15,
+   "kicker": "",
+   "era": "gold",
+   "card": ""
+  },
+  {
+   "narration": "Yıllar sonra bazıları, haritanın en altındaki kara parçasının Antarktika olduğunu iddia etti.",
+   "caption": "",
+   "visual": 16,
+   "kicker": "İDDİA",
+   "era": "gold",
+   "card": ""
+  },
+  {
+   "narration": "Bilim insanları buna katılmıyor:",
+   "caption": "",
+   "visual": 17,
+   "kicker": "",
+   "era": "modern",
+   "card": ""
+  },
+  {
+   "narration": "o kara, o dönemin haritalarında hayal edilen güney kıtası.",
+   "caption": "",
+   "visual": 18,
+   "kicker": "GERÇEK",
+   "era": "gold",
+   "card": ""
+  },
+  {
+   "narration": "Ama asıl gizem hâlâ çözülmedi:",
+   "caption": "",
+   "visual": 19,
+   "kicker": "",
+   "era": "gold",
+   "card": ""
+  },
+  {
+   "narration": "Kayıp üçte ikide neler vardı?",
+   "caption": "Kayıp 2/3'te neler vardı?",
+   "visual": 14,
+   "kicker": "",
+   "era": "gold",
+   "card": ""
+  }
+ ],
+ "visuals": [
+  {
+   "description": "Topkapı Sarayı kütüphanesi, eski fotoğraf",
+   "query": "",
+   "source": "file:/tmp/piri/crop/top1.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "Topkapı Sarayı, arşiv fotoğrafı",
+   "candidates": []
+  },
+  {
+   "description": "Topkapı Sarayı kütüphanesi",
+   "query": "",
+   "source": "file:/tmp/piri/crop/top2.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "Topkapı Sarayı, arşiv fotoğrafı",
+   "candidates": []
+  },
+  {
+   "description": "Piri Reis haritası",
+   "query": "",
+   "source": "file:/tmp/piri/crop/white.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "Piri Reis haritası (1513), Topkapı Sarayı Müzesi, kamu malı",
+   "candidates": []
+  },
+  {
+   "description": "Haritada Avrupa ve Afrika kıyıları",
+   "query": "",
+   "source": "file:/tmp/piri/crop/dark_eu.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "Piri Reis haritası (1513), Topkapı Sarayı Müzesi, kamu malı",
+   "candidates": []
+  },
+  {
+   "description": "Okyanusun batı yakası",
+   "query": "",
+   "source": "file:/tmp/piri/crop/dark_w.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "Piri Reis haritası (1513), Topkapı Sarayı Müzesi, kamu malı",
+   "candidates": []
+  },
+  {
+   "description": "Güney Amerika kıyıları",
+   "query": "",
+   "source": "file:/tmp/piri/crop/port.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "Piri Reis haritası (1513), Topkapı Sarayı Müzesi, kamu malı",
+   "candidates": []
+  },
+  {
+   "description": "Piri Reis haritası",
+   "query": "",
+   "source": "file:/tmp/piri/crop/white2.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "Piri Reis haritası (1513), Topkapı Sarayı Müzesi, kamu malı",
+   "candidates": []
+  },
+  {
+   "description": "Karayipler ve Güney Amerika",
+   "query": "",
+   "source": "file:/tmp/piri/crop/port2.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "Piri Reis haritası (1513), Topkapı Sarayı Müzesi, kamu malı",
+   "candidates": []
+  },
+  {
+   "description": "Piri Reis",
+   "query": "",
+   "source": "file:/tmp/piri/crop/piri.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "Piri Reis, temsili resim",
+   "candidates": []
+  },
+  {
+   "description": "Haritadaki Osmanlıca notlar",
+   "query": "",
+   "source": "file:/tmp/piri/img/text.jpg",
+   "focus_x": 0.25,
+   "focus_y": 0.3,
+   "attribution": "Piri Reis haritası (1513), Topkapı Sarayı Müzesi, kamu malı",
+   "candidates": []
+  },
+  {
+   "description": "Haritadaki Osmanlıca notlar",
+   "query": "",
+   "source": "file:/tmp/piri/img/text.jpg",
+   "focus_x": 0.35,
+   "focus_y": 0.6,
+   "attribution": "Piri Reis haritası (1513), Topkapı Sarayı Müzesi, kamu malı",
+   "candidates": []
+  },
+  {
+   "description": "Kristof Kolomb",
+   "query": "",
+   "source": "file:/tmp/piri/crop/col.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "Sebastiano del Piombo, Kristof Kolomb portresi (1519), kamu malı",
+   "candidates": []
+  },
+  {
+   "description": "Karayipler ve gemiler",
+   "query": "",
+   "source": "file:/tmp/piri/crop/south.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "Piri Reis haritası (1513), Topkapı Sarayı Müzesi, kamu malı",
+   "candidates": []
+  },
+  {
+   "description": "Piri Reis haritası",
+   "query": "",
+   "source": "file:/tmp/piri/crop/white3.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "Piri Reis haritası (1513), Topkapı Sarayı Müzesi, kamu malı",
+   "candidates": []
+  },
+  {
+   "description": "Haritanın günümüze ulaşan parçası",
+   "query": "",
+   "source": "file:/tmp/piri/img/map_dark.jpg",
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "attribution": "Piri Reis haritası (1513), Topkapı Sarayı Müzesi, kamu malı",
+   "candidates": []
+  },
+  {
+   "description": "Haritanın yırtık kenarı",
+   "query": "",
+   "source": "file:/tmp/piri/crop/dark_edge.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "Piri Reis haritası (1513), Topkapı Sarayı Müzesi, kamu malı",
+   "candidates": []
+  },
+  {
+   "description": "Haritanın en altındaki kara",
+   "query": "",
+   "source": "file:/tmp/piri/img/text.jpg",
+   "focus_x": 0.6,
+   "focus_y": 0.8,
+   "attribution": "Piri Reis haritası (1513), Topkapı Sarayı Müzesi, kamu malı",
+   "candidates": []
+  },
+  {
+   "description": "Antarktika buz altı haritası",
+   "query": "",
+   "source": "file:/tmp/piri/crop/ant.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "Antarktika buz altı topoğrafya haritası",
+   "candidates": []
+  },
+  {
+   "description": "Hayali güney kıtası",
+   "query": "",
+   "source": "file:/tmp/piri/img/text.jpg",
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "attribution": "Piri Reis haritası (1513), Topkapı Sarayı Müzesi, kamu malı",
+   "candidates": []
+  },
+  {
+   "description": "Piri Reis haritası",
+   "query": "",
+   "source": "file:/tmp/piri/crop/port3.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "Piri Reis haritası (1513), Topkapı Sarayı Müzesi, kamu malı",
+   "candidates": []
+  }
+ ],
+ "title": "Topkapı'da Bulunan Harita Amerika'yı Gösteriyordu",
+ "description": "1929'da Topkapı Sarayı müzeye dönüştürülürken ceylan derisine çizilmiş bir harita bulundu: Piri Reis'in 1513'te Gelibolu'da çizdiği dünya haritası. Üzerinde Güney Amerika kıyıları var ve Piri Reis kaynaklarından birinin kayıp bir Kolomb haritası olduğunu yazıyor. Bugün haritanın sadece üçte biri elimizde.\n\n#shorts #tarih #pirireis #osmanlı #harita #topkapı #kolomb #birgariptarih",
+ "tags": [
+  "piri reis",
+  "piri reis haritası",
+  "1513",
+  "topkapı sarayı",
+  "kolomb",
+  "osmanlı",
+  "harita",
+  "antarktika",
+  "gizem",
+  "tarih",
+  "bilinmeyen tarih",
+  "shorts",
+  "bir garip tarih"
+ ],
+ "pinned_comment": "Sizce haritanın kayıp parçalarında ne vardı?",
+ "thumbnail_text": "1513'TE AMERİKA",
+ "thumbnail_visual": 5,
+ "status": "draft",
+ "chat_id": 0,
+ "youtube_id": "",
+ "scheduled_at": "",
+ "music": "gizem",
+ "clips": [],
+ "clip_marks": [],
+ "error": "",
+ "id": "a4092ed645",
+ "created_at": 1797345294.5234823
+}
