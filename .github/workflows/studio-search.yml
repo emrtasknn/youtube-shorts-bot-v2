@@ -26,6 +26,9 @@ jobs:
     env:
       PYTHONUNBUFFERED: "1"
       PAYLOAD: ${{ inputs.queries }}
+      YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+      YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
     steps:
       - uses: actions/checkout@v4
 
@@ -40,8 +43,10 @@ jobs:
           python -m pip install --upgrade pip
           pip install ".[studio,ema]"
 
-      - name: Fetch
-        run: python scripts/fetch_assets.py
+      - name: Fetch or upload
+        run: |
+          mode=$(printf '%s' "$PAYLOAD" | base64 -d | python -c "import sys,json;print(json.load(sys.stdin).get('mode','fetch'))")
+          if [ "$mode" = upload ]; then python scripts/upload_video.py; else python scripts/fetch_assets.py; fi
 
       - name: Commit
         run: |

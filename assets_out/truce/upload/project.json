@@ -1,0 +1,247 @@
+{
+ "topic": "1914 Noel Ateşkesi",
+ "lines": [
+  {
+   "narration": "Bin dokuz yüz on dört, Noel gecesi. Birinci Dünya Savaşı'nın siperlerinde silahlar bir anda sustu.",
+   "caption": "1914, Noel gecesi. Birinci Dünya Savaşı'nın siperlerinde silahlar bir anda sustu.",
+   "visual": 0,
+   "kicker": "BATI CEPHESİ · 1914",
+   "era": "old",
+   "card": ""
+  },
+  {
+   "narration": "Alman siperlerinden bir şarkı yükseldi: Sessiz Gece.",
+   "caption": "",
+   "visual": 1,
+   "kicker": "SESSİZ GECE",
+   "era": "old",
+   "card": ""
+  },
+  {
+   "narration": "Karşıdaki İngiliz askerler önce şaşırdı, sonra onlar da şarkıya katıldı.",
+   "caption": "",
+   "visual": 2,
+   "kicker": "",
+   "era": "old",
+   "card": ""
+  },
+  {
+   "narration": "Sabah olduğunda kimsenin beklemediği bir şey oldu.",
+   "caption": "",
+   "visual": 3,
+   "kicker": "",
+   "era": "old",
+   "card": ""
+  },
+  {
+   "narration": "Askerler siperlerinden çıktı ve iki ordunun arasındaki boş araziye yürüdü.",
+   "caption": "",
+   "visual": 4,
+   "kicker": "",
+   "era": "old",
+   "card": ""
+  },
+  {
+   "narration": "Bir gün önce birbirine ateş eden adamlar, şimdi el sıkışıyordu.",
+   "caption": "",
+   "visual": 5,
+   "kicker": "",
+   "era": "old",
+   "card": ""
+  },
+  {
+   "narration": "Sigara, çikolata, düğme ve şapka değiş tokuş ettiler.",
+   "caption": "",
+   "visual": 6,
+   "kicker": "",
+   "era": "old",
+   "card": ""
+  },
+  {
+   "narration": "Bazı yerlerde, ellerine geçen bir topla maç bile yaptılar.",
+   "caption": "",
+   "visual": 7,
+   "kicker": "",
+   "era": "old",
+   "card": ""
+  },
+  {
+   "narration": "Yüz bin.",
+   "caption": "100.000",
+   "visual": 7,
+   "kicker": "",
+   "era": "old",
+   "card": "100.000"
+  },
+  {
+   "narration": "Cephe boyunca yaklaşık yüz bin askerin bu ateşkese katıldığı tahmin ediliyor.",
+   "caption": "Cephe boyunca yaklaşık 100.000 askerin bu ateşkese katıldığı tahmin ediliyor.",
+   "visual": 8,
+   "kicker": "",
+   "era": "old",
+   "card": ""
+  },
+  {
+   "narration": "Komutanlar buna çok kızdı ve bir daha olmaması için sıkı emirler verdi.",
+   "caption": "",
+   "visual": 9,
+   "kicker": "",
+   "era": "old",
+   "card": ""
+  },
+  {
+   "narration": "Ama o tek gece, savaşın ortasında bile insanların insan kalabildiğini gösterdi.",
+   "caption": "",
+   "visual": 6,
+   "kicker": "",
+   "era": "old",
+   "card": ""
+  },
+  {
+   "narration": "Yüz yıl sonra, Belçika'da o maçın oynandığı tarlaya bir anıt dikildi.",
+   "caption": "100 yıl sonra, Belçika'da o maçın oynandığı tarlaya bir anıt dikildi.",
+   "visual": 10,
+   "kicker": "PLOEGSTEERT · BELÇİKA",
+   "era": "old",
+   "card": ""
+  },
+  {
+   "narration": "Bir savaşı değil, bir futbol maçını anan belki de tek anıt.",
+   "caption": "",
+   "visual": 10,
+   "kicker": "",
+   "era": "old",
+   "card": ""
+  }
+ ],
+ "visuals": [
+  {
+   "description": "OFFICIAL VISITS TO THE WESTERN FRONT, 1914-1918 Q3453.jpg",
+   "query": "",
+   "source": "file:/tmp/truce/images/w5.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "Ernest Brooks — Public domain",
+   "candidates": []
+  },
+  {
+   "description": "Kerstmis in de Eerste Wereldoorlog Duitse soldaten in een loopgraaf, met pakketjes, kleine",
+   "query": "",
+   "source": "file:/tmp/truce/images/kerst.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "Unknown authorUnknown author — Public domain",
+   "candidates": []
+  },
+  {
+   "description": "The Official Visits To the Western Front, 1914-1918 Q963.jpg",
+   "query": "",
+   "source": "file:/tmp/truce/images/w1.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "Ernest Brooks — Public domain",
+   "candidates": []
+  },
+  {
+   "description": "Christmas Truce by Frederic Villiers.jpg",
+   "query": "",
+   "source": "file:/tmp/truce/images/a3.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "Frederic Villiers (1851–1922) — Public domain",
+   "candidates": []
+  },
+  {
+   "description": "No-man's-land-flanders-field.jpg",
+   "query": "",
+   "source": "file:/tmp/truce/images/nomans.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "King, W. L. (William Lester) — Public domain",
+   "candidates": []
+  },
+  {
+   "description": "1914-es karácsonyi fegyverszünet.jpg",
+   "query": "",
+   "source": "file:/tmp/truce/images/a2.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "A.C. Michael (1881-1965) [4] — Public domain",
+   "candidates": []
+  },
+  {
+   "description": "Weihachtsfriede.jpg",
+   "query": "",
+   "source": "file:/tmp/truce/images/a1.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "Imperial War Museum — Public domain",
+   "candidates": []
+  },
+  {
+   "description": "German and British troops during the Christmas Truce of 1914 (27518523839).jpg",
+   "query": "",
+   "source": "file:/tmp/truce/images/a0.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "Cassowary Colorizations — CC BY 2.0",
+   "candidates": []
+  },
+  {
+   "description": "The Official Visits To the Western Front, 1914-1918 Q9838.jpg",
+   "query": "",
+   "source": "file:/tmp/truce/images/w0.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "David McLellan — Public domain",
+   "candidates": []
+  },
+  {
+   "description": "The Royal Visits To the Western Front, 1914-1918 Q5655.jpg",
+   "query": "",
+   "source": "file:/tmp/truce/images/w4.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "John Warwick Brooke — Public domain",
+   "candidates": []
+  },
+  {
+   "description": "Monument UEFA de Ploegsteert.jpg",
+   "query": "",
+   "source": "file:/tmp/truce/images/monument.jpg",
+   "focus_x": null,
+   "focus_y": null,
+   "attribution": "Pierre André Leclercq — CC BY 4.0",
+   "candidates": []
+  }
+ ],
+ "title": "Savaşın Ortasında Silahları Bırakıp Futbol Oynadılar",
+ "description": "25 Aralık 1914'te, Birinci Dünya Savaşı'nın Batı Cephesi'nde Alman ve İngiliz askerler kendiliğinden ateşkes yaptı: Sessiz Gece'yi birlikte söylediler, hediye değiş tokuş ettiler, bazı yerlerde futbol oynadılar.\n\nMüzik: Quincas Moreira - Carol of the Bells (YouTube Ses Kitaplığı)\n\n#shorts #tarih #noel #birinciDünyaSavaşı #noelateşkesi #futbol #birgariptarih",
+ "tags": [
+  "noel ateşkesi",
+  "1914",
+  "birinci dünya savaşı",
+  "christmas truce",
+  "siper",
+  "futbol",
+  "sessiz gece",
+  "noel",
+  "tarih",
+  "bilinmeyen tarih",
+  "shorts",
+  "bir garip tarih"
+ ],
+ "pinned_comment": "Sizce bugün olsa böyle bir gece yeniden yaşanabilir mi?",
+ "thumbnail_text": "SAVAŞTA FUTBOL",
+ "thumbnail_visual": 7,
+ "status": "draft",
+ "chat_id": 0,
+ "youtube_id": "",
+ "scheduled_at": "",
+ "music": "carol-of-the-bells",
+ "clips": [],
+ "clip_marks": [],
+ "error": "",
+ "id": "c5bf069962",
+ "created_at": 1797315906.5141401
+}
