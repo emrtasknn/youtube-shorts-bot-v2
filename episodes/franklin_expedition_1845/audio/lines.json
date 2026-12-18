@@ -1,0 +1,1498 @@
+{
+ "S01_0": {
+  "scene": "S01",
+  "index": 0,
+  "text": "Burada iki gemi var.",
+  "tts": "Burada iki gemi var.",
+  "file": "audio/lines/S01_0.wav",
+  "duration": 1.207
+ },
+ "S01_1": {
+  "scene": "S01",
+  "index": 1,
+  "text": "Kraliyet Donanması'nın en sağlam iki gemisi.",
+  "tts": "Kraliyet Donanması'nın en sağlam iki gemisi.",
+  "file": "audio/lines/S01_1.wav",
+  "duration": 2.683
+ },
+ "S01_2": {
+  "scene": "S01",
+  "index": 2,
+  "text": "İçlerinde hâlâ aylarca yetecek erzak bulunuyor.",
+  "tts": "İçlerinde hâlâ aylarca yetecek erzak bulunuyor.",
+  "file": "audio/lines/S01_2.wav",
+  "duration": 3.054
+ },
+ "S01_3": {
+  "scene": "S01",
+  "index": 3,
+  "text": "Ama şimdi ikisi de terk edilmiş.",
+  "tts": "Ama şimdi ikisi de terk edilmiş.",
+  "file": "audio/lines/S01_3.wav",
+  "duration": 1.872
+ },
+ "S02_0": {
+  "scene": "S02",
+  "index": 0,
+  "text": "Buzun üzerinde güneye uzanan izler var.",
+  "tts": "Buzun üzerinde güneye uzanan izler var.",
+  "file": "audio/lines/S02_0.wav",
+  "duration": 2.337
+ },
+ "S02_1": {
+  "scene": "S02",
+  "index": 1,
+  "text": "Ağır kızakların izleri.",
+  "tts": "Ağır kızakların izleri.",
+  "file": "audio/lines/S02_1.wav",
+  "duration": 1.491
+ },
+ "S02_2": {
+  "scene": "S02",
+  "index": 2,
+  "text": "Kızakların üstüne bağlanmış filikaların.",
+  "tts": "Kızakların üstüne bağlanmış filikaların.",
+  "file": "audio/lines/S02_2.wav",
+  "duration": 2.233
+ },
+ "S02_3": {
+  "scene": "S02",
+  "index": 3,
+  "text": "Yüz beş adam, Arktik'in en soğuk baharında yürümeye başladı.",
+  "tts": "Yüz beş adam, Arktik'in en soğuk baharında yürümeye başladı.",
+  "file": "audio/lines/S02_3.wav",
+  "duration": 3.664
+ },
+ "S02_4": {
+  "scene": "S02",
+  "index": 4,
+  "text": "Önlerinde yüzlerce kilometre buz ve taş vardı.",
+  "tts": "Önlerinde yüzlerce kilometre buz ve taş vardı.",
+  "file": "audio/lines/S02_4.wav",
+  "duration": 2.781
+ },
+ "S03_0": {
+  "scene": "S03",
+  "index": 0,
+  "text": "Ve yola çıkan yüz yirmi dokuz kişiden hiçbiri evine dönemedi.",
+  "tts": "Ve yola çıkan yüz yirmi dokuz kişiden hiçbiri evine dönemedi.",
+  "file": "audio/lines/S03_0.wav",
+  "duration": 3.561
+ },
+ "S03_1": {
+  "scene": "S03",
+  "index": 1,
+  "text": "Peki ne oldu?",
+  "tts": "Peki ne oldu?",
+  "file": "audio/lines/S03_1.wav",
+  "duration": 0.78
+ },
+ "S03_2": {
+  "scene": "S03",
+  "index": 2,
+  "text": "Zamanının en iyi donatılmış keşif seferi, nasıl iz bırakmadan kayboldu?",
+  "tts": "Zamanının en iyi donatılmış keşif seferi, nasıl iz bırakmadan kayboldu?",
+  "file": "audio/lines/S03_2.wav",
+  "duration": 4.592
+ },
+ "S03_3": {
+  "scene": "S03",
+  "index": 3,
+  "text": "Bunu öğrenmenin tek bir yolu var.",
+  "tts": "Bunu öğrenmenin tek bir yolu var.",
+  "file": "audio/lines/S03_3.wav",
+  "duration": 1.951
+ },
+ "S04_0": {
+  "scene": "S04",
+  "index": 0,
+  "text": "Ben bir zaman yolcusuyum.",
+  "tts": "Ben bir zaman yolcusuyum.",
+  "file": "audio/lines/S04_0.wav",
+  "duration": 1.405
+ },
+ "S04_1": {
+  "scene": "S04",
+  "index": 1,
+  "text": "Adımı bilmenize gerek yok.",
+  "tts": "Adımı bilmenize gerek yok.",
+  "file": "audio/lines/S04_1.wav",
+  "duration": 1.456
+ },
+ "S04_2": {
+  "scene": "S04",
+  "index": 2,
+  "text": "Benim işim, tarihin cevapsız bıraktığı yerlere gitmek.",
+  "tts": "Benim işim, tarihin cevapsız bıraktığı yerlere gitmek.",
+  "file": "audio/lines/S04_2.wav",
+  "duration": 3.242
+ },
+ "S05_0": {
+  "scene": "S05",
+  "index": 0,
+  "text": "Kanada'nın Nunavut bölgesinde, Kral William Adası'nın açıklarında, denizin dibinde iki gemi yatıyor.",
+  "tts": "Kanada'nın Nunavut bölgesinde, Kral Vilyım Adası'nın açıklarında, denizin dibinde iki gemi yatıyor.",
+  "file": "audio/lines/S05_0.wav",
+  "duration": 6.188
+ },
+ "S05_1": {
+  "scene": "S05",
+  "index": 1,
+  "text": "Biri on bir, diğeri yirmi dört metre derinlikte.",
+  "tts": "Biri on bir, diğeri yirmi dört metre derinlikte.",
+  "file": "audio/lines/S05_1.wav",
+  "duration": 3.07
+ },
+ "S06_0": {
+  "scene": "S06",
+  "index": 0,
+  "text": "Yüz altmış yıldan uzun süre kimse onları bulamadı.",
+  "tts": "Yüz altmış yıldan uzun süre kimse onları bulamadı.",
+  "file": "audio/lines/S06_0.wav",
+  "duration": 2.902
+ },
+ "S06_1": {
+  "scene": "S06",
+  "index": 1,
+  "text": "Sonunda onlara giden yolu gösteren şey, bu topraklarda yaşayan İnuit'in kuşaklar boyunca anlattığı hikâyeler oldu.",
+  "tts": "Sonunda onlara giden yolu gösteren şey, bu topraklarda yaşayan İnuit'in kuşaklar boyunca anlattığı hikâyeler oldu.",
+  "file": "audio/lines/S06_1.wav",
+  "duration": 7.179
+ },
+ "S07_0": {
+  "scene": "S07",
+  "index": 0,
+  "text": "Ama hikâyenin sonunu anlamak için başına gitmem gerekiyor.",
+  "tts": "Ama hikâyenin sonunu anlamak için başına gitmem gerekiyor.",
+  "file": "audio/lines/S07_0.wav",
+  "duration": 3.51
+ },
+ "S07_1": {
+  "scene": "S07",
+  "index": 1,
+  "text": "Saati geri çeviriyorum.",
+  "tts": "Saati geri çeviriyorum.",
+  "file": "audio/lines/S07_1.wav",
+  "duration": 1.324
+ },
+ "S07_2": {
+  "scene": "S07",
+  "index": 2,
+  "text": "Bin sekiz yüz kırk beş.",
+  "tts": "Bin sekiz yüz kırk beş.",
+  "file": "audio/lines/S07_2.wav",
+  "duration": 1.51
+ },
+ "S08_0": {
+  "scene": "S08",
+  "index": 0,
+  "text": "Thames Nehri, Greenhithe.",
+  "tts": "Tems Nehri, Grinhayt.",
+  "file": "audio/lines/S08_0.wav",
+  "duration": 1.39
+ },
+ "S08_1": {
+  "scene": "S08",
+  "index": 1,
+  "text": "On dokuz Mayıs bin sekiz yüz kırk beş sabahı.",
+  "tts": "On dokuz Mayıs bin sekiz yüz kırk beş sabahı.",
+  "file": "audio/lines/S08_1.wav",
+  "duration": 2.681
+ },
+ "S09_0": {
+  "scene": "S09",
+  "index": 0,
+  "text": "İngiltere o yıllarda denizlerin hâkimi.",
+  "tts": "İngiltere o yıllarda denizlerin hâkimi.",
+  "file": "audio/lines/S09_0.wav",
+  "duration": 2.39
+ },
+ "S09_1": {
+  "scene": "S09",
+  "index": 1,
+  "text": "Ama haritada hâlâ bir boşluk var: Atlantik'i Pasifik'e kuzeyden bağlayacağına inanılan Kuzeybatı Geçidi. Yüzyıllardır aranıyor.",
+  "tts": "Ama haritada hâlâ bir boşluk var: Atlantik'i Pasifik'e kuzeyden bağlayacağına inanılan Kuzeybatı Geçidi. Yüzyıllardır aranıyor.",
+  "file": "audio/lines/S09_1.wav",
+  "duration": 8.247
+ },
+ "S09_2": {
+  "scene": "S09",
+  "index": 2,
+  "text": "Ve şimdiye kadar kimse baştan sona geçemedi.",
+  "tts": "Ve şimdiye kadar kimse baştan sona geçemedi.",
+  "file": "audio/lines/S09_2.wav",
+  "duration": 2.853
+ },
+ "S10_0": {
+  "scene": "S10",
+  "index": 0,
+  "text": "Amirallik'te seksen iki yaşındaki John Barrow, bu geçidi bulmayı hayatının işi saymış.",
+  "tts": "Amirallik'te seksen iki yaşındaki Con Barrow, bu geçidi bulmayı hayatının işi saymış.",
+  "file": "audio/lines/S10_0.wav",
+  "duration": 5.407
+ },
+ "S10_1": {
+  "scene": "S10",
+  "index": 1,
+  "text": "Bu sefer, onun son büyük hamlesi.",
+  "tts": "Bu sefer, onun son büyük hamlesi.",
+  "file": "audio/lines/S10_1.wav",
+  "duration": 2.196
+ },
+ "S10_2": {
+  "scene": "S10",
+  "index": 2,
+  "text": "Başında elli dokuz yaşındaki Sir John Franklin var.",
+  "tts": "Başında elli dokuz yaşındaki Sör Con Frenklin var.",
+  "file": "audio/lines/S10_2.wav",
+  "duration": 3.103
+ },
+ "S10_3": {
+  "scene": "S10",
+  "index": 3,
+  "text": "Kuzeyi daha önce de görmüş bir adam.",
+  "tts": "Kuzeyi daha önce de görmüş bir adam.",
+  "file": "audio/lines/S10_3.wav",
+  "duration": 1.955
+ },
+ "S10_4": {
+  "scene": "S10",
+  "index": 4,
+  "text": "Yıllar önceki bir kara seferinde açlıktan çizmelerinin derisini yediği anlatılır.",
+  "tts": "Yıllar önceki bir kara seferinde açlıktan çizmelerinin derisini yediği anlatılır.",
+  "file": "audio/lines/S10_4.wav",
+  "duration": 4.657
+ },
+ "S11_0": {
+  "scene": "S11",
+  "index": 0,
+  "text": "Yanında iki deneyimli kaptan var: Erebus'ta James Fitzjames, Terror'da ise daha önce Antarktika buzlarını görmüş İrlandalı Francis Crozier.",
+  "tts": "Yanında iki deneyimli kaptan var: Erebus'ta Ceyms Fitsceyms, Teror'da ise daha önce Antarktika buzlarını görmüş İrlandalı Frensis Krozyır.",
+  "file": "audio/lines/S11_0.wav",
+  "duration": 9.852
+ },
+ "S12_0": {
+  "scene": "S12",
+  "index": 0,
+  "text": "Gemiler de sıradan değil.",
+  "tts": "Gemiler de sıradan değil.",
+  "file": "audio/lines/S12_0.wav",
+  "duration": 1.417
+ },
+ "S12_1": {
+  "scene": "S12",
+  "index": 1,
+  "text": "Erebus ve Terror, düşman kıyılarını bombalamak için yapılmış, kalın gövdeli bomba gemileri.",
+  "tts": "Erebus ve Teror, düşman kıyılarını bombalamak için yapılmış, kalın gövdeli bomba gemileri.",
+  "file": "audio/lines/S12_1.wav",
+  "duration": 5.592
+ },
+ "S12_2": {
+  "scene": "S12",
+  "index": 2,
+  "text": "İkisi de birkaç yıl önce Antarktika'dan sağ salim dönmüştü.",
+  "tts": "İkisi de birkaç yıl önce Antarktika'dan sağ salim dönmüştü.",
+  "file": "audio/lines/S12_2.wav",
+  "duration": 3.595
+ },
+ "S12_3": {
+  "scene": "S12",
+  "index": 3,
+  "text": "Terror ise daha da yaşlı: Bin sekiz yüz on üçte denize indirilmiş ve bin sekiz yüz on iki Savaşı'nda Amerikan kıyılarında çarpışmış bir gemi.",
+  "tts": "Teror ise daha da yaşlı: Bin sekiz yüz on üçte denize indirilmiş ve bin sekiz yüz on iki Savaşı'nda Amerikan kıyılarında çarpışmış bir gemi.",
+  "file": "audio/lines/S12_3.wav",
+  "duration": 8.714
+ },
+ "S13_0": {
+  "scene": "S13",
+  "index": 0,
+  "text": "Bu sefer için ikisine de demiryolundan alınmış birer lokomotif motoru takıldı.",
+  "tts": "Bu sefer için ikisine de demiryolundan alınmış birer lokomotif motoru takıldı.",
+  "file": "audio/lines/S13_0.wav",
+  "duration": 4.581
+ },
+ "S13_1": {
+  "scene": "S13",
+  "index": 1,
+  "text": "Pruvalar demir plakalarla güçlendirildi.",
+  "tts": "Pruvalar demir plakalarla güçlendirildi.",
+  "file": "audio/lines/S13_1.wav",
+  "duration": 2.514
+ },
+ "S13_2": {
+  "scene": "S13",
+  "index": 2,
+  "text": "Kamaraları ısıtan bir buhar sistemi, binden fazla kitaplık bir kütüphane ve üç yıl yetecek erzak var.",
+  "tts": "Kamaraları ısıtan bir buhar sistemi, binden fazla kitaplık bir kütüphane ve üç yıl yetecek erzak var.",
+  "file": "audio/lines/S13_2.wav",
+  "duration": 6.142
+ },
+ "S14_0": {
+  "scene": "S14",
+  "index": 0,
+  "text": "Ambarlarda yaklaşık sekiz bin teneke konserve.",
+  "tts": "Ambarlarda yaklaşık sekiz bin teneke konserve.",
+  "file": "audio/lines/S14_0.wav",
+  "duration": 2.859
+ },
+ "S14_1": {
+  "scene": "S14",
+  "index": 1,
+  "text": "O dönem için büyük bir yenilik.",
+  "tts": "O dönem için büyük bir yenilik.",
+  "file": "audio/lines/S14_1.wav",
+  "duration": 1.586
+ },
+ "S14_2": {
+  "scene": "S14",
+  "index": 2,
+  "text": "Ama bu konserveler, sefer kalkmadan yalnızca yedi hafta önce, aceleyle hazırlandı.",
+  "tts": "Ama bu konserveler, sefer kalkmadan yalnızca yedi hafta önce, aceleyle hazırlandı.",
+  "file": "audio/lines/S14_2.wav",
+  "duration": 5.55
+ },
+ "S14_3": {
+  "scene": "S14",
+  "index": 3,
+  "text": "Bu ayrıntıyı unutmayın.",
+  "tts": "Bu ayrıntıyı unutmayın.",
+  "file": "audio/lines/S14_3.wav",
+  "duration": 1.34
+ },
+ "S15_0": {
+  "scene": "S15",
+  "index": 0,
+  "text": "Gemilerde toplam yüz otuz dört kişi var.",
+  "tts": "Gemilerde toplam yüz otuz dört kişi var.",
+  "file": "audio/lines/S15_0.wav",
+  "duration": 2.456
+ },
+ "S15_1": {
+  "scene": "S15",
+  "index": 1,
+  "text": "Rıhtımdaki kalabalığın içinde hiç kimse, bu adamların bir daha görülmeyeceğini düşünmüyor.",
+  "tts": "Rıhtımdaki kalabalığın içinde hiç kimse, bu adamların bir daha görülmeyeceğini düşünmüyor.",
+  "file": "audio/lines/S15_1.wav",
+  "duration": 5.025
+ },
+ "S16_0": {
+  "scene": "S16",
+  "index": 0,
+  "text": "Orkney Adaları'nda son kez temiz su alınıyor.",
+  "tts": "Orkni Adaları'nda son kez temiz su alınıyor.",
+  "file": "audio/lines/S16_0.wav",
+  "duration": 2.638
+ },
+ "S16_1": {
+  "scene": "S16",
+  "index": 1,
+  "text": "Otuz gün sonra Grönland kıyıları beliriyor.",
+  "tts": "Otuz gün sonra Grönland kıyıları beliriyor.",
+  "file": "audio/lines/S16_1.wav",
+  "duration": 2.412
+ },
+ "S17_0": {
+  "scene": "S17",
+  "index": 0,
+  "text": "Disko Körfezi'nde, ikmal gemisinden on öküz kesilip taze et olarak gemilere taşınıyor.",
+  "tts": "Disko Körfezi'nde, ikmal gemisinden on öküz kesilip taze et olarak gemilere taşınıyor.",
+  "file": "audio/lines/S17_0.wav",
+  "duration": 5.417
+ },
+ "S17_1": {
+  "scene": "S17",
+  "index": 1,
+  "text": "Beş adam hastalık nedeniyle eve gönderiliyor.",
+  "tts": "Beş adam hastalık nedeniyle eve gönderiliyor.",
+  "file": "audio/lines/S17_1.wav",
+  "duration": 2.849
+ },
+ "S17_2": {
+  "scene": "S17",
+  "index": 2,
+  "text": "Geriye yüz yirmi dokuz kişi kalıyor.",
+  "tts": "Geriye yüz yirmi dokuz kişi kalıyor.",
+  "file": "audio/lines/S17_2.wav",
+  "duration": 2.001
+ },
+ "S18_0": {
+  "scene": "S18",
+  "index": 0,
+  "text": "Denizciler burada ailelerine son mektuplarını yazıyor.",
+  "tts": "Denizciler burada ailelerine son mektuplarını yazıyor.",
+  "file": "audio/lines/S18_0.wav",
+  "duration": 3.11
+ },
+ "S18_1": {
+  "scene": "S18",
+  "index": 1,
+  "text": "Bu mektuplardan, Franklin'in gemide küfrü ve sarhoşluğu yasakladığını ve moralin yüksek olduğunu biliyoruz.",
+  "tts": "Bu mektuplardan, Frenklin'in gemide küfrü ve sarhoşluğu yasakladığını ve moralin yüksek olduğunu biliyoruz.",
+  "file": "audio/lines/S18_1.wav",
+  "duration": 6.57
+ },
+ "S19_0": {
+  "scene": "S19",
+  "index": 0,
+  "text": "Güverte altındayım.",
+  "tts": "Güverte altındayım.",
+  "file": "audio/lines/S19_0.wav",
+  "duration": 1.066
+ },
+ "S19_1": {
+  "scene": "S19",
+  "index": 1,
+  "text": "Yağ lambalarının isi, ıslak yün ve katran kokusu.",
+  "tts": "Yağ lambalarının isi, ıslak yün ve katran kokusu.",
+  "file": "audio/lines/S19_1.wav",
+  "duration": 3.591
+ },
+ "S19_2": {
+  "scene": "S19",
+  "index": 2,
+  "text": "Hamaklar sıra sıra.",
+  "tts": "Hamaklar sıra sıra.",
+  "file": "audio/lines/S19_2.wav",
+  "duration": 1.1
+ },
+ "S19_3": {
+  "scene": "S19",
+  "index": 3,
+  "text": "Burada yüz kişiden fazlası, bir koridordan daha dar bir dünyada yaşıyor.",
+  "tts": "Burada yüz kişiden fazlası, bir koridordan daha dar bir dünyada yaşıyor.",
+  "file": "audio/lines/S19_3.wav",
+  "duration": 4.313
+ },
+ "S20_0": {
+  "scene": "S20",
+  "index": 0,
+  "text": "Temmuz sonunda, Baffin Körfezi'nde iki balina gemisi Erebus ve Terror'a rastlıyor.",
+  "tts": "Temmuz sonunda, Bafın Körfezi'nde iki balina gemisi Erebus ve Teror'a rastlıyor.",
+  "file": "audio/lines/S20_0.wav",
+  "duration": 5.175
+ },
+ "S20_1": {
+  "scene": "S20",
+  "index": 1,
+  "text": "Gemiler, Lancaster Boğazı'na geçmek için buzun açılmasını bekliyor.",
+  "tts": "Gemiler, Lenkıstır Boğazı'na geçmek için buzun açılmasını bekliyor.",
+  "file": "audio/lines/S20_1.wav",
+  "duration": 4.013
+ },
+ "S21_0": {
+  "scene": "S21",
+  "index": 0,
+  "text": "Bu, Avrupalıların onları son görüşü.",
+  "tts": "Bu, Avrupalıların onları son görüşü.",
+  "file": "audio/lines/S21_0.wav",
+  "duration": 2.646
+ },
+ "S21_1": {
+  "scene": "S21",
+  "index": 1,
+  "text": "Bundan sonrası için elimizde neredeyse hiçbir yazılı belge yok.",
+  "tts": "Bundan sonrası için elimizde neredeyse hiçbir yazılı belge yok.",
+  "file": "audio/lines/S21_1.wav",
+  "duration": 3.762
+ },
+ "S22_0": {
+  "scene": "S22",
+  "index": 0,
+  "text": "İlk kış Beechey Adası'nda geçiyor.",
+  "tts": "İlk kış Biçi Adası'nda geçiyor.",
+  "file": "audio/lines/S22_0.wav",
+  "duration": 1.893
+ },
+ "S22_1": {
+  "scene": "S22",
+  "index": 1,
+  "text": "Üç genç adam burada ölüyor: John Torrington, John Hartnell ve William Braine.",
+  "tts": "Üç genç adam burada ölüyor: Con Torinktın, Con Hartnıl ve Vilyım Breyn.",
+  "file": "audio/lines/S22_1.wav",
+  "duration": 4.624
+ },
+ "S22_2": {
+  "scene": "S22",
+  "index": 2,
+  "text": "Mezarları bugün hâlâ orada.",
+  "tts": "Mezarları bugün hâlâ orada.",
+  "file": "audio/lines/S22_2.wav",
+  "duration": 1.699
+ },
+ "S23_0": {
+  "scene": "S23",
+  "index": 0,
+  "text": "Yaklaşık yüz kırk yıl sonra bu mezarlar açıldığında, bilim insanları cesetlerde yüksek miktarda kurşun buldu.",
+  "tts": "Yaklaşık yüz kırk yıl sonra bu mezarlar açıldığında, bilim insanları cesetlerde yüksek miktarda kurşun buldu.",
+  "file": "audio/lines/S23_0.wav",
+  "duration": 6.602
+ },
+ "S23_1": {
+  "scene": "S23",
+  "index": 1,
+  "text": "Kaynağı konservelerin lehimi miydi, yoksa geminin su sistemi mi?",
+  "tts": "Kaynağı konservelerin lehimi miydi, yoksa geminin su sistemi mi?",
+  "file": "audio/lines/S23_1.wav",
+  "duration": 3.845
+ },
+ "S23_2": {
+  "scene": "S23",
+  "index": 2,
+  "text": "Kurşunun ölümlerdeki payı bugün hâlâ tartışılıyor.",
+  "tts": "Kurşunun ölümlerdeki payı bugün hâlâ tartışılıyor.",
+  "file": "audio/lines/S23_2.wav",
+  "duration": 3.173
+ },
+ "S24_0": {
+  "scene": "S24",
+  "index": 0,
+  "text": "Bin sekiz yüz kırk altı yazı.",
+  "tts": "Bin sekiz yüz kırk altı yazı.",
+  "file": "audio/lines/S24_0.wav",
+  "duration": 1.778
+ },
+ "S24_1": {
+  "scene": "S24",
+  "index": 1,
+  "text": "Gemiler güneye, Kral William Adası'na doğru ilerliyor.",
+  "tts": "Gemiler güneye, Kral Vilyım Adası'na doğru ilerliyor.",
+  "file": "audio/lines/S24_1.wav",
+  "duration": 3.139
+ },
+ "S24_2": {
+  "scene": "S24",
+  "index": 2,
+  "text": "Franklin adanın batısından geçmeye karar veriyor.",
+  "tts": "Frenklin adanın batısından geçmeye karar veriyor.",
+  "file": "audio/lines/S24_2.wav",
+  "duration": 2.812
+ },
+ "S25_0": {
+  "scene": "S25",
+  "index": 0,
+  "text": "Bugün biliyoruz ki bu yanlış taraftı.",
+  "tts": "Bugün biliyoruz ki bu yanlış taraftı.",
+  "file": "audio/lines/S25_0.wav",
+  "duration": 2.087
+ },
+ "S25_1": {
+  "scene": "S25",
+  "index": 1,
+  "text": "Adanın batısına kuzeyden sürekli kalın buz akıyor ve bu buz, kısa Arktik yazlarında bile çoğu zaman çözülmüyor.",
+  "tts": "Adanın batısına kuzeyden sürekli kalın buz akıyor ve bu buz, kısa Arktik yazlarında bile çoğu zaman çözülmüyor.",
+  "file": "audio/lines/S25_1.wav",
+  "duration": 6.672
+ },
+ "S25_2": {
+  "scene": "S25",
+  "index": 2,
+  "text": "Yıllar sonra Amundsen, geçidi adanın doğusundan aşacaktı.",
+  "tts": "Yıllar sonra Amundsın, geçidi adanın doğusundan aşacaktı.",
+  "file": "audio/lines/S25_2.wav",
+  "duration": 3.433
+ },
+ "S26_0": {
+  "scene": "S26",
+  "index": 0,
+  "text": "On iki Eylül bin sekiz yüz kırk altı.",
+  "tts": "On iki Eylül bin sekiz yüz kırk altı.",
+  "file": "audio/lines/S26_0.wav",
+  "duration": 2.309
+ },
+ "S26_1": {
+  "scene": "S26",
+  "index": 1,
+  "text": "Buz gemilerin etrafında kapanıyor.",
+  "tts": "Buz gemilerin etrafında kapanıyor.",
+  "file": "audio/lines/S26_1.wav",
+  "duration": 1.961
+ },
+ "S27_0": {
+  "scene": "S27",
+  "index": 0,
+  "text": "Bu bir kilit değil, bir mengene.",
+  "tts": "Bu bir kilit değil, bir mengene.",
+  "file": "audio/lines/S27_0.wav",
+  "duration": 1.947
+ },
+ "S27_1": {
+  "scene": "S27",
+  "index": 1,
+  "text": "Buz gövdeyi sıkıştırdıkça ahşap inliyor.",
+  "tts": "Buz gövdeyi sıkıştırdıkça ahşap inliyor.",
+  "file": "audio/lines/S27_1.wav",
+  "duration": 2.482
+ },
+ "S27_2": {
+  "scene": "S27",
+  "index": 2,
+  "text": "Geceleri bu sesler, geminin bir ucundan öbür ucuna yankılanıyor.",
+  "tts": "Geceleri bu sesler, geminin bir ucundan öbür ucuna yankılanıyor.",
+  "file": "audio/lines/S27_2.wav",
+  "duration": 4.164
+ },
+ "S28_0": {
+  "scene": "S28",
+  "index": 0,
+  "text": "Ve kış geliyor.",
+  "tts": "Ve kış geliyor.",
+  "file": "audio/lines/S28_0.wav",
+  "duration": 0.86
+ },
+ "S28_1": {
+  "scene": "S28",
+  "index": 1,
+  "text": "Güneş aylarca ufkun altında kalıyor.",
+  "tts": "Güneş aylarca ufkun altında kalıyor.",
+  "file": "audio/lines/S28_1.wav",
+  "duration": 2.191
+ },
+ "S28_2": {
+  "scene": "S28",
+  "index": 2,
+  "text": "Sıcaklık eksi kırk dereceye kadar düşebiliyor.",
+  "tts": "Sıcaklık eksi kırk dereceye kadar düşebiliyor.",
+  "file": "audio/lines/S28_2.wav",
+  "duration": 2.748
+ },
+ "S29_0": {
+  "scene": "S29",
+  "index": 0,
+  "text": "Gemiler en yakın kıyıdan yaklaşık yirmi kilometre uzakta, buzun ortasında.",
+  "tts": "Gemiler en yakın kıyıdan yaklaşık yirmi kilometre uzakta, buzun ortasında.",
+  "file": "audio/lines/S29_0.wav",
+  "duration": 4.609
+ },
+ "S29_1": {
+  "scene": "S29",
+  "index": 1,
+  "text": "Avlanacak hayvan neredeyse yok.",
+  "tts": "Avlanacak hayvan neredeyse yok.",
+  "file": "audio/lines/S29_1.wav",
+  "duration": 1.938
+ },
+ "S29_2": {
+  "scene": "S29",
+  "index": 2,
+  "text": "Adamlar neredeyse tamamen ambardaki erzağa mahkûm.",
+  "tts": "Adamlar neredeyse tamamen ambardaki erzağa mahkûm.",
+  "file": "audio/lines/S29_2.wav",
+  "duration": 3.36
+ },
+ "S30_0": {
+  "scene": "S30",
+  "index": 0,
+  "text": "Bin sekiz yüz kırk yedi baharı.",
+  "tts": "Bin sekiz yüz kırk yedi baharı.",
+  "file": "audio/lines/S30_0.wav",
+  "duration": 2.123
+ },
+ "S30_1": {
+  "scene": "S30",
+  "index": 1,
+  "text": "Teğmen Graham Gore liderliğinde sekiz kişilik bir ekip kızaklarla adaya çıkıyor ve bir taş yığınının içine bir not bırakıyor.",
+  "tts": "Teğmen Greyım Gor liderliğinde sekiz kişilik bir ekip kızaklarla adaya çıkıyor ve bir taş yığınının içine bir not bırakıyor.",
+  "file": "audio/lines/S30_1.wav",
+  "duration": 7.222
+ },
+ "S31_0": {
+  "scene": "S31",
+  "index": 0,
+  "text": "Not yirmi sekiz Mayıs tarihli.",
+  "tts": "Not yirmi sekiz Mayıs tarihli.",
+  "file": "audio/lines/S31_0.wav",
+  "duration": 1.899
+ },
+ "S31_1": {
+  "scene": "S31",
+  "index": 1,
+  "text": "İçinde küçük bir hata bile var: Beechey Adası'ndaki kışın yılı yanlış yazılmış.",
+  "tts": "İçinde küçük bir hata bile var: Biçi Adası'ndaki kışın yılı yanlış yazılmış.",
+  "file": "audio/lines/S31_1.wav",
+  "duration": 4.706
+ },
+ "S31_2": {
+  "scene": "S31",
+  "index": 2,
+  "text": "Ve not, iki kelimeyle bitiyor: Her şey yolunda.",
+  "tts": "Ve not, iki kelimeyle bitiyor: Her şey yolunda.",
+  "file": "audio/lines/S31_2.wav",
+  "duration": 3.53
+ },
+ "S32_0": {
+  "scene": "S32",
+  "index": 0,
+  "text": "Yaklaşık iki hafta sonra, on bir Haziran bin sekiz yüz kırk yedide, Sir John Franklin ölüyor.",
+  "tts": "Yaklaşık iki hafta sonra, on bir Haziran bin sekiz yüz kırk yedide, Sör Con Frenklin ölüyor.",
+  "file": "audio/lines/S32_0.wav",
+  "duration": 6.356
+ },
+ "S32_1": {
+  "scene": "S32",
+  "index": 1,
+  "text": "Neden öldüğünü bilmiyoruz.",
+  "tts": "Neden öldüğünü bilmiyoruz.",
+  "file": "audio/lines/S32_1.wav",
+  "duration": 1.443
+ },
+ "S32_2": {
+  "scene": "S32",
+  "index": 2,
+  "text": "Mezarı bugüne kadar bulunamadı.",
+  "tts": "Mezarı bugüne kadar bulunamadı.",
+  "file": "audio/lines/S32_2.wav",
+  "duration": 1.696
+ },
+ "S33_0": {
+  "scene": "S33",
+  "index": 0,
+  "text": "Komuta artık Francis Crozier'de.",
+  "tts": "Komuta artık Frensis Krozyır'de.",
+  "file": "audio/lines/S33_0.wav",
+  "duration": 2.128
+ },
+ "S33_1": {
+  "scene": "S33",
+  "index": 1,
+  "text": "Yaz geliyor, ama buz çözülmüyor.",
+  "tts": "Yaz geliyor, ama buz çözülmüyor.",
+  "file": "audio/lines/S33_1.wav",
+  "duration": 2.13
+ },
+ "S33_2": {
+  "scene": "S33",
+  "index": 2,
+  "text": "Gemiler ikinci bir kışa hapsoluyor.",
+  "tts": "Gemiler ikinci bir kışa hapsoluyor.",
+  "file": "audio/lines/S33_2.wav",
+  "duration": 1.974
+ },
+ "S34_0": {
+  "scene": "S34",
+  "index": 0,
+  "text": "Sonraki aylarda tam olarak ne yaşandığını bilmiyoruz.",
+  "tts": "Sonraki aylarda tam olarak ne yaşandığını bilmiyoruz.",
+  "file": "audio/lines/S34_0.wav",
+  "duration": 3.137
+ },
+ "S34_1": {
+  "scene": "S34",
+  "index": 1,
+  "text": "Sadece sonuçlarını biliyoruz.",
+  "tts": "Sadece sonuçlarını biliyoruz.",
+  "file": "audio/lines/S34_1.wav",
+  "duration": 1.872
+ },
+ "S34_2": {
+  "scene": "S34",
+  "index": 2,
+  "text": "Adamlar ölmeye başlıyor.",
+  "tts": "Adamlar ölmeye başlıyor.",
+  "file": "audio/lines/S34_2.wav",
+  "duration": 1.44
+ },
+ "S34_3": {
+  "scene": "S34",
+  "index": 3,
+  "text": "İskorbüt, belki tüberküloz, belki kurşun.",
+  "tts": "İskorbüt, belki tüberküloz, belki kurşun.",
+  "file": "audio/lines/S34_3.wav",
+  "duration": 3.08
+ },
+ "S34_4": {
+  "scene": "S34",
+  "index": 4,
+  "text": "Araştırmacılar, taze yiyecekten yoksun bu beslenmenin C vitamininin yanında B1 vitamini eksikliğine de yol açmış olabileceğini düşünüyor.",
+  "tts": "Araştırmacılar, taze yiyecekten yoksun bu beslenmenin C vitamininin yanında B1 vitamini eksikliğine de yol açmış olabileceğini düşünüyor.",
+  "file": "audio/lines/S34_4.wav",
+  "duration": 9.158
+ },
+ "S35_0": {
+  "scene": "S35",
+  "index": 0,
+  "text": "Gece güvertedeyim.",
+  "tts": "Gece güvertedeyim.",
+  "file": "audio/lines/S35_0.wav",
+  "duration": 1.104
+ },
+ "S35_1": {
+  "scene": "S35",
+  "index": 1,
+  "text": "Kimse yüksek sesle söylemiyor ama sessizlik bir şey anlatıyor: Buz onları bırakmazsa, onlar gemileri bırakmak zorunda kalacak.",
+  "tts": "Kimse yüksek sesle söylemiyor ama sessizlik bir şey anlatıyor: Buz onları bırakmazsa, onlar gemileri bırakmak zorunda kalacak.",
+  "file": "audio/lines/S35_1.wav",
+  "duration": 7.435
+ },
+ "S36_0": {
+  "scene": "S36",
+  "index": 0,
+  "text": "Yirmi iki Nisan bin sekiz yüz kırk sekiz. Karar verildi.",
+  "tts": "Yirmi iki Nisan bin sekiz yüz kırk sekiz. Karar verildi.",
+  "file": "audio/lines/S36_0.wav",
+  "duration": 3.559
+ },
+ "S36_1": {
+  "scene": "S36",
+  "index": 1,
+  "text": "Erebus ve Terror terk ediliyor.",
+  "tts": "Erebus ve Teror terk ediliyor.",
+  "file": "audio/lines/S36_1.wav",
+  "duration": 1.766
+ },
+ "S37_0": {
+  "scene": "S37",
+  "index": 0,
+  "text": "Üç gün sonra, Victory Point'te o eski notu çıkarıyorlar ve kâğıdın kenarlarına yeni satırlar ekliyorlar.",
+  "tts": "Üç gün sonra, Viktıri Poynt'te o eski notu çıkarıyorlar ve kâğıdın kenarlarına yeni satırlar ekliyorlar.",
+  "file": "audio/lines/S37_0.wav",
+  "duration": 6.806
+ },
+ "S37_1": {
+  "scene": "S37",
+  "index": 1,
+  "text": "Bu, seferden bize kalan son yazılı belge.",
+  "tts": "Bu, seferden bize kalan son yazılı belge.",
+  "file": "audio/lines/S37_1.wav",
+  "duration": 2.76
+ },
+ "S38_0": {
+  "scene": "S38",
+  "index": 0,
+  "text": "Notta şunlar yazıyor: Franklin on bir Haziran'da öldü.",
+  "tts": "Notta şunlar yazıyor: Frenklin on bir Haziran'da öldü.",
+  "file": "audio/lines/S38_0.wav",
+  "duration": 3.575
+ },
+ "S38_1": {
+  "scene": "S38",
+  "index": 1,
+  "text": "O güne kadar dokuz subay ve on beş denizci hayatını kaybetti.",
+  "tts": "O güne kadar dokuz subay ve on beş denizci hayatını kaybetti.",
+  "file": "audio/lines/S38_1.wav",
+  "duration": 3.902
+ },
+ "S38_2": {
+  "scene": "S38",
+  "index": 2,
+  "text": "Kaptan Crozier komutasındaki yüz beş kişi, yarın, yirmi altı Nisan'da, Back Nehri'ne doğru yola çıkıyor.",
+  "tts": "Kaptan Krozyır komutasındaki yüz beş kişi, yarın, yirmi altı Nisan'da, Bek Nehri'ne doğru yola çıkıyor.",
+  "file": "audio/lines/S38_2.wav",
+  "duration": 6.542
+ },
+ "S39_0": {
+  "scene": "S39",
+  "index": 0,
+  "text": "Back Nehri yüzlerce kilometre güneyde.",
+  "tts": "Bek Nehri yüzlerce kilometre güneyde.",
+  "file": "audio/lines/S39_0.wav",
+  "duration": 2.578
+ },
+ "S39_1": {
+  "scene": "S39",
+  "index": 1,
+  "text": "Oraya varsalar bile, en yakın karakola ulaşmak için haftalarca, belki aylarca yol gerekiyor.",
+  "tts": "Oraya varsalar bile, en yakın karakola ulaşmak için haftalarca, belki aylarca yol gerekiyor.",
+  "file": "audio/lines/S39_1.wav",
+  "duration": 5.968
+ },
+ "S40_0": {
+  "scene": "S40",
+  "index": 0,
+  "text": "Ve yanlarında götürdüklerine bakın: Kızaklara bağlı ağır filikalar.",
+  "tts": "Ve yanlarında götürdüklerine bakın: Kızaklara bağlı ağır filikalar.",
+  "file": "audio/lines/S40_0.wav",
+  "duration": 4.148
+ },
+ "S40_1": {
+  "scene": "S40",
+  "index": 1,
+  "text": "İçlerinde gümüş çatal bıçaklar, kitaplar, sabunlar, terlikler.",
+  "tts": "İçlerinde gümüş çatal bıçaklar, kitaplar, sabunlar, terlikler.",
+  "file": "audio/lines/S40_1.wav",
+  "duration": 4.72
+ },
+ "S40_2": {
+  "scene": "S40",
+  "index": 2,
+  "text": "On bir yıl sonra bulunan bir filikada, bu eşyaların yanında iki iskelet vardı.",
+  "tts": "On bir yıl sonra bulunan bir filikada, bu eşyaların yanında iki iskelet vardı.",
+  "file": "audio/lines/S40_2.wav",
+  "duration": 4.625
+ },
+ "S41_0": {
+  "scene": "S41",
+  "index": 0,
+  "text": "Bu adamlar denizciydi.",
+  "tts": "Bu adamlar denizciydi.",
+  "file": "audio/lines/S41_0.wav",
+  "duration": 1.307
+ },
+ "S41_1": {
+  "scene": "S41",
+  "index": 1,
+  "text": "Karada yüzlerce kilometre yürümek için eğitilmemişlerdi.",
+  "tts": "Karada yüzlerce kilometre yürümek için eğitilmemişlerdi.",
+  "file": "audio/lines/S41_1.wav",
+  "duration": 3.298
+ },
+ "S41_2": {
+  "scene": "S41",
+  "index": 2,
+  "text": "Yine de yürüdüler.",
+  "tts": "Yine de yürüdüler.",
+  "file": "audio/lines/S41_2.wav",
+  "duration": 1.051
+ },
+ "S42_0": {
+  "scene": "S42",
+  "index": 0,
+  "text": "Ben de onların izini takip ediyorum.",
+  "tts": "Ben de onların izini takip ediyorum.",
+  "file": "audio/lines/S42_0.wav",
+  "duration": 1.958
+ },
+ "S42_1": {
+  "scene": "S42",
+  "index": 1,
+  "text": "Kral William Adası'nın batı kıyısı boyunca, güneye.",
+  "tts": "Kral Vilyım Adası'nın batı kıyısı boyunca, güneye.",
+  "file": "audio/lines/S42_1.wav",
+  "duration": 3.123
+ },
+ "S43_0": {
+  "scene": "S43",
+  "index": 0,
+  "text": "İngiltere'de ise iki yıl boyunca hiçbir haber gelmiyor.",
+  "tts": "İngiltere'de ise iki yıl boyunca hiçbir haber gelmiyor.",
+  "file": "audio/lines/S43_0.wav",
+  "duration": 3.091
+ },
+ "S43_1": {
+  "scene": "S43",
+  "index": 1,
+  "text": "Lady Jane Franklin; Amiralliği, gazeteleri, bütün ülkeyi harekete geçiriyor.",
+  "tts": "Leydi Ceyn Frenklin; Amiralliği, gazeteleri, bütün ülkeyi harekete geçiriyor.",
+  "file": "audio/lines/S43_1.wav",
+  "duration": 5.094
+ },
+ "S44_0": {
+  "scene": "S44",
+  "index": 0,
+  "text": "Bin sekiz yüz kırk sekizden sonra Arktik'e onlarca arama seferi gönderiliyor.",
+  "tts": "Bin sekiz yüz kırk sekizden sonra Arktik'e onlarca arama seferi gönderiliyor.",
+  "file": "audio/lines/S44_0.wav",
+  "duration": 4.465
+ },
+ "S44_1": {
+  "scene": "S44",
+  "index": 1,
+  "text": "Ödül ilanları basılıyor.",
+  "tts": "Ödül ilanları basılıyor.",
+  "file": "audio/lines/S44_1.wav",
+  "duration": 1.466
+ },
+ "S44_2": {
+  "scene": "S44",
+  "index": 2,
+  "text": "Kuzeybatı Geçidi'ni arayan gemiler, bu kez Franklin'i arıyor.",
+  "tts": "Kuzeybatı Geçidi'ni arayan gemiler, bu kez Frenklin'i arıyor.",
+  "file": "audio/lines/S44_2.wav",
+  "duration": 3.624
+ },
+ "S45_0": {
+  "scene": "S45",
+  "index": 0,
+  "text": "Bin sekiz yüz elli dörtte İskoç kâşif John Rae, Pelly Körfezi'nde İnuit avcılarla karşılaşıyor.",
+  "tts": "Bin sekiz yüz elli dörtte İskoç kâşif Con Rey, Peli Körfezi'nde İnuit avcılarla karşılaşıyor.",
+  "file": "audio/lines/S45_0.wav",
+  "duration": 6.07
+ },
+ "S45_1": {
+  "scene": "S45",
+  "index": 1,
+  "text": "Anlattıkları korkunç: Otuz beş, kırk kadar beyaz adam, büyük bir nehrin ağzına yakın bir yerde açlıktan ölmüş.",
+  "tts": "Anlattıkları korkunç: Otuz beş, kırk kadar beyaz adam, büyük bir nehrin ağzına yakın bir yerde açlıktan ölmüş.",
+  "file": "audio/lines/S45_1.wav",
+  "duration": 6.964
+ },
+ "S46_0": {
+  "scene": "S46",
+  "index": 0,
+  "text": "İnuit, Rae'ye seferden kalan eşyaları gösteriyor: Franklin'in, Crozier'in, Fitzjames'in izlerini taşıyan gümüş çatal ve kaşıklar.",
+  "tts": "İnuit, Rey'ye seferden kalan eşyaları gösteriyor: Frenklin'in, Krozyır'in, Fitsceyms'in izlerini taşıyan gümüş çatal ve kaşıklar.",
+  "file": "audio/lines/S46_0.wav",
+  "duration": 8.417
+ },
+ "S46_1": {
+  "scene": "S46",
+  "index": 1,
+  "text": "Ve son bir ayrıntı: Bazı adamların hayatta kalmak için ölen arkadaşlarının bedenlerine başvurduğunu.",
+  "tts": "Ve son bir ayrıntı: Bazı adamların hayatta kalmak için ölen arkadaşlarının bedenlerine başvurduğunu.",
+  "file": "audio/lines/S46_1.wav",
+  "duration": 6.076
+ },
+ "S47_0": {
+  "scene": "S47",
+  "index": 0,
+  "text": "Victoria dönemi İngiltere'si bu habere öfkeyle tepki veriyor. Rae suçlanıyor.",
+  "tts": "Viktorya dönemi İngiltere'si bu habere öfkeyle tepki veriyor. Rey suçlanıyor.",
+  "file": "audio/lines/S47_0.wav",
+  "duration": 4.981
+ },
+ "S47_1": {
+  "scene": "S47",
+  "index": 1,
+  "text": "Lady Franklin'in yanında yer alan romancı Charles Dickens bile, İnuit'e güvenilemeyeceğini yazıyor.",
+  "tts": "Leydi Frenklin'in yanında yer alan romancı Charles Dickens bile, İnuit'e güvenilemeyeceğini yazıyor.",
+  "file": "audio/lines/S47_1.wav",
+  "duration": 5.744
+ },
+ "S47_2": {
+  "scene": "S47",
+  "index": 2,
+  "text": "Ama yüz yılı aşkın süre sonra yapılan kemik analizleri, İnuit'in doğruyu söylediğini gösterdi.",
+  "tts": "Ama yüz yılı aşkın süre sonra yapılan kemik analizleri, İnuit'in doğruyu söylediğini gösterdi.",
+  "file": "audio/lines/S47_2.wav",
+  "duration": 5.579
+ },
+ "S48_0": {
+  "scene": "S48",
+  "index": 0,
+  "text": "Bin sekiz yüz elli dokuz.",
+  "tts": "Bin sekiz yüz elli dokuz.",
+  "file": "audio/lines/S48_0.wav",
+  "duration": 1.761
+ },
+ "S48_1": {
+  "scene": "S48",
+  "index": 1,
+  "text": "Lady Franklin'in desteklediği Fox seferinden Teğmen William Hobson, Victory Point'teki taş yığınını buluyor.",
+  "tts": "Leydi Frenklin'in desteklediği Foks seferinden Teğmen Vilyım Hapsın, Viktıri Poynt'teki taş yığınını buluyor.",
+  "file": "audio/lines/S48_1.wav",
+  "duration": 6.654
+ },
+ "S48_2": {
+  "scene": "S48",
+  "index": 2,
+  "text": "Ve içindeki notu.",
+  "tts": "Ve içindeki notu.",
+  "file": "audio/lines/S48_2.wav",
+  "duration": 1.072
+ },
+ "S49_0": {
+  "scene": "S49",
+  "index": 0,
+  "text": "On bir yıl sonra ilk kez, dünya gemilerin terk edildiğini ve Franklin'in öldüğünü öğreniyor.",
+  "tts": "On bir yıl sonra ilk kez, dünya gemilerin terk edildiğini ve Frenklin'in öldüğünü öğreniyor.",
+  "file": "audio/lines/S49_0.wav",
+  "duration": 5.662
+ },
+ "S50_0": {
+  "scene": "S50",
+  "index": 0,
+  "text": "İzler güneye, Adelaide Yarımadası'na kadar uzanıyor.",
+  "tts": "İzler güneye, Edıleyd Yarımadası'na kadar uzanıyor.",
+  "file": "audio/lines/S50_0.wav",
+  "duration": 3.396
+ },
+ "S50_1": {
+  "scene": "S50",
+  "index": 1,
+  "text": "Bugün Starvation Cove, yani Açlık Koyu olarak bilinen yere kadar.",
+  "tts": "Bugün Starveyşın Kov, yani Açlık Koyu olarak bilinen yere kadar.",
+  "file": "audio/lines/S50_1.wav",
+  "duration": 4.275
+ },
+ "S50_2": {
+  "scene": "S50",
+  "index": 2,
+  "text": "Bazı adamlar Simpson Boğazı'nı geçip anakaraya ulaştı.",
+  "tts": "Bazı adamlar Simpsın Boğazı'nı geçip anakaraya ulaştı.",
+  "file": "audio/lines/S50_2.wav",
+  "duration": 3.24
+ },
+ "S50_3": {
+  "scene": "S50",
+  "index": 3,
+  "text": "Ama Back Nehri'ne kimse varamadı.",
+  "tts": "Ama Bek Nehri'ne kimse varamadı.",
+  "file": "audio/lines/S50_3.wav",
+  "duration": 1.893
+ },
+ "S50_4": {
+  "scene": "S50",
+  "index": 4,
+  "text": "Adanın güney kıyısında, McClintock'un ekibi yüzüstü yatan bir iskelet buldu.",
+  "tts": "Adanın güney kıyısında, McClintock'un ekibi yüzüstü yatan bir iskelet buldu.",
+  "file": "audio/lines/S50_4.wav",
+  "duration": 4.526
+ },
+ "S50_5": {
+  "scene": "S50",
+  "index": 5,
+  "text": "Üzerindeki kâğıtlar Terror'dan Harry Peglar adlı bir denizciye aitti.",
+  "tts": "Üzerindeki kâğıtlar Teror'dan Harry Peglar adlı bir denizciye aitti.",
+  "file": "audio/lines/S50_5.wav",
+  "duration": 4.321
+ },
+ "S50_6": {
+  "scene": "S50",
+  "index": 6,
+  "text": "Yüz altmış yedi yıl sonra, iki bin yirmi altıda yapılan DNA testi, bu adamın gerçekten Peglar olduğunu doğruladı.",
+  "tts": "Yüz altmış yedi yıl sonra, iki bin yirmi altıda yapılan DNA testi, bu adamın gerçekten Peglar olduğunu doğruladı.",
+  "file": "audio/lines/S50_6.wav",
+  "duration": 6.881
+ },
+ "S51_0": {
+  "scene": "S51",
+  "index": 0,
+  "text": "Crozier'e ne oldu?",
+  "tts": "Krozyır'e ne oldu?",
+  "file": "audio/lines/S51_0.wav",
+  "duration": 1.095
+ },
+ "S51_1": {
+  "scene": "S51",
+  "index": 1,
+  "text": "Son hayatta kalan kimdi?",
+  "tts": "Son hayatta kalan kimdi?",
+  "file": "audio/lines/S51_1.wav",
+  "duration": 1.508
+ },
+ "S51_2": {
+  "scene": "S51",
+  "index": 2,
+  "text": "Bazı İnuit anlatıları, küçük grupların bir süre daha yaşamış olabileceğini düşündürüyor.",
+  "tts": "Bazı İnuit anlatıları, küçük grupların bir süre daha yaşamış olabileceğini düşündürüyor.",
+  "file": "audio/lines/S51_2.wav",
+  "duration": 5.132
+ },
+ "S51_3": {
+  "scene": "S51",
+  "index": 3,
+  "text": "Bunu kesin olarak bilmiyoruz.",
+  "tts": "Bunu kesin olarak bilmiyoruz.",
+  "file": "audio/lines/S51_3.wav",
+  "duration": 1.639
+ },
+ "S51_4": {
+  "scene": "S51",
+  "index": 4,
+  "text": "Belki hiçbir zaman bilemeyeceğiz.",
+  "tts": "Belki hiçbir zaman bilemeyeceğiz.",
+  "file": "audio/lines/S51_4.wav",
+  "duration": 1.749
+ },
+ "S52_0": {
+  "scene": "S52",
+  "index": 0,
+  "text": "Ama hikâyenin bir parçası, denizin altında bekliyordu.",
+  "tts": "Ama hikâyenin bir parçası, denizin altında bekliyordu.",
+  "file": "audio/lines/S52_0.wav",
+  "duration": 3.325
+ },
+ "S53_0": {
+  "scene": "S53",
+  "index": 0,
+  "text": "İnuit anlatıları yıllardır Adelaide Yarımadası açıklarında batan bir gemiden söz ediyordu.",
+  "tts": "İnuit anlatıları yıllardır Edıleyd Yarımadası açıklarında batan bir gemiden söz ediyordu.",
+  "file": "audio/lines/S53_0.wav",
+  "duration": 5.178
+ },
+ "S53_1": {
+  "scene": "S53",
+  "index": 1,
+  "text": "Gjoa Haven'lı İnuk tarihçi Louie Kamookak gibi isimler, bu hikâyeleri aramalara taşıdı.",
+  "tts": "Coa Heyvın'lı İnuk tarihçi Lui Kamukak gibi isimler, bu hikâyeleri aramalara taşıdı.",
+  "file": "audio/lines/S53_1.wav",
+  "duration": 5.427
+ },
+ "S54_0": {
+  "scene": "S54",
+  "index": 0,
+  "text": "Eylül iki bin on dört.",
+  "tts": "Eylül iki bin on dört.",
+  "file": "audio/lines/S54_0.wav",
+  "duration": 1.498
+ },
+ "S54_1": {
+  "scene": "S54",
+  "index": 1,
+  "text": "Arama, birkaç gün önce Hat Adası'nda bulunan bir donanma parçasıyla daralmıştı.",
+  "tts": "Arama, birkaç gün önce Hat Adası'nda bulunan bir donanma parçasıyla daralmıştı.",
+  "file": "audio/lines/S54_1.wav",
+  "duration": 4.627
+ },
+ "S54_2": {
+  "scene": "S54",
+  "index": 2,
+  "text": "Ve Parks Canada liderliğindeki ekip, Wilmot ve Crampton Körfezi'nde, yalnızca on bir metre derinlikte bir enkaz buldu. Erebus.",
+  "tts": "Ve Parks Kanada liderliğindeki ekip, Vilmıt ve Kremptın Körfezi'nde, yalnızca on bir metre derinlikte bir enkaz buldu. Erebus.",
+  "file": "audio/lines/S54_2.wav",
+  "duration": 8.209
+ },
+ "S55_0": {
+  "scene": "S55",
+  "index": 0,
+  "text": "Gemi şaşırtıcı derecede sağlamdı.",
+  "tts": "Gemi şaşırtıcı derecede sağlamdı.",
+  "file": "audio/lines/S55_0.wav",
+  "duration": 2.002
+ },
+ "S55_1": {
+  "scene": "S55",
+  "index": 1,
+  "text": "Güverte kalasları, toplar ve geminin çanı.",
+  "tts": "Güverte kalasları, toplar ve geminin çanı.",
+  "file": "audio/lines/S55_1.wav",
+  "duration": 2.792
+ },
+ "S55_2": {
+  "scene": "S55",
+  "index": 2,
+  "text": "O çan, bugün yeniden su yüzünde.",
+  "tts": "O çan, bugün yeniden su yüzünde.",
+  "file": "audio/lines/S55_2.wav",
+  "duration": 2.236
+ },
+ "S56_0": {
+  "scene": "S56",
+  "index": 0,
+  "text": "İki yıl sonra sıra Terror'daydı.",
+  "tts": "İki yıl sonra sıra Teror'daydı.",
+  "file": "audio/lines/S56_0.wav",
+  "duration": 1.764
+ },
+ "S56_1": {
+  "scene": "S56",
+  "index": 1,
+  "text": "Arama gemisindeki İnuk avcı Sammy Kogvik, yıllar önce buzun içinden yükselen bir direk gördüğünü anlattı.",
+  "tts": "Arama gemisindeki İnuk avcı Semi Kogvik, yıllar önce buzun içinden yükselen bir direk gördüğünü anlattı.",
+  "file": "audio/lines/S56_1.wav",
+  "duration": 6.389
+ },
+ "S56_2": {
+  "scene": "S56",
+  "index": 2,
+  "text": "Ekip, onun anlattıklarına güvendi ve rotasını Terror Körfezi'ne çevirdi.",
+  "tts": "Ekip, onun anlattıklarına güvendi ve rotasını Teror Körfezi'ne çevirdi.",
+  "file": "audio/lines/S56_2.wav",
+  "duration": 4.604
+ },
+ "S57_0": {
+  "scene": "S57",
+  "index": 0,
+  "text": "İki buçuk saat sonra, yirmi dört metre derinlikte, Terror bulundu.",
+  "tts": "İki buçuk saat sonra, yirmi dört metre derinlikte, Teror bulundu.",
+  "file": "audio/lines/S57_0.wav",
+  "duration": 4.192
+ },
+ "S57_1": {
+  "scene": "S57",
+  "index": 1,
+  "text": "Ambar kapakları kapalı, pencere camları yerinde.",
+  "tts": "Ambar kapakları kapalı, pencere camları yerinde.",
+  "file": "audio/lines/S57_1.wav",
+  "duration": 3.046
+ },
+ "S57_2": {
+  "scene": "S57",
+  "index": 2,
+  "text": "Neredeyse terk edildiği gün gibi.",
+  "tts": "Neredeyse terk edildiği gün gibi.",
+  "file": "audio/lines/S57_2.wav",
+  "duration": 1.931
+ },
+ "S58_0": {
+  "scene": "S58",
+  "index": 0,
+  "text": "Ve yeni bir soru doğdu.",
+  "tts": "Ve yeni bir soru doğdu.",
+  "file": "audio/lines/S58_0.wav",
+  "duration": 1.147
+ },
+ "S58_1": {
+  "scene": "S58",
+  "index": 1,
+  "text": "Erebus, terk edildiği yerin çok daha güneyinde bulundu.",
+  "tts": "Erebus, terk edildiği yerin çok daha güneyinde bulundu.",
+  "file": "audio/lines/S58_1.wav",
+  "duration": 3.246
+ },
+ "S58_2": {
+  "scene": "S58",
+  "index": 2,
+  "text": "Bazı araştırmacılar, adamların bir kısmının gemiye geri dönmüş olabileceğini düşünüyor.",
+  "tts": "Bazı araştırmacılar, adamların bir kısmının gemiye geri dönmüş olabileceğini düşünüyor.",
+  "file": "audio/lines/S58_2.wav",
+  "duration": 5.065
+ },
+ "S58_3": {
+  "scene": "S58",
+  "index": 3,
+  "text": "Bu henüz kanıtlanmış değil.",
+  "tts": "Bu henüz kanıtlanmış değil.",
+  "file": "audio/lines/S58_3.wav",
+  "duration": 1.613
+ },
+ "S59_0": {
+  "scene": "S59",
+  "index": 0,
+  "text": "Bugün iki enkaz da Kanada'nın ve İnuit'in ortak mirası.",
+  "tts": "Bugün iki enkaz da Kanada'nın ve İnuit'in ortak mirası.",
+  "file": "audio/lines/S59_0.wav",
+  "duration": 3.709
+ },
+ "S59_1": {
+  "scene": "S59",
+  "index": 1,
+  "text": "Alanı Gjoa Haven'lı İnuit koruyucular gözetliyor.",
+  "tts": "Alanı Coa Heyvın'lı İnuit koruyucular gözetliyor.",
+  "file": "audio/lines/S59_1.wav",
+  "duration": 2.89
+ },
+ "S59_2": {
+  "scene": "S59",
+  "index": 2,
+  "text": "Dalgıçlar her yıl yeni eserler çıkarıyor.",
+  "tts": "Dalgıçlar her yıl yeni eserler çıkarıyor.",
+  "file": "audio/lines/S59_2.wav",
+  "duration": 2.568
+ },
+ "S59_3": {
+  "scene": "S59",
+  "index": 3,
+  "text": "DNA analizleri de mürettebattan birkaç kişiye isimlerini geri verdi.",
+  "tts": "DNA analizleri de mürettebattan birkaç kişiye isimlerini geri verdi.",
+  "file": "audio/lines/S59_3.wav",
+  "duration": 4.098
+ },
+ "S59_4": {
+  "scene": "S59",
+  "index": 4,
+  "text": "İki bin yirmi dörtte bunlardan biri, Kaptan James Fitzjames oldu.",
+  "tts": "İki bin yirmi dörtte bunlardan biri, Kaptan Ceyms Fitsceyms oldu.",
+  "file": "audio/lines/S59_4.wav",
+  "duration": 4.114
+ },
+ "S60_0": {
+  "scene": "S60",
+  "index": 0,
+  "text": "Saati yeniden çeviriyorum.",
+  "tts": "Saati yeniden çeviriyorum.",
+  "file": "audio/lines/S60_0.wav",
+  "duration": 1.499
+ },
+ "S60_1": {
+  "scene": "S60",
+  "index": 1,
+  "text": "Buz, kızaklar, mektuplar.",
+  "tts": "Buz, kızaklar, mektuplar.",
+  "file": "audio/lines/S60_1.wav",
+  "duration": 2.041
+ },
+ "S60_2": {
+  "scene": "S60",
+  "index": 2,
+  "text": "Hepsi geride kalıyor.",
+  "tts": "Hepsi geride kalıyor.",
+  "file": "audio/lines/S60_2.wav",
+  "duration": 1.187
+ },
+ "S61_0": {
+  "scene": "S61",
+  "index": 0,
+  "text": "Franklin seferi bir başarısızlık hikâyesi olarak anılıyor.",
+  "tts": "Frenklin seferi bir başarısızlık hikâyesi olarak anılıyor.",
+  "file": "audio/lines/S61_0.wav",
+  "duration": 3.286
+ },
+ "S61_1": {
+  "scene": "S61",
+  "index": 1,
+  "text": "Ama belki asıl ders başka.",
+  "tts": "Ama belki asıl ders başka.",
+  "file": "audio/lines/S61_1.wav",
+  "duration": 1.778
+ },
+ "S61_2": {
+  "scene": "S61",
+  "index": 2,
+  "text": "En gelişmiş teknoloji, en sağlam gemiler, üç yıllık erzak.",
+  "tts": "En gelişmiş teknoloji, en sağlam gemiler, üç yıllık erzak.",
+  "file": "audio/lines/S61_2.wav",
+  "duration": 4.079
+ },
+ "S61_3": {
+  "scene": "S61",
+  "index": 3,
+  "text": "Hiçbiri, o toprakları tanıyanları dinlemenin yerini tutmadı.",
+  "tts": "Hiçbiri, o toprakları tanıyanları dinlemenin yerini tutmadı.",
+  "file": "audio/lines/S61_3.wav",
+  "duration": 3.58
+ },
+ "S62_0": {
+  "scene": "S62",
+  "index": 0,
+  "text": "Yüz altmış yıl boyunca cevabın bir kısmı İnuit'in hikâyelerindeydi.",
+  "tts": "Yüz altmış yıl boyunca cevabın bir kısmı İnuit'in hikâyelerindeydi.",
+  "file": "audio/lines/S62_0.wav",
+  "duration": 4.192
+ },
+ "S62_1": {
+  "scene": "S62",
+  "index": 1,
+  "text": "Sadece birinin dinlemesini bekliyordu.",
+  "tts": "Sadece birinin dinlemesini bekliyordu.",
+  "file": "audio/lines/S62_1.wav",
+  "duration": 2.251
+ },
+ "S63_0": {
+  "scene": "S63",
+  "index": 0,
+  "text": "Ve hâlâ cevapsız sorular var.",
+  "tts": "Ve hâlâ cevapsız sorular var.",
+  "file": "audio/lines/S63_0.wav",
+  "duration": 1.853
+ },
+ "S63_1": {
+  "scene": "S63",
+  "index": 1,
+  "text": "Belki gemilerin içinde, çamurun altında, seferin kayıp kayıtları duruyor.",
+  "tts": "Belki gemilerin içinde, çamurun altında, seferin kayıp kayıtları duruyor.",
+  "file": "audio/lines/S63_1.wav",
+  "duration": 4.551
+ },
+ "S63_2": {
+  "scene": "S63",
+  "index": 2,
+  "text": "Belki bir gün, o yüz yirmi dokuz kişinin son günlerini kendi kelimeleriyle okuyacağız.",
+  "tts": "Belki bir gün, o yüz yirmi dokuz kişinin son günlerini kendi kelimeleriyle okuyacağız.",
+  "file": "audio/lines/S63_2.wav",
+  "duration": 5.065
+ },
+ "S64_0": {
+  "scene": "S64",
+  "index": 0,
+  "text": "Ben bir zaman yolcusuyum.",
+  "tts": "Ben bir zaman yolcusuyum.",
+  "file": "audio/lines/S64_0.wav",
+  "duration": 1.405
+ },
+ "S64_1": {
+  "scene": "S64",
+  "index": 1,
+  "text": "Bir sonraki yolculukta sizi başka bir gizemin içine götüreceğim.",
+  "tts": "Bir sonraki yolculukta sizi başka bir gizemin içine götüreceğim.",
+  "file": "audio/lines/S64_1.wav",
+  "duration": 3.544
+ },
+ "S64_2": {
+  "scene": "S64",
+  "index": 2,
+  "text": "Bir Garip Tarih'e hoş geldiniz.",
+  "tts": "Bir Garip Tarih'e hoş geldiniz.",
+  "file": "audio/lines/S64_2.wav",
+  "duration": 1.894
+ }
+}
