@@ -29,6 +29,96 @@ TelegramDownloader = Callable[[str, Path], Awaitable[Path]]
 TELEGRAM_VIDEO_LIMIT = 48 * 1024 * 1024
 
 
+async def insert_interlude(
+    video: Path,
+    spec: dict[str, object],
+    lines: list,  # list[LineTiming]
+    still: Path,
+    workdir: Path,
+    telegram: TelegramDownloader | None,
+    width: int,
+    height: int,
+    fps: int,
+) -> float:
+    """Cut ``video`` after a narration line and splice in a few seconds of music alone.
+
+    The inserted clip is ``still`` with a slow push-in and a caption; the narration and
+    the background bed fade out before it and back in after it. Returns the added seconds.
+    """
+    from PIL import Image, ImageDraw, ImageFont
+
+    after = int(spec.get("after_line", 0))  # type: ignore[arg-type]
+    timing = next((t for t in lines if t.index == after - 1), None)
+    if timing is None:
+        raise ValueError(f"Ara müzik: {after}. satır bulunamadı")
+    cut = round(float(timing.end) + 0.25, 3)
+    seconds = float(spec.get("seconds", 5.0))  # type: ignore[arg-type]
+    start = float(spec.get("start", 0.0))  # type: ignore[arg-type]
+    src = str(spec.get("audio", ""))
+    kind, _, ref = src.partition(":")
+    if kind == "file":
+        audio = Path(ref)
+    elif kind == "url":
+        audio = workdir / "interlude_src"
+        audio.write_bytes(await download_image(ref))
+    else:
+        raise ValueError(f"Ara müzik kaynağı anlaşılamadı: {src}")
+
+    # still frame with caption (drawn with PIL so Turkish letters always render)
+    im = Image.open(still).convert("RGB")
+    scale = max(width * 1.12 / im.width, height * 1.12 / im.height)
+    im = im.resize((int(im.width * scale), int(im.height * scale)), Image.LANCZOS)
+    left, top = (im.width - int(width * 1.12)) // 2, (im.height - int(height * 1.12)) // 2
+    im = im.crop((left, top, left + int(width * 1.12), top + int(height * 1.12)))
+    caption = str(spec.get("caption", ""))
+    if caption:
+        d = ImageDraw.Draw(im, "RGBA")
+        font_path = Path(__file__).resolve().parent.parent / "assets" / "fonts" / "Poppins-Bold.ttf"
+        size = int(im.width * 0.045)
+        font = ImageFont.truetype(str(font_path), size)
+        rows = caption.split("\n")
+        y = int(im.height * 0.70)
+        for row in rows:
+            tw = d.textlength(row, font=font)
+            x = (im.width - tw) / 2
+            d.rounded_rectangle(
+                [x - size * 0.6, y - size * 0.35, x + tw + size * 0.6, y + size * 1.25],
+                radius=size // 2,
+                fill=(10, 10, 10, 170),
+            )
+            d.text((x, y), row, font=font, fill=(255, 236, 190))
+            y += int(size * 1.9)
+    still_png = workdir / "interlude.png"
+    im.save(still_png)
+
+    clip = workdir / "interlude.mp4"
+    frames = int(round(seconds * fps))
+    fade = min(0.6, seconds / 4)
+    _ffmpeg(
+        "-loop", "1", "-i", str(still_png),
+        "-ss", f"{start}", "-t", f"{seconds}", "-i", str(audio),
+        "-filter_complex",
+        f"[0:v]zoompan=z='1+0.06*on/{frames}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+        f":d={frames}:s={width}x{height}:fps={fps},format=yuv420p[v];"
+        f"[1:a]aformat=sample_rates=48000:channel_layouts=stereo,"
+        f"afade=t=in:d={fade},afade=t=out:st={seconds - fade}:d={fade},volume=1.4[a]",
+        "-map", "[v]", "-map", "[a]", "-t", f"{seconds}",
+        "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-c:a", "aac", "-b:a", "192k",
+        str(clip),
+    )
+    enc = ["-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
+           "-r", str(fps), "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2"]
+    head, tail = workdir / "part_a.mp4", workdir / "part_b.mp4"
+    _ffmpeg("-i", str(video), "-t", f"{cut}", "-af", f"afade=t=out:st={cut - 0.3}:d=0.3", *enc, str(head))
+    _ffmpeg("-ss", f"{cut}", "-i", str(video), "-af", "afade=t=in:d=0.3", *enc, str(tail))
+    lst = workdir / "interlude_concat.txt"
+    lst.write_text("".join(f"file '{p}'\n" for p in (head, clip, tail)), encoding="utf-8")
+    joined = workdir / "final_joined.mp4"
+    _ffmpeg("-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", "-movflags", "+faststart", str(joined))
+    joined.replace(video)
+    return seconds
+
+
 @dataclass(slots=True)
 class RenderOutput:
     video: Path
@@ -170,7 +260,8 @@ async def render_project(
                 "aday seç, sonra Tekrar dene."
             ) from exc
     focus = {i: (project.visuals[i].focus_x, project.visuals[i].focus_y) for i in used}
-    visuals = prepare_visuals(paths, focus)
+    vivid = {i for i in used if project.visuals[i].keep_color}
+    visuals = prepare_visuals(paths, focus, vivid)
 
     await say(f"🎙 Seslendirme ({tts.name})")
     voice = await build_voice_track(project.lines, tts, aligner=aligner)
@@ -249,6 +340,20 @@ async def render_project(
         "+faststart",
         str(video),
     )
+
+    if project.interlude:
+        await say("🎻 Ara müzik ekleniyor")
+        vis_i = int(project.interlude.get("visual", -1))
+        if vis_i in paths:
+            still = paths[vis_i]
+        else:
+            still = await fetch_visual(
+                project.visuals[vis_i].source, img_dir / f"{vis_i + 1}.jpg", telegram
+            )
+        extra = await insert_interlude(
+            video, project.interlude, voice.lines, still, workdir, telegram, width, height, fps
+        )
+        total += extra
 
     preview = workdir / "preview.mp4"
     _ffmpeg(

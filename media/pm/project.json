@@ -1,0 +1,327 @@
+{
+ "topic": "Padişahların meslekleri",
+ "lines": [
+  {
+   "narration": "Muhteşem Yüzyıl'da Kanuni'yi hep tahtta ve savaş meydanında gördük.",
+   "caption": "",
+   "visual": 0,
+   "kicker": "KANUNİ SULTAN SÜLEYMAN",
+   "era": "gold",
+   "card": ""
+  },
+  {
+   "narration": "Ama gerçek Kanuni'nin bir de gizli mesleği vardı.",
+   "caption": "",
+   "visual": 1,
+   "kicker": "",
+   "era": "gold",
+   "card": ""
+  },
+  {
+   "narration": "Kuyumculuk.",
+   "caption": "",
+   "visual": 1,
+   "kicker": "",
+   "era": "gold",
+   "card": "KUYUMCU"
+  },
+  {
+   "narration": "Üç kıtaya hükmeden bu sultan, aynı zamanda usta bir kuyumcuydu.",
+   "caption": "",
+   "visual": 0,
+   "kicker": "",
+   "era": "gold",
+   "card": ""
+  },
+  {
+   "narration": "Üstelik sarayda bu tek örnek değildi.",
+   "caption": "",
+   "visual": 2,
+   "kicker": "",
+   "era": "gold",
+   "card": ""
+  },
+  {
+   "narration": "Üçüncü Selim, tahtta otururken bir yandan da beste yapıyordu.",
+   "caption": "III. Selim, tahtta otururken bir yandan da beste yapıyordu.",
+   "visual": 3,
+   "kicker": "III. SELİM",
+   "era": "gold",
+   "card": ""
+  },
+  {
+   "narration": "On dört makam.",
+   "caption": "14 makam",
+   "visual": 3,
+   "kicker": "",
+   "era": "gold",
+   "card": "14 MAKAM"
+  },
+  {
+   "narration": "Türk müziğine tam on dört yeni makam kazandırdı. Üçü bugün hâlâ çalınıyor.",
+   "caption": "Türk müziğine tam 14 yeni makam kazandırdı. Üçü bugün hâlâ çalınıyor.",
+   "visual": 4,
+   "kicker": "",
+   "era": "gold",
+   "card": ""
+  },
+  {
+   "narration": "Ney ve tambur çalıyordu. Bugün ondan kalan altmış dört eser biliniyor.",
+   "caption": "Ney ve tambur çalıyordu. Bugün ondan kalan 64 eser biliniyor.",
+   "visual": 3,
+   "kicker": "",
+   "era": "gold",
+   "card": ""
+  },
+  {
+   "narration": "Peki ya İkinci Abdülhamid?",
+   "caption": "Peki ya II. Abdülhamid?",
+   "visual": 5,
+   "kicker": "II. ABDÜLHAMİD",
+   "era": "old",
+   "card": ""
+  },
+  {
+   "narration": "O, Yıldız Sarayı'nda kendine bir marangoz atölyesi kurdu.",
+   "caption": "",
+   "visual": 12,
+   "kicker": "YILDIZ SARAYI",
+   "era": "neutral",
+   "card": ""
+  },
+  {
+   "narration": "Özellikle ince ahşap oymacılığında ustaydı.",
+   "caption": "",
+   "visual": 10,
+   "kicker": "",
+   "era": "gold",
+   "card": ""
+  },
+  {
+   "narration": "Elleriyle yaptığı mobilyalar bugün hâlâ üç yerde duruyor.",
+   "caption": "",
+   "visual": 6,
+   "kicker": "",
+   "era": "neutral",
+   "card": ""
+  },
+  {
+   "narration": "İlki, Yıldız Sarayı'nın kendisi.",
+   "caption": "",
+   "visual": 7,
+   "kicker": "",
+   "era": "neutral",
+   "card": ""
+  },
+  {
+   "narration": "İkincisi, hemen yanındaki Şale Köşkü.",
+   "caption": "",
+   "visual": 8,
+   "kicker": "",
+   "era": "neutral",
+   "card": ""
+  },
+  {
+   "narration": "Üçüncüsü de Boğaz'ın karşı yakasında, Beylerbeyi Sarayı.",
+   "caption": "",
+   "visual": 9,
+   "kicker": "",
+   "era": "neutral",
+   "card": ""
+  },
+  {
+   "narration": "Tahttan indirildikten sonra bile, Beylerbeyi'nde marangozluğu bırakmadı.",
+   "caption": "",
+   "visual": 11,
+   "kicker": "BEYLERBEYİ SARAYI",
+   "era": "gold",
+   "card": ""
+  },
+  {
+   "narration": "Yani bir sarayda eski bir masa görürseniz, iyi bakın.",
+   "caption": "",
+   "visual": 11,
+   "kicker": "",
+   "era": "gold",
+   "card": ""
+  },
+  {
+   "narration": "Onu bir padişah yapmış olabilir.",
+   "caption": "",
+   "visual": 5,
+   "kicker": "",
+   "era": "old",
+   "card": ""
+  }
+ ],
+ "visuals": [
+  {
+   "description": "Kanuni Sultan Süleyman portresi",
+   "query": "",
+   "source": "file:media/pm/kanuni.jpg",
+   "focus_x": 0.45,
+   "focus_y": 0.45,
+   "attribution": "Cristofano dell'Altissimo, Kanuni Sultan Süleyman (16. yy), kamu malı",
+   "candidates": [],
+   "keep_color": false
+  },
+  {
+   "description": "Kanuni, yüz yakın plan",
+   "query": "",
+   "source": "file:media/pm/kanuni.jpg",
+   "focus_x": 0.35,
+   "focus_y": 0.55,
+   "attribution": "Cristofano dell'Altissimo, kamu malı",
+   "candidates": [],
+   "keep_color": false
+  },
+  {
+   "description": "III. Selim tahtta, Topkapı",
+   "query": "",
+   "source": "file:media/pm/selim3-tahta.jpg",
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "attribution": "Konstantin Kapıdağlı, III. Selim'in cülus töreni, kamu malı",
+   "candidates": [],
+   "keep_color": false
+  },
+  {
+   "description": "III. Selim portresi",
+   "query": "",
+   "source": "file:media/pm/selim3.jpg",
+   "focus_x": 0.5,
+   "focus_y": 0.4,
+   "attribution": "Konstantin Kapıdağlı, III. Selim portresi, kamu malı",
+   "candidates": [],
+   "keep_color": false
+  },
+  {
+   "description": "III. Selim portresi",
+   "query": "",
+   "source": "file:media/pm/selim3-b.jpg",
+   "focus_x": 0.5,
+   "focus_y": 0.35,
+   "attribution": "Joseph Warnia-Zarzecki, III. Selim (1850), kamu malı",
+   "candidates": [],
+   "keep_color": false
+  },
+  {
+   "description": "II. Abdülhamid",
+   "query": "",
+   "source": "file:media/pm/abdulhamid.jpg",
+   "focus_x": 0.5,
+   "focus_y": 0.3,
+   "attribution": "Abdullah Frères, II. Abdülhamid (renklendirilmiş), kamu malı",
+   "candidates": [],
+   "keep_color": false
+  },
+  {
+   "description": "Harita: üç saray",
+   "query": "",
+   "source": "file:media/pm/harita-all.jpg",
+   "focus_x": 0.5,
+   "focus_y": 0.4,
+   "attribution": "Harita: Bir Garip Tarih (Natural Earth verisi)",
+   "candidates": [],
+   "keep_color": true
+  },
+  {
+   "description": "Harita: Yıldız Sarayı",
+   "query": "",
+   "source": "file:media/pm/harita-yildiz-foto.jpg",
+   "focus_x": 0.5,
+   "focus_y": 0.55,
+   "attribution": "Harita: Bir Garip Tarih; fotoğraf: Chapultepec, CC BY-SA 4.0",
+   "candidates": [],
+   "keep_color": true
+  },
+  {
+   "description": "Harita: Şale Köşkü",
+   "query": "",
+   "source": "file:media/pm/harita-sale-foto.jpg",
+   "focus_x": 0.5,
+   "focus_y": 0.55,
+   "attribution": "Harita: Bir Garip Tarih; fotoğraf: Dosseman, CC BY-SA 4.0",
+   "candidates": [],
+   "keep_color": true
+  },
+  {
+   "description": "Harita: Beylerbeyi Sarayı",
+   "query": "",
+   "source": "file:media/pm/harita-beylerbeyi-foto.jpg",
+   "focus_x": 0.5,
+   "focus_y": 0.55,
+   "attribution": "Harita: Bir Garip Tarih; fotoğraf: Nushirevan11, GFDL",
+   "candidates": [],
+   "keep_color": true
+  },
+  {
+   "description": "Şale Köşkü ahşap oymaları",
+   "query": "",
+   "source": "file:media/pm/sale-8164.jpg",
+   "focus_x": 0.5,
+   "focus_y": 0.4,
+   "attribution": "Dosseman, CC BY-SA 4.0",
+   "candidates": [],
+   "keep_color": false
+  },
+  {
+   "description": "Beylerbeyi Sarayı, II. Abdülhamid'in çalışma odası",
+   "query": "",
+   "source": "file:media/pm/beylerbeyi-calisma.jpg",
+   "focus_x": 0.45,
+   "focus_y": 0.6,
+   "attribution": "Nushirevan11, GFDL",
+   "candidates": [],
+   "keep_color": false
+  },
+  {
+   "description": "Harita: Yıldız Korusu",
+   "query": "",
+   "source": "file:media/pm/harita-yildiz.jpg",
+   "focus_x": 0.3,
+   "focus_y": 0.3,
+   "attribution": "Harita: Bir Garip Tarih",
+   "candidates": [],
+   "keep_color": true
+  }
+ ],
+ "title": "Dünyanın En Güçlü Adamı, Boş Vaktinde Kuyumculuk Yapıyordu",
+ "description": "Muhteşem Yüzyıl'da Kanuni'yi hep tahtta gördük. Ama Kanuni usta bir kuyumcuydu. III. Selim Türk müziğine 14 makam kazandırdı, II. Abdülhamid ise Yıldız Sarayı'nda kendi marangoz atölyesini kurdu. Yaptığı mobilyalar bugün hâlâ Yıldız, Şale Köşkü ve Beylerbeyi'nde.\n\nAra müzik: Hüseyni Saz Semaisi, Hafız Kemal Bey (kemençe) ve Hayriye Hanım (ud), 20. yüzyıl başı kaydı, kamu malı (Wikimedia Commons).\nGörseller: Wikimedia Commons (Dosseman CC BY-SA 4.0, Chapultepec CC BY-SA 4.0, Nushirevan11 GFDL; portreler kamu malı). Harita: Natural Earth.\n\n#shorts #tarih #osmanlı #kanuni #abdülhamid #padişah #muhteşemyüzyıl #birgariptarih",
+ "tags": [
+  "padişahların meslekleri",
+  "kanuni sultan süleyman",
+  "kuyumcu",
+  "III. Selim",
+  "makam",
+  "II. Abdülhamid",
+  "marangoz",
+  "Yıldız Sarayı",
+  "Beylerbeyi Sarayı",
+  "Şale Köşkü",
+  "muhteşem yüzyıl",
+  "osmanlı",
+  "tarih",
+  "shorts",
+  "bir garip tarih"
+ ],
+ "pinned_comment": "Padişah olsaydınız hangi zanaatı öğrenirdiniz?",
+ "thumbnail_text": "PADİŞAH AMA KUYUMCU",
+ "thumbnail_visual": 0,
+ "status": "draft",
+ "chat_id": 0,
+ "youtube_id": "",
+ "scheduled_at": "",
+ "music": "tarihi",
+ "interlude": {
+  "after_line": 8,
+  "audio": "file:media/pm/husseyni.ogg",
+  "start": 2.0,
+  "seconds": 5.5,
+  "visual": 4,
+  "caption": "Bir Osmanlı makam eseri\nHüseyni Saz Semaisi · 1900'ler kaydı"
+ },
+ "error": "",
+ "id": "a2bdc046a7",
+ "created_at": 1797667635.4192753
+}

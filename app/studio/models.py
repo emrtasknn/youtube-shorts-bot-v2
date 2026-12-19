@@ -58,6 +58,7 @@ class Visual:
     focus_y: float | None = None
     attribution: str = ""
     candidates: list[Candidate] = field(default_factory=list)
+    keep_color: bool = False  # skip the colour muting (maps, graphics made for the video)
 
     @property
     def filled(self) -> bool:
@@ -116,6 +117,10 @@ class Project:
     # background music: "" = a library track (procedural if none), "off", "procedural",
     # or part of a track's file name; see app/studio/render/music.py
     music: str = ""
+    # optional pause in the narration where a piece of music plays on its own:
+    # {"after_line": 1-based line, "audio": "file:<path>" or "url:<https>", "start": s,
+    #  "seconds": s, "visual": index into visuals, "caption": text shown on screen}
+    interlude: dict[str, Any] = field(default_factory=dict)
     error: str = ""
     id: str = field(default_factory=lambda: uuid.uuid4().hex[:10])
     created_at: float = field(default_factory=time.time)
@@ -165,6 +170,7 @@ class Project:
                 focus_y=v.get("focus_y"),
                 attribution=str(v.get("attribution", "")),
                 candidates=[Candidate(**c) for c in v.get("candidates", [])],
+                keep_color=bool(v.get("keep_color", False)),
             )
             for v in data.get("visuals", [])
         ]
@@ -194,6 +200,7 @@ class Project:
             youtube_id=str(data.get("youtube_id", "")),
             scheduled_at=str(data.get("scheduled_at", "")),
             music=str(data.get("music", "")),
+            interlude=dict(data.get("interlude") or {}),
             error=str(data.get("error", "")),
             id=str(data.get("id") or uuid.uuid4().hex[:10]),
             created_at=float(data.get("created_at", time.time())),

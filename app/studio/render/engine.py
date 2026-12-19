@@ -93,14 +93,18 @@ class Visuals:
 
 
 def prepare_visuals(
-    paths: dict[int, Path], focus: dict[int, tuple[float | None, float | None]]
+    paths: dict[int, Path],
+    focus: dict[int, tuple[float | None, float | None]],
+    keep_color: set[int] | None = None,
 ) -> Visuals:
     images: dict[int, F32] = {}
     info: dict[int, ImageInfo] = {}
     for idx, p in paths.items():
         img = load_image(p, grayscale=False)
         sat = float(np.mean(np.std(img, axis=2)))
-        if sat < 0.06:  # treat near-monochrome archive photos as true B&W
+        if keep_color and idx in keep_color:
+            pass
+        elif sat < 0.06:  # treat near-monochrome archive photos as true B&W
             img = np.repeat(img.mean(axis=2, keepdims=True), 3, axis=2)
         else:  # mute colours so archive + colour photos sit together
             g = img.mean(axis=2, keepdims=True)
