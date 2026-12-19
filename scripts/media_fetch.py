@@ -46,10 +46,13 @@ for line in os.environ["QUERIES"].splitlines():
         title, _, name = arg.partition("->")
         i = info(title.strip(), 2000)
         url = i.get("thumb") if i.get("w") and i["w"] > 2000 and i.get("mime", "").startswith("image") else i.get("url")
-        try:
-            data = urllib.request.urlopen(urllib.request.Request(url, headers=H), timeout=120).read()
-            open("media/" + name.strip(), "wb").write(data); i["saved"] = name.strip(); i["bytes"] = len(data)
-        except Exception as e:
-            i["error"] = str(e)
+        for k in range(5):
+            try:
+                time.sleep(3)
+                data = urllib.request.urlopen(urllib.request.Request(url, headers=H), timeout=120).read()
+                dest = "media/" + name.strip(); os.makedirs(os.path.dirname(dest), exist_ok=True)
+                open(dest, "wb").write(data); i["saved"] = name.strip(); i["bytes"] = len(data); i.pop("error", None); break
+            except Exception as e:
+                i["error"] = str(e); time.sleep(10 * (k + 1))
         out.append(i)
 print("MEDIA_RESULT " + json.dumps(out, ensure_ascii=False))
