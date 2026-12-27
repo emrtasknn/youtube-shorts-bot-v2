@@ -1,0 +1,466 @@
+{
+ "S01_00_0": {
+  "scene": "S01",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "Yüzlerce insan dans ediyor ve hiçbiri duramıyor.",
+  "dur": 2.675
+ },
+ "S01_01_0": {
+  "scene": "S01",
+  "line": 1,
+  "k": 0,
+  "spk": "N",
+  "text": "Şimdi benim ayağım da yere vuruyor.",
+  "dur": 1.672
+ },
+ "S01_01_1": {
+  "scene": "S01",
+  "line": 1,
+  "k": 1,
+  "spk": "N",
+  "text": "Bir, iki, üç.",
+  "dur": 1.341
+ },
+ "S01_01_2": {
+  "scene": "S01",
+  "line": 1,
+  "k": 2,
+  "spk": "N",
+  "text": "Ona durmasını söylüyorum. Durmuyor.",
+  "dur": 1.949
+ },
+ "S01_02_0": {
+  "scene": "S01",
+  "line": 2,
+  "k": 0,
+  "spk": "N",
+  "text": "Davullar, gaydalar, sıçrayan bir kalabalık.",
+  "dur": 2.736
+ },
+ "S01_02_1": {
+  "scene": "S01",
+  "line": 2,
+  "k": 1,
+  "spk": "N",
+  "text": "Hiçbirinin yüzü gülmüyor.",
+  "dur": 1.285
+ },
+ "S01_03_0": {
+  "scene": "S01",
+  "line": 3,
+  "k": 0,
+  "spk": "N",
+  "text": "Düşmesin diye kolundan tuttuğum kadın, kulağıma fısıldıyor.",
+  "dur": 3.303
+ },
+ "S01_04_0": {
+  "scene": "S01",
+  "line": 4,
+  "k": 0,
+  "spk": "P",
+  "text": "Ne olur, müziği durdurun.",
+  "dur": 2.067
+ },
+ "S01_05_0": {
+  "scene": "S01",
+  "line": 5,
+  "k": 0,
+  "spk": "N",
+  "text": "Kimse durdurmuyor. Çünkü bu şehirde müzik, ilaç diye yazıldı.",
+  "dur": 3.804
+ },
+ "S02_00_0": {
+  "scene": "S02",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "Odamdayım. Yerde yatıyorum.",
+  "dur": 1.617
+ },
+ "S02_01_0": {
+  "scene": "S02",
+  "line": 1,
+  "k": 0,
+  "spk": "N",
+  "text": "Ayağımda, bana ait olmayan bir çift kırmızı ayakkabı var.",
+  "dur": 3.259
+ },
+ "S02_01_1": {
+  "scene": "S02",
+  "line": 1,
+  "k": 1,
+  "spk": "N",
+  "text": "Avucumdaki saat durmuş.",
+  "dur": 1.492
+ },
+ "S02_02_0": {
+  "scene": "S02",
+  "line": 2,
+  "k": 0,
+  "spk": "N",
+  "text": "Ben bir zaman yolcusuyum.",
+  "dur": 1.323
+ },
+ "S02_02_1": {
+  "scene": "S02",
+  "line": 2,
+  "k": 1,
+  "spk": "N",
+  "text": "Bin beş yüz on sekiz yılına, bir sorunun cevabını bulmaya gitmiştim.",
+  "dur": 3.832
+ },
+ "S02_02_2": {
+  "scene": "S02",
+  "line": 2,
+  "k": 2,
+  "spk": "N",
+  "text": "Strazburg'da insanlar dans etmeye başlamış ve duramamıştı.",
+  "dur": 3.23
+ },
+ "S02_03_0": {
+  "scene": "S02",
+  "line": 3,
+  "k": 0,
+  "spk": "N",
+  "text": "Beş yüz yıldır kimse nedenini kesin olarak bilmiyor.",
+  "dur": 2.67
+ },
+ "S02_04_0": {
+  "scene": "S02",
+  "line": 4,
+  "k": 0,
+  "spk": "N",
+  "text": "Giderken kendime tek bir kural koymuştum: Ne olursa olsun, dans etme.",
+  "dur": 4.242
+ },
+ "S02_04_1": {
+  "scene": "S02",
+  "line": 4,
+  "k": 1,
+  "spk": "N",
+  "text": "O kuralı bozdum.",
+  "dur": 0.876
+ },
+ "S02_04_2": {
+  "scene": "S02",
+  "line": 4,
+  "k": 2,
+  "spk": "N",
+  "text": "Ve galiba bir şeyi gözden kaçırdım.",
+  "dur": 1.991
+ },
+ "S02_05_0": {
+  "scene": "S02",
+  "line": 5,
+  "k": 0,
+  "spk": "N",
+  "text": "En baştan anlatacağım.",
+  "dur": 1.139
+ },
+ "S02_05_1": {
+  "scene": "S02",
+  "line": 5,
+  "k": 1,
+  "spk": "N",
+  "text": "Siz de dikkatli dinleyin, çünkü benim göremediğimi belki siz görürsünüz.",
+  "dur": 3.916
+ },
+ "S02_06_0": {
+  "scene": "S02",
+  "line": 6,
+  "k": 0,
+  "spk": "N",
+  "text": "Bu yolculuklarda yanımda olmak isterseniz, kanala abone olun.",
+  "dur": 3.22
+ },
+ "S03_00_0": {
+  "scene": "S03",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "Temmuz sıcağı yüzüme çarptı.",
+  "dur": 1.67
+ },
+ "S03_00_1": {
+  "scene": "S03",
+  "line": 0,
+  "k": 1,
+  "spk": "N",
+  "text": "Dar bir sokakta insanlar toplanmıştı.",
+  "dur": 2.107
+ },
+ "S03_00_2": {
+  "scene": "S03",
+  "line": 0,
+  "k": 2,
+  "spk": "N",
+  "text": "Gülüyor, alkış tutuyorlardı. Aralarından baktım.",
+  "dur": 3.022
+ },
+ "S03_01_0": {
+  "scene": "S03",
+  "line": 1,
+  "k": 0,
+  "spk": "N",
+  "text": "Bir kadın dans ediyordu.",
+  "dur": 1.293
+ },
+ "S03_01_1": {
+  "scene": "S03",
+  "line": 1,
+  "k": 1,
+  "spk": "N",
+  "text": "Komşuları ona Frau Troffea diyordu.",
+  "dur": 2.024
+ },
+ "S03_01_2": {
+  "scene": "S03",
+  "line": 1,
+  "k": 2,
+  "spk": "N",
+  "text": "Dönüyor, sıçrıyor, kollarını savuruyordu.",
+  "dur": 2.45
+ },
+ "S03_01_3": {
+  "scene": "S03",
+  "line": 1,
+  "k": 3,
+  "spk": "N",
+  "text": "Kocası yanı başında yalvarıyordu.",
+  "dur": 1.686
+ },
+ "S03_02_0": {
+  "scene": "S03",
+  "line": 2,
+  "k": 0,
+  "spk": "H",
+  "text": "Yeter artık! Eve gel.",
+  "dur": 1.373
+ },
+ "S03_03_0": {
+  "scene": "S03",
+  "line": 3,
+  "k": 0,
+  "spk": "N",
+  "text": "Ben de gülümsedim.",
+  "dur": 0.918
+ },
+ "S03_03_1": {
+  "scene": "S03",
+  "line": 3,
+  "k": 1,
+  "spk": "N",
+  "text": "Sonra bir şeyin eksik olduğunu fark ettim.",
+  "dur": 2.039
+ },
+ "S03_04_0": {
+  "scene": "S03",
+  "line": 4,
+  "k": 0,
+  "spk": "N",
+  "text": "Müzik yoktu.",
+  "dur": 0.712
+ },
+ "S03_05_0": {
+  "scene": "S03",
+  "line": 5,
+  "k": 0,
+  "spk": "N",
+  "text": "Hava karardığında, kadın olduğu yere yığıldı ve uyudu.",
+  "dur": 2.898
+ },
+ "S03_05_1": {
+  "scene": "S03",
+  "line": 5,
+  "k": 1,
+  "spk": "N",
+  "text": "Herkes meselenin kapandığını sandı.",
+  "dur": 1.918
+ },
+ "S03_06_0": {
+  "scene": "S03",
+  "line": 6,
+  "k": 0,
+  "spk": "N",
+  "text": "Sabah, aynı sokaktan bir ses geldi.",
+  "dur": 2.294
+ },
+ "S03_07_0": {
+  "scene": "S03",
+  "line": 7,
+  "k": 0,
+  "spk": "N",
+  "text": "Taşa vuran bir çift ayak.",
+  "dur": 1.298
+ },
+ "S04_00_0": {
+  "scene": "S04",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "Kitapları masaya yığdım.",
+  "dur": 1.267
+ },
+ "S04_00_1": {
+  "scene": "S04",
+  "line": 0,
+  "k": 1,
+  "spk": "N",
+  "text": "Bir sebep arıyordum.",
+  "dur": 1.031
+ },
+ "S04_01_0": {
+  "scene": "S04",
+  "line": 1,
+  "k": 0,
+  "spk": "N",
+  "text": "İlk şüpheli bir küftü.",
+  "dur": 1.177
+ },
+ "S04_01_1": {
+  "scene": "S04",
+  "line": 1,
+  "k": 1,
+  "spk": "N",
+  "text": "Çavdarda yetişir, ekmeğe karışır, insana olmayan şeyler gösterir.",
+  "dur": 3.894
+ },
+ "S04_02_0": {
+  "scene": "S04",
+  "line": 2,
+  "k": 0,
+  "spk": "N",
+  "text": "Kulağa mantıklı geliyordu.",
+  "dur": 1.32
+ },
+ "S04_03_0": {
+  "scene": "S04",
+  "line": 3,
+  "k": 0,
+  "spk": "N",
+  "text": "Ama o küf kasları kilitler.",
+  "dur": 1.636
+ },
+ "S04_03_1": {
+  "scene": "S04",
+  "line": 3,
+  "k": 1,
+  "spk": "N",
+  "text": "İnsanı günlerce dans ettirmez. Üstünü çizdim.",
+  "dur": 2.959
+ },
+ "S04_04_0": {
+  "scene": "S04",
+  "line": 4,
+  "k": 0,
+  "spk": "N",
+  "text": "Mutfakta musluk damlıyordu. Damla. Damla. Damla.",
+  "dur": 3.804
+ },
+ "S04_05_0": {
+  "scene": "S04",
+  "line": 5,
+  "k": 0,
+  "spk": "N",
+  "text": "Kalkıp kapattım. Neden bu kadar rahatsız olduğumu bilmiyordum.",
+  "dur": 3.377
+ },
+ "S05_00_0": {
+  "scene": "S05",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "Altıncı gün, Frau Troffea'yı bir arabaya bindirip şehirden uzağa, Aziz Vitus'un tapınağına yolladılar.",
+  "dur": 5.925
+ },
+ "S05_01_0": {
+  "scene": "S05",
+  "line": 1,
+  "k": 0,
+  "spk": "N",
+  "text": "Derin bir nefes aldım. Bitmişti.",
+  "dur": 2.045
+ },
+ "S05_02_0": {
+  "scene": "S05",
+  "line": 2,
+  "k": 0,
+  "spk": "N",
+  "text": "Arkamı döndüm. Hemen yanımdaki adam dans ediyordu.",
+  "dur": 2.873
+ },
+ "S05_02_1": {
+  "scene": "S05",
+  "line": 2,
+  "k": 1,
+  "spk": "N",
+  "text": "Onun yanında bir kız.",
+  "dur": 1.157
+ },
+ "S05_02_2": {
+  "scene": "S05",
+  "line": 2,
+  "k": 2,
+  "spk": "N",
+  "text": "Köşede iki kişi daha.",
+  "dur": 1.287
+ },
+ "S05_03_0": {
+  "scene": "S05",
+  "line": 3,
+  "k": 0,
+  "spk": "N",
+  "text": "Bir hafta içinde otuzdan fazla kişi olmuşlardı.",
+  "dur": 2.675
+ },
+ "S05_04_0": {
+  "scene": "S05",
+  "line": 4,
+  "k": 0,
+  "spk": "N",
+  "text": "Bir akşam, kapısının önünde kocasıyla oturan bir kadına yol soruyordum. Adı Apolonia'ydı.",
+  "dur": 5.707
+ },
+ "S05_05_0": {
+  "scene": "S05",
+  "line": 5,
+  "k": 0,
+  "spk": "N",
+  "text": "O sırada sokaktan bir gaydacı geçti.",
+  "dur": 2.058
+ },
+ "S05_06_0": {
+  "scene": "S05",
+  "line": 6,
+  "k": 0,
+  "spk": "N",
+  "text": "Kadın yerinden fırladı ve sesin peşinden koştu.",
+  "dur": 2.679
+ },
+ "S05_06_1": {
+  "scene": "S05",
+  "line": 6,
+  "k": 1,
+  "spk": "N",
+  "text": "Kocası arkasından bakakaldı.",
+  "dur": 1.588
+ },
+ "S05_07_0": {
+  "scene": "S05",
+  "line": 7,
+  "k": 0,
+  "spk": "N",
+  "text": "Gaydacı da şaşkındı. Adı Klaus'tu.",
+  "dur": 2.267
+ },
+ "S05_08_0": {
+  "scene": "S05",
+  "line": 8,
+  "k": 0,
+  "spk": "L",
+  "text": "Ben sadece geçiyordum.",
+  "dur": 1.108
+ }
+}
