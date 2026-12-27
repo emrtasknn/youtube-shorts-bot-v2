@@ -7,9 +7,9 @@ A shot is anchored to the line where it starts; it lasts until the next shot sta
 TITLE = "CENGİZ HAN'IN MEZARI"
 SUBTITLE = "1227 · Sırrı Kazan Asker"
 
-TRAV = "a man seen from behind wearing dark brown leather lamellar armor and a fur-trimmed felt hat, face not visible"
+TRAV = "a man seen from behind wearing dark brown leather lamellar armor and a round brown fur Mongol cap with ear flaps, face not visible"
 COAT = "a man seen from behind in a long dark wool greatcoat and scarf, face not visible"
-TEMUR = ("a weathered 13th century Mongol warrior in his forties, thin greying beard, a scar across his left cheek, "
+TEMUR = ("a weathered East Asian Mongolian warrior in his forties, 13th century, thin greying beard, a scar across his left cheek, "
          "brown leather lamellar armor, fur-trimmed felt hat")
 STYLE = "cinematic film still from a historical epic, 35mm anamorphic photography, natural light, realistic, highly detailed"
 WATCH = "an ornate antique brass pocket watch with glowing blue light inside its face"
@@ -31,7 +31,7 @@ SCENES = [
          ("N", "Duruyorum."),
          ("N", "Çünkü burayı bilenlerden biri de benim.")],
   shots=[sh("a01", 0, "looking straight up from the bottom of a deep narrow earthen pit at night, rough dirt walls, silhouettes of mounted Mongol horsemen with torches standing around the rim against a dark starry sky", "in", ["flicker", "embers"]),
-         sh("a02", 0.55, "first-person view of dirty blistered hands gripping a crude wooden shovel in dark soil at the bottom of a pit, orange torchlight", "in", ["flicker", "handheld", "embers"]),
+         sh("a02", 0.55, "first-person view of dirty blistered hands gripping the single long wooden handle of a shovel, its blade pushed into dark soil at the bottom of a pit, orange torchlight", "in", ["flicker", "handheld", "embers"]),
          sh("a03", 1, "wide shot at night of an enormous square burial pit dug in the steppe, surrounded by hundreds of silent Mongol horsemen holding torches, mist, seen from above", "out", ["flicker", "fog", "embers"]),
          sh("a04", 2, f"close-up of {TEMUR}, head bowed, digging in a dark pit, face half lit by orange torchlight", "in", ["flicker", "embers"]),
          sh("a05", 4, f"{TRAV}, standing still at the bottom of a deep dark pit holding a shovel, looking up at horsemen with torches on the rim", "up", ["flicker", "fog", "embers"])]),
@@ -62,8 +62,8 @@ SCENES = [
          sh("c02", 1, "close-up of the face of a brown Mongolian horse looking directly into the camera with a suspicious expression, felt tents behind it, golden dawn light", "in", ["dust"]),
          sh("c03", 2, "epic aerial wide shot of an endless 13th century Mongol army camp, hundreds of round white felt yurts, horses, thin smoke columns, golden dawn, dry steppe and mountains", "right", ["fog", "dust"]),
          sh("map_xia", 2.45, "", "in", [], MAP, kind="map"),
-         sh("c05", 3, "quiet Mongol soldiers sitting silently around a cooking pot in front of felt tents, nobody smiling, worried faces, overcast morning", "left", ["fog"]),
-         sh("c06", 3.5, "a servant carrying a silver tray full of untouched food out of a huge ornate white and gold royal felt tent guarded by two armed Mongol guards", "in", ["dust"]),
+         sh("c05", 3, "quiet Mongolian East Asian soldiers sitting silently around a cooking pot in front of felt tents, nobody smiling, worried faces, overcast morning", "left", ["fog"]),
+         sh("c06", 3.5, "a servant carrying a silver tray full of untouched food out of a huge ornate white and gold royal felt tent guarded by two armed Mongolian East Asian guards", "in", ["dust"]),
          sh("c07", 5, f"portrait of {TEMUR}, glancing nervously to the side, in front of a felt tent, morning light", "in", ["dust"]),
          sh("c08", 7, "interior of a dark luxurious royal felt yurt, an empty golden throne covered with furs, a single beam of light from the roof opening, dust in the air", "in", ["rays", "dustlight"]),
          sh("c09", 9, f"{TRAV}, walking alone between rows of felt tents while soldiers in the distance look away, smoke, low sun", "in", ["fog", "dust"]) ,
@@ -78,11 +78,11 @@ SCENES = [
          ("N", "Temur'a sordum: Herkes nereye gitti?"),
          ("T", "Haber bizden hızlı gidiyor. Bu alayı gören, gördüğünü anlatamaz. Kural bu."),
          ("N", "O günden sonra ufukta her toz bulutu gördüğümde, içimden aynı şeyi söyledim: Ne olur dön. Ne olur bizi görme.")],
-  shots=[sh("d01", 0, "night, long rows of Mongol cavalry soldiers standing silently beside their horses holding torches, breath visible in cold air, felt tents behind", "right", ["flicker", "embers", "fog"]),
+  shots=[sh("d01", 0, "night, long rows of Mongolian East Asian cavalry soldiers standing silently beside their horses holding torches, breath visible in cold air, felt tents behind", "right", ["flicker", "embers", "fog"]),
          sh("d02", 1, "a coffin wrapped in white felt and bound with golden straps on a wooden cart drawn by white horses at night, torchlight, guards standing around it", "in", ["flicker", "embers"]),
-         sh("d03", 1.6, "portrait of a stern old Mongol general on horseback at night, long grey moustache, ornate iron lamellar armor and plumed helmet, torchlight", "in", ["flicker", "embers"]),
+         sh("d03", 1.6, "portrait of a stern old Mongolian East Asian general on horseback at night, long grey moustache, ornate iron lamellar armor and plumed helmet, torchlight", "in", ["flicker", "embers"]),
          sh("map_route", 3, "", "in", [], MAP, kind="map"),
-         sh("d05", 4, "a young Mongol man hiding among rocks and pine trees high on a forested mountain, distant riders searching in the misty valley below", "in", ["fog"]),
+         sh("d05", 4, "a young Mongolian East Asian man hiding among rocks and pine trees high on a forested mountain, distant riders searching in the misty valley below", "in", ["fog"]),
          sh("d06", 5, "epic wide shot of a long column of a thousand Mongol horsemen escorting a white covered cart across an empty endless steppe, dramatic clouds", "left", ["dust", "fog"]),
          sh("d07", 5.55, "an abandoned nomad camp on the steppe, a cooking fire still smoking, an overturned bucket, nobody around, wind blown grass", "in", ["fog", "dust"]),
          sh("d08", 6, f"side portrait of {TEMUR}, riding a horse, looking ahead at the empty steppe, late afternoon light", "in", ["dust"]),
@@ -102,10 +102,10 @@ SCENES = [
   shots=[sh("e01", 0, "a small shepherd boy with about ten sheep standing on a grassy hill at dusk on the Mongolian steppe, seen from a distance, purple evening sky", "in", ["fog"]),
          sh("e02", 1, f"{TRAV}, on horseback raising one hand in a secret warning gesture toward a distant hill at dusk", "in", ["dust"]),
          sh("e03", 2, "an empty grassy hilltop at dusk with a few sheep disappearing behind the ridge, first stars", "right", ["fog"]),
-         sh("e04", 3, "wide shot of Mongol soldiers sitting in a circle around a large campfire at night on the steppe, sparks rising into a starry sky", "in", ["flicker", "embers"]),
-         sh("e05", 4, "close-up of a nervous young Mongol soldier about twenty years old with a round face, lit by campfire from below, night", "in", ["flicker", "embers"]),
-         sh("e06", 5, "close-up of a skinny old Mongol soldier with wrinkled face and white wispy beard, pointing a finger, lit by campfire, night", "in", ["flicker", "embers"]),
-         sh("e07", 7, "close-up of a big burly Mongol soldier with a thick black moustache, laughing boastfully with a wooden cup in his hand, lit by campfire, night", "in", ["flicker", "embers"]),
+         sh("e04", 3, "wide shot of Mongolian East Asian soldiers sitting in a circle around a large campfire at night on the steppe, sparks rising into a starry sky", "in", ["flicker", "embers"]),
+         sh("e05", 4, "close-up of a nervous young Mongolian East Asian soldier about twenty years old with a round face, lit by campfire from below, night", "in", ["flicker", "embers"]),
+         sh("e06", 5, "close-up of a skinny old Mongolian East Asian soldier with wrinkled face and white wispy beard, pointing a finger, lit by campfire, night", "in", ["flicker", "embers"]),
+         sh("e07", 7, "close-up of a big burly Mongolian East Asian soldier with a thick black moustache, laughing boastfully with a wooden cup in his hand, lit by campfire, night", "in", ["flicker", "embers"]),
          sh("e08", 9, f"{TRAV}, sitting by a dying campfire at night while other soldiers sleep, thinking, starry sky", "out", ["flicker", "embers"])]),
  dict(id="S06", chapter="Yalnız Ağaç", music="mountain", beds=["wind_mid"], ones=[("swell", 0, 0.0, 1.0), ("dismount", 1, 1.8, .8), ("drum_hit", 7, 0.0, .9)],
   lines=[("N", "Günler sonra, sisin içinden bir dağ çıktı."),
@@ -117,12 +117,12 @@ SCENES = [
          ("N", "Komutan yere bir çizgi çekti. Bize kürekleri dağıttılar."),
          ("N", "Ve işte, o çukurun başına geldik.")],
   shots=[sh("f01", 0, "a huge sacred forested mountain emerging from thick morning fog above the Mongolian steppe, tiny column of horsemen in the foreground", "up", ["fog", "rays"]),
-         sh("f02", 1.4, "hundreds of Mongol warriors dismounting and kneeling beside their horses on a misty meadow, facing a mountain", "left", ["fog"]),
+         sh("f02", 1.4, "hundreds of Mongolian East Asian warriors dismounting and kneeling beside their horses on a misty meadow, facing a mountain", "left", ["fog"]),
          sh("f03", 2, "a single enormous ancient tree standing alone in a misty meadow at the foot of a forested mountain, soft sun rays", "in", ["fog", "rays"]),
          sh("f04", 2.6, f"{TEMUR}, bareheaded, holding his fur hat against his chest respectfully, misty meadow and big tree behind him", "in", ["fog"]),
-         sh("f05", 4, "an old Mongol emperor in simple robes sitting alone with his back to the camera under an enormous lone tree, looking at a mountain valley, golden light", "in", ["rays", "dust"]),
+         sh("f05", 4, "an old Mongolian East Asian emperor in simple robes sitting alone with his back to the camera under an enormous lone tree, looking at a mountain valley, golden light", "in", ["rays", "dust"]),
          sh("f06", 6, "close-up of the tip of a Mongol sabre drawing a line in dark soil and grass, boots of soldiers around", "right", ["dust"]),
-         sh("f07", 6.5, "rows of crude wooden shovels being handed out to Mongol soldiers at dusk at the foot of a mountain, torches being lit", "in", ["flicker", "embers"])]),
+         sh("f07", 6.5, "rows of crude wooden shovels being handed out to Mongolian East Asian soldiers at dusk at the foot of a mountain, torches being lit", "in", ["flicker", "embers"])]),
  dict(id="S07", chapter="Mezarın İçinde", music="dig", beds=["dig", "wind_soft"], ones=[("thunder", 0, 2.6, .8), ("spark", 1, 1.6, .9), ("heart", 10, -0.5, .8), ("hit_low", 10, 3.3, .8)],
   lines=[("N", "İlk gün toprağı kazdık. İkinci gün taşları."),
          ("N", "Üçüncü gün, güneşin hiç çözemediği donmuş toprağa geldik. Kürek her vuruşta kıvılcım çıkarıyordu."),
@@ -135,8 +135,8 @@ SCENES = [
          ("T", "Bütün dünya onun adını biliyor. Yerini bilmesine gerek yok."),
          ("N", "Sonra gülümsemesi kayboldu. Küreğine eğildi ve fısıldadı."),
          ("T", "Burayı bilen kimse, eve dönmeyecek.")],
-  shots=[sh("g01", 0, "many Mongol soldiers digging a large deep square pit with wooden shovels in pouring rain, mud, grey daylight, mountain behind", "in", ["rain"]),
-         sh("g02", 1, "extreme close-up of an iron shovel blade striking frozen ground, bright orange sparks flying, ice crystals in dark soil", "in", ["sparks", "handheld"]),
+  shots=[sh("g01", 0, "many Mongolian East Asian soldiers digging a large deep square pit with wooden shovels in pouring rain, mud, grey daylight, mountain behind", "in", ["rain"]),
+         sh("g02", 1, "extreme close-up of an old iron shovel blade with one wooden handle striking frozen ground, bright orange sparks flying, ice crystals in dark soil", "in", ["sparks", "handheld"]),
          sh("g03", 2, "first-person view of shivering hands wrapped in rags holding a shovel, breath vapor, walls of frozen soil and ice", "in", ["fog", "handheld"]),
          sh("g04", 3, "looking straight up from inside a wide earthen pit, a big rectangle of blue cloudy sky above, ladders and soldiers at the rim", "out", ["dust"]),
          sh("g05", 3.5, "looking straight up from the bottom of a very deep dark shaft, only a tiny round disc of pale sky far above, like looking out of a well", "out", ["dust"]),
@@ -155,12 +155,12 @@ SCENES = [
          ("N", "O çocuk büyümüş, Çin'in kuzeyinden Hazar Denizi'ne uzanan bir imparatorluk kurmuştu. Şimdi ise üzerine kürek kürek toprak atıyorduk."),
          ("N", "Son küreği attığımda, işin bittiğini sandım."),
          ("N", "Asıl iş yeni başlıyordu.")],
-  shots=[sh("h01", 0, "a coffin wrapped in white felt with golden straps being lowered on thick ropes into a deep pit at sunrise by Mongol soldiers, mist, golden rim light", "down", ["rays", "dust"]),
+  shots=[sh("h01", 0, "a coffin wrapped in white felt with golden straps being lowered on thick ropes into a deep pit at sunrise by Mongolian East Asian soldiers, mist, golden rim light", "down", ["rays", "dust"]),
          sh("h02", 0.55, "close-up of rough hands straining to hold a thick rope, sunrise backlight, dust particles", "in", ["dust", "handheld"]),
          sh("h03", 1, "top view of a white felt coffin with golden straps lying at the bottom of a dark deep burial pit", "in", ["dustlight"]),
          sh("h04", 2, f"profile of {TEMUR}, silent, looking down, golden sunrise light on his face", "in", ["dust"]),
-         sh("h05", 4, "thousands of Mongol warriors kneeling with bowed heads on a misty steppe at sunrise around a burial pit, sabres planted in the ground, epic wide shot", "out", ["fog", "rays"]),
-         sh("h06", 5, "a lonely small Mongol boy in ragged fur clothes standing alone on a vast snowy winter steppe, a caravan leaving him far away on the horizon", "in", ["snow", "fog"]),
+         sh("h05", 4, "thousands of Mongolian East Asian warriors kneeling with bowed heads on a misty steppe at sunrise around a burial pit, sabres planted in the ground, epic wide shot", "out", ["fog", "rays"]),
+         sh("h06", 5, "a lonely small Mongolian East Asian boy in ragged fur clothes standing alone on a vast snowy winter steppe, a caravan leaving him far away on the horizon", "in", ["snow", "fog"]),
          sh("map_empire", 6, "", "out", [], MAP, kind="map"),
          sh("h08", 6.6, "shovels throwing dark earth down into a deep pit, seen from below, soil falling toward the camera, morning light", "in", ["dust", "handheld"]),
          sh("h09", 7, f"{TRAV}, standing with a shovel beside a freshly filled patch of earth, exhausted, big steppe and mountain, morning", "out", ["dust"])]),
@@ -202,11 +202,11 @@ SCENES = [
          ("N", "Gözlerimi kapattım.")],
   shots=[sh("j01", 0, "a relaxed column of Mongol horsemen riding home across a green valley, some of them smiling, bright daylight", "left", ["dust"]),
          sh("j02", 1, "looking back at an empty misty mountain meadow with abandoned tools and carts, nobody there, eerie silence", "out", ["fog"]),
-         sh("j03", 1.6, "Mongol soldiers on horseback looking down at the ground with ashamed faces, avoiding eye contact, grey light", "right", ["fog"]),
+         sh("j03", 1.6, "Mongolian East Asian soldiers on horseback looking down at the ground with ashamed faces, avoiding eye contact, grey light", "right", ["fog"]),
          sh("j04", 3, "a long column of Mongol horsemen seen from behind entering a narrow dark rocky canyon, high cliffs on both sides", "in", ["fog", "dust"]),
-         sh("j05", 5, "a long line of motionless Mongol horse archers standing on top of a rocky ridge against a pale sky, seen from below, banners in the wind", "in", ["dust", "fog"]),
+         sh("j05", 5, "a long line of motionless Mongolian East Asian horse archers standing on top of a rocky ridge against a pale sky, seen from below, banners in the wind", "in", ["dust", "fog"]),
          sh("j06", 7, f"close-up of {TEMUR}, calm resigned eyes looking directly at the camera, on horseback in a rocky canyon, wind", "in", ["dust"]),
-         sh("j07", 10, "close-up of Mongol horse archers drawing their composite bows, arrows aimed toward the camera, shallow depth of field, tense", "in", ["dust", "handheld"]),
+         sh("j07", 10, "close-up of Mongolian East Asian horse archers drawing their composite bows, arrows aimed toward the camera, shallow depth of field, tense", "in", ["dust", "handheld"]),
          sh("j08", 11, f"first-person view, a dirty hand pulling {WATCH} out from under leather lamellar armor, blurred canyon background", "in", ["warp"])]),
  dict(id="S11", chapter="Bugün: Neyse ki", music="relief", beds=["room_tone", "fridge"], ones=[("pageturn", 3, 0.0, .9), ("pageturn", 3, 1.8, .7), ("bell_soft", 6, -0.1, .8)],
   lines=[("N", "Sessizlik. Sonra buzdolabımın sesi."),
@@ -219,7 +219,7 @@ SCENES = [
          ("N", "Mezarı kazanların öldürüldüğüne dair o dönemden bir kanıt yok."),
          ("N", "Marco Polo yolda öldürülen yirmi bin kişiden söz eder, ama başka bir hanın, torunu Möngke'nin cenazesi için. Tarihçiler onu bile şüpheyle karşılar."),
          ("N", "Gerçek olan şu: Cengiz Han'ın mezarı hâlâ bulunamadı. Ve kutsal sayılan o dağı, nesiller boyunca muhafızlar korudu.")],
-  shots=[sh("k01", 0, "a small quiet modern kitchen at night, a softly lit open refrigerator, warm cosy light, empty room", "in", [], NOW),
+  shots=[sh("k01", 0, "a small quiet modern kitchen at night, a softly lit open refrigerator, warm cosy light, empty room", "in", [], GEN),
          sh("k02", 2, "close-up of a man's dirty hands with soil under the fingernails resting on an old paper map on a desk, warm lamp", "in", ["dustlight"]),
          sh("k03", 3, f"{TRAV}, sitting at a modern desk under a lamp surrounded by piles of open old history books, night, bookshelves", "in", ["dustlight"]),
          sh("e04", 4, "", "out", ["flicker", "embers"]),
@@ -227,7 +227,7 @@ SCENES = [
          sh("k07", 7, "a stack of very old leather-bound chronicles and parchment scrolls on a dark table, single beam of light", "right", ["dustlight"]),
          sh("k08", 8, "medieval Venetian merchant traveller seen from behind writing in a manuscript by candlelight in a stone room", "in", ["flicker"]),
          sh("f01", 9, "", "in", ["fog", "rays"]),
-         sh("k10", 9.5, "a lone Mongol guard on horseback watching over a misty forested mountain at dawn, silhouette", "out", ["fog", "rays"])]),
+         sh("k10", 9.5, "a lone Mongolian East Asian guard on horseback watching over a misty forested mountain at dawn, silhouette", "out", ["fog", "rays"])]),
  dict(id="S12", chapter="Sıradaki Yolculuk", music="finale", beds=["room_tone"], ones=[("cloth", 0, 0.3, .7), ("pageturn", 3, 0.4, .9), ("folk_far", 4, 0.0, .9), ("riser", 7, 0.0, .9), ("whoosh_big", 7, 2.6, .9)],
   lines=[("N", "Zırhı çıkarıp dolaba, yün paltomun yanına astım. Biri buz kokuyordu, öteki at."),
          ("N", "Bir süre hiçbir yere gitmeyecektim."),
@@ -268,3 +268,5 @@ def tts_text(t):
     for a, b in PRON:
         t = t.replace(a, b)
     return t
+
+EXTRA = [dict(id="thumb", kind="gen", label=GEN, seed=77, prompt="a man seen from behind in dark brown leather lamellar armor standing small at the bottom right of an enormous deep square burial pit at night holding a shovel, a white felt coffin with golden straps glowing in front of him, mounted warriors with torches standing around the high rim above, dramatic orange light, mist, dark empty area on the left")]

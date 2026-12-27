@@ -20,6 +20,7 @@ PAUSE = {("S01", 2): .3, ("S01", 3): .7, ("S01", 4): .3, ("S03", 4): .4, ("S03",
          ("S12", 1): .7, ("S12", 2): .6, ("S12", 5): .8, ("S12", 6): .5, ("S12", 7): 1.6}
 BIG = {("S05", 4, 0): "100", ("S05", 6, 0): "1.000", ("S05", 8, 0): "20.000", ("S10", 1, 1): "2.000", ("S11", 4, 1): "100 · 1.000 · 20.000", ("S11", 6, 0): "EFSANE"}           # kinetic type during a line
 STAMP = {"S03": "Tangut ülkesi · Ağustos 1227", "S04": "Kuzeye giden yol · 1227", "S06": "Burkan Haldun · Moğolistan", "S11": "Bugün"}
+SRC = {("S11", 8): "Kaynak: Marco Polo'nun seyahatnamesi, 1300 civarı", ("S11", 9): "Burkan Haldun, 2015'ten beri UNESCO Dünya Mirası listesinde"}
 NAMES = dict(T="TEMUR", K="KOMUTAN", A1="GENÇ ASKER", A2="YAŞLI ASKER", A3="İRİ ASKER")
 num = {"sekiz yüz yıl": "800 yıl", "Bin iki yüz yirmi yedi": "1227", "Bin beş yüz on sekiz": "1518", "iki bin kişi": "2.000 kişi", "yirmi bin": "20.000"}
 
@@ -48,7 +49,7 @@ def cues(text, a, b, mx=84):
 
 
 def timeline():
-    meta = json.loads((EP / "audio/lines.json").read_text()); t = 0.0; scenes, voice, subs, talk, big, chapters, title = [], [], [], [], [], [], None
+    meta = json.loads((EP / "audio/lines.json").read_text()); t = 0.0; scenes, voice, subs, talk, big, srcs, chapters, title = [], [], [], [], [], [], [], None
     for si, s in enumerate(ep.SCENES):
         if si: t += CH_PAD if s["id"] != "S11" else .9
         start = t; chapters.append(dict(n=si + 1, title=s["chapter"], t=round(t, 3))); t += LEAD; ls = []
@@ -59,19 +60,25 @@ def timeline():
                 voice.append(dict(key=k, spk=spk, at=round(t, 3), scene=s["id"])); subs += cues(subt(m["text"]), t, t + d)
                 if spk != "N": talk.append(dict(spk=spk, text=subt(m["text"]), a=round(t, 3), b=round(t + d + .25, 3)))
                 t += d
-                if (s["id"], li, n) in BIG: q = BIG[(s["id"], li, n)]; big.append(dict(text=q, a=round(t - d * (.4 if q in ("EFSANE", "2.000", "100") else 1), 3), b=round(t + (.45 if q[:2] == "2." or "·" in q else .9), 3)))
+                if (s["id"], li, n) in BIG: q = BIG[(s["id"], li, n)]; big.append(dict(text=q, a=round(t - d * (.4 if q in ("EFSANE", "2.000", "100") else 1), 3), b=round(t + (.45 if q[:2] == "2." or "·" in q else 1.7 if q == "EFSANE" else .9), 3)))
                 if n + 1 < len(ks): t += GAP_Q if m["text"].endswith("?") else GAP
             ls.append((a, t))
+            if (s["id"], li) in SRC: srcs.append(dict(text=SRC[(s["id"], li)], a=round(a + .4, 3), b=round(t, 3)))
             t += PAUSE.get((s["id"], li), 0) + (GAP_L if li + 1 < len(s["lines"]) else 0)
         t += TAIL; end = t
         at = lambda x: ls[int(x)][0] + (x - int(x)) * (ls[int(x)][1] - ls[int(x)][0]) - (.25 if x else 0)
         shots = [dict(x, start=round(start if i == 0 else at(x["at"]), 3)) for i, x in enumerate(s["shots"])]
         for i, x in enumerate(shots): x["end"] = shots[i + 1]["start"] if i + 1 < len(shots) else round(end, 3); x.pop("prompt")
+        cut = []                                                 # long holds become two framings so the picture keeps moving
+        for x in shots:
+            if x["kind"] == "map" or x["end"] - x["start"] < 8.6: cut.append(x); continue
+            m = round(x["start"] + (x["end"] - x["start"]) * .54, 3); cut += [dict(x, end=m), dict(x, start=m, punch=1.2, move={"in": "right", "out": "left", "left": "in", "right": "in", "up": "in", "down": "in"}[x["move"]])]
+        shots = cut
         scenes.append(dict(id=s["id"], start=round(start, 3), end=round(end, 3), music=s["music"], beds=s["beds"], lines=[[round(a, 3), round(b, 3)] for a, b in ls],
                            ones=[(n, round(max(0, ls[l][0] + o), 3), g) for n, l, o, g in s["ones"]], shots=shots))
         if s["id"] == "S01": title = dict(start=round(t, 3), end=round(t + TITLE_D, 3)); t += TITLE_D - CH_PAD + .3
     endc = dict(start=round(t, 3), end=round(t + END_D, 3)); t += END_D
-    d = dict(duration=round(t, 3), scenes=scenes, voice=voice, subs=subs, talk=talk, big=big, chapters=chapters, title=title, end_card=endc)
+    d = dict(duration=round(t, 3), scenes=scenes, voice=voice, subs=subs, talk=talk, big=big, src=srcs, chapters=chapters, title=title, end_card=endc)
     (B / "timeline.json").write_text(json.dumps(d, ensure_ascii=False, indent=1))
     (EP / "subtitles.srt").write_text("".join(f"{i}\n{stime(a)} --> {stime(b)}\n{x}\n\n" for i, (x, a, b) in enumerate(subs, 1)))
     L = [x["end"] - x["start"] for s in scenes for x in s["shots"]]
@@ -113,7 +120,7 @@ nz = lambda t, k: math.sin(t * 7.1 + k) * .5 + math.sin(t * 11.3 + 2 * k) * .3 +
 
 def shot_img(x, t):
     im, dp, hot = canvas(x["id"]); p = (t - x["start"]) / max(.1, x["end"] - x["start"]); p = .75 * min(1.1, max(-.1, p)) + .25 * ease(p) if 1 else p
-    z0, z1, a0, a1, b0, b1 = MOVES[x["move"]]; z = z0 + (z1 - z0) * p; dx, dy = (a0 + (a1 - a0) * p) * W, (b0 + (b1 - b0) * p) * H
+    z0, z1, a0, a1, b0, b1 = MOVES[x["move"]]; z = (z0 + (z1 - z0) * p) * x.get('punch', 1); dx, dy = (a0 + (a1 - a0) * p) * W, (b0 + (b1 - b0) * p) * H
     v = x["vfx"]
     if "shake" in v: dx += 9 * nz(t * 3.1, 1); dy += 11 * nz(t * 3.7, 5)
     if "handheld" in v: dx += 7 * nz(t * .35, 1); dy += 6 * nz(t * .3, 4)
@@ -121,7 +128,7 @@ def shot_img(x, t):
     mx = (XX - W / 2 - dx) / sc + CW / 2; my = (YY - H / 2 - dy) / sc + CH / 2
     d = cv2.remap(dp, mx / 4, my / 4, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
     k = x.get("depth", 1.0); near = d - .45                      # 2.5D: near pixels move more than far ones
-    zz = (z - 1.05) * .75 * k; sx = -(a0 + (a1 - a0) * p) * W * .55 * k; sy = -(b0 + (b1 - b0) * p) * H * .55 * k
+    zz = (z / x.get('punch', 1) - 1.05) * .75 * k; sx = -(a0 + (a1 - a0) * p) * W * .55 * k; sy = -(b0 + (b1 - b0) * p) * H * .55 * k
     sway = 7 * k * math.sin(t * .5)
     mx2 = mx - near * ((XX - W / 2) * zz - sx + sway); my2 = my - near * ((YY - H / 2) * zz - sy)
     f = lambda a: cv2.resize(a, (W, H), interpolation=cv2.INTER_LINEAR)
@@ -299,6 +306,8 @@ class R:
             if b["a"] - .05 <= t < b["b"]:
                 u = t - b["a"]; k = min(1, u / .12 if u > 0 else 0) * min(1, (b["b"] - t) / .4); r = txt(b["text"], 130 if "·" in b["text"] else 220, SERIF, (250, 236, 214), 6, "Bold", 40)
                 z = 1 + .55 * math.exp(-u * 9) + .02 * u; r = cv2.resize(r, None, fx=z, fy=z); im *= 1 - .35 * k; mid(im, r, 420 - r.shape[0] / 2, k)
+        for q in tl["src"]:
+            k = fio(t, q["a"], q["b"], .5); blit(im, txt(q["text"], 28, SANS, (232, 214, 186)), 54, H - 130, k)
         for q in tl["talk"]:
             k = fio(t, q["a"] - .05, q["b"], .15)
             if k > 0:

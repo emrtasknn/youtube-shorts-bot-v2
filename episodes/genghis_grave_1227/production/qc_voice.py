@@ -5,7 +5,7 @@ import numpy as np, librosa
 import episode as ep
 from faster_whisper import WhisperModel
 EP = Path(__file__).resolve().parent.parent
-wm = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=4)
+wm = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=2)
 norm = lambda t: re.sub(r"[^a-zçğıöşü0-9 ]", "", t.replace("İ", "i").replace("I", "ı").lower())
 def read(f):
     y, _ = librosa.load(str(f), sr=16000)
