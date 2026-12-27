@@ -1,0 +1,398 @@
+"""Timeline, VFX frames, audio mix, encode.  python render.py timeline|audio|depth|video [workers]|mux|preview T..."""
+import json, math, os, re, subprocess, sys
+from functools import lru_cache
+from multiprocessing import Pool
+from pathlib import Path
+import cv2, numpy as np, soundfile as sf
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+import episode as ep
+cv2.setNumThreads(1)
+HERE = Path(__file__).resolve().parent; EP = HERE.parent
+B = Path(os.environ.get("BUILD", "/home/user/w/build")); B.mkdir(parents=True, exist_ok=True)
+W, H, FPS, SR = 1920, 1080, 24, 48000
+CW, CH = 2112, 1188
+SERIF, SANS = str(HERE / "fonts/PlayfairDisplay.ttf"), str(HERE / "fonts/Poppins-Medium.ttf")
+LEAD, GAP, GAP_Q, GAP_L, TAIL, CH_PAD, TITLE_D, END_D, XF = .45, .34, .55, .5, .7, 1.2, 4.6, 7.0, .4
+SLOW = .92   # same pitch-preserving slow-down as the Franklin narrator
+PAUSE = {("S01", 2): .3, ("S01", 3): .7, ("S01", 4): .3, ("S03", 4): .4, ("S03", 7): .8, ("S04", 1): .3, ("S04", 2): .8, ("S05", 4): .4, ("S05", 6): .5, ("S05", 8): 1.0,
+         ("S06", 4): .8, ("S07", 2): .4, ("S07", 6): .4, ("S07", 9): .3, ("S07", 10): .8, ("S08", 2): .5, ("S08", 3): 1.2, ("S08", 4): 1.2, ("S08", 7): .5, ("S09", 0): 1.6, ("S09", 2): 1.8, ("S09", 5): .6,
+         ("S09", 8): 1.0, ("S10", 3): .5, ("S10", 4): .5, ("S10", 7): .6, ("S10", 8): .5, ("S10", 9): 1.0, ("S10", 10): .8, ("S10", 11): .5, ("S10", 12): .4, ("S11", 0): .6, ("S11", 5): .7, ("S11", 6): 1.4,
+         ("S12", 1): .7, ("S12", 2): .6, ("S12", 5): .8, ("S12", 6): .5, ("S12", 7): 1.6}
+BIG = {("S05", 4, 0): "100", ("S05", 6, 0): "1.000", ("S05", 8, 0): "20.000", ("S10", 1, 1): "2.000", ("S11", 4, 1): "100 · 1.000 · 20.000", ("S11", 6, 0): "EFSANE"}           # kinetic type during a line
+STAMP = {"S03": "Tangut ülkesi · Ağustos 1227", "S04": "Kuzeye giden yol · 1227", "S06": "Burkan Haldun · Moğolistan", "S11": "Bugün"}
+NAMES = dict(T="TEMUR", K="KOMUTAN", A1="GENÇ ASKER", A2="YAŞLI ASKER", A3="İRİ ASKER")
+num = {"sekiz yüz yıl": "800 yıl", "Bin iki yüz yirmi yedi": "1227", "Bin beş yüz on sekiz": "1518", "iki bin kişi": "2.000 kişi", "yirmi bin": "20.000"}
+
+
+def subt(t):
+    for a, b in num.items(): t = t.replace(a, b)
+    return t
+
+
+def stime(t):
+    ms = int(round(t * 1000)); return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
+
+
+def cues(text, a, b, mx=84):
+    out, cur = [], []
+    for w in text.split():
+        if cur and len(" ".join(cur + [w])) > mx: out.append(cur); cur = []
+        cur.append(w)
+    out.append(cur); tot = sum(len(" ".join(c)) for c in out); res = []; t = a
+    for c in out:
+        s = " ".join(c); d = (b - a) * len(s) / tot
+        if len(s) > 42:
+            k = min(range(1, len(c)), key=lambda k: abs(len(" ".join(c[:k])) - len(" ".join(c[k:])))); s = " ".join(c[:k]) + "\n" + " ".join(c[k:])
+        res.append((s, t, t + d)); t += d
+    return res
+
+
+def timeline():
+    meta = json.loads((EP / "audio/lines.json").read_text()); t = 0.0; scenes, voice, subs, talk, big, chapters, title = [], [], [], [], [], [], None
+    for si, s in enumerate(ep.SCENES):
+        if si: t += CH_PAD if s["id"] != "S11" else .9
+        start = t; chapters.append(dict(n=si + 1, title=s["chapter"], t=round(t, 3))); t += LEAD; ls = []
+        for li, (spk, _) in enumerate(s["lines"]):
+            ks = sorted((k for k, m in meta.items() if m["scene"] == s["id"] and m["line"] == li), key=lambda k: meta[k]["k"]); a = t
+            for n, k in enumerate(ks):
+                m = meta[k]; d = m["dur"] / (SLOW if spk == "N" else .96)
+                voice.append(dict(key=k, spk=spk, at=round(t, 3), scene=s["id"])); subs += cues(subt(m["text"]), t, t + d)
+                if spk != "N": talk.append(dict(spk=spk, text=subt(m["text"]), a=round(t, 3), b=round(t + d + .25, 3)))
+                t += d
+                if (s["id"], li, n) in BIG: q = BIG[(s["id"], li, n)]; big.append(dict(text=q, a=round(t - d * (.4 if q in ("EFSANE", "2.000", "100") else 1), 3), b=round(t + (.45 if q[:2] == "2." or "·" in q else .9), 3)))
+                if n + 1 < len(ks): t += GAP_Q if m["text"].endswith("?") else GAP
+            ls.append((a, t))
+            t += PAUSE.get((s["id"], li), 0) + (GAP_L if li + 1 < len(s["lines"]) else 0)
+        t += TAIL; end = t
+        at = lambda x: ls[int(x)][0] + (x - int(x)) * (ls[int(x)][1] - ls[int(x)][0]) - (.25 if x else 0)
+        shots = [dict(x, start=round(start if i == 0 else at(x["at"]), 3)) for i, x in enumerate(s["shots"])]
+        for i, x in enumerate(shots): x["end"] = shots[i + 1]["start"] if i + 1 < len(shots) else round(end, 3); x.pop("prompt")
+        scenes.append(dict(id=s["id"], start=round(start, 3), end=round(end, 3), music=s["music"], beds=s["beds"], lines=[[round(a, 3), round(b, 3)] for a, b in ls],
+                           ones=[(n, round(max(0, ls[l][0] + o), 3), g) for n, l, o, g in s["ones"]], shots=shots))
+        if s["id"] == "S01": title = dict(start=round(t, 3), end=round(t + TITLE_D, 3)); t += TITLE_D - CH_PAD + .3
+    endc = dict(start=round(t, 3), end=round(t + END_D, 3)); t += END_D
+    d = dict(duration=round(t, 3), scenes=scenes, voice=voice, subs=subs, talk=talk, big=big, chapters=chapters, title=title, end_card=endc)
+    (B / "timeline.json").write_text(json.dumps(d, ensure_ascii=False, indent=1))
+    (EP / "subtitles.srt").write_text("".join(f"{i}\n{stime(a)} --> {stime(b)}\n{x}\n\n" for i, (x, a, b) in enumerate(subs, 1)))
+    L = [x["end"] - x["start"] for s in scenes for x in s["shots"]]
+    print(f"{t:.1f}s {int(t // 60)}:{int(t % 60):02d} shots {len(L)} mean {np.mean(L):.1f} max {max(L):.1f}"); print([(x["id"], round(x["end"] - x["start"], 1)) for s in scenes for x in s["shots"] if x["end"] - x["start"] > 11])
+    print(" ".join(f"{int(c['t'] // 60)}:{int(c['t'] % 60):02d} {c['title']};" for c in chapters))
+
+
+# ------------------------------------------------------------------ images, depth, maps
+def depth():
+    import torch
+    from transformers import pipeline
+    torch.set_num_threads(4); p = pipeline("depth-estimation", "depth-anything/Depth-Anything-V2-Small-hf", device="cpu")
+    for f in sorted((EP / "assets/generated").glob("*.png")):
+        o = B / f"depth_{f.stem}.npy"
+        if o.exists() and o.stat().st_mtime > f.stat().st_mtime: continue
+        d = np.asarray(p(Image.open(f))["predicted_depth"], np.float32); d = cv2.resize(d.squeeze(), (CW // 4, CH // 4), interpolation=cv2.INTER_AREA)
+        lo, hi = np.percentile(d, (2, 98)); np.save(o, cv2.GaussianBlur(np.clip((d - lo) / (hi - lo + 1e-6), 0, 1), (0, 0), 3))
+
+
+@lru_cache(8)
+def canvas(id):
+    im = cv2.imread(str(EP / f"assets/generated/{id}.png")); h, w = im.shape[:2]; s = max(CW / w, CH / h)
+    im = cv2.resize(im, (math.ceil(w * s), math.ceil(h * s)), interpolation=cv2.INTER_LANCZOS4)[:CH, :CW].astype(np.float32) / 255
+    im = np.clip(im + (im - cv2.GaussianBlur(im, (0, 0), 1.6)) * .7, 0, 1)
+    lum = im @ np.array([.114, .587, .299], np.float32); im = lum[..., None] + (im - lum[..., None]) * .9
+    im = np.clip((im - .5) * 1.06 + .5, 0, 1) ** 1.05
+    sh = (1 - lum)[..., None] ** 2; im = im * (1 + sh * np.array([.06, .01, -.05], np.float32))   # cool shadows, warm lights
+    dp = np.load(B / f"depth_{id}.npy") if (B / f"depth_{id}.npy").exists() else np.zeros((CH // 4, CW // 4), np.float32)
+    hot = np.clip((im[..., 2] - .45) * 2, 0, 1) * np.clip((im[..., 2] - im[..., 0]) * 2.5, 0, 1)
+    return np.clip(im, 0, 1).astype(np.float32), dp, cv2.GaussianBlur(cv2.resize(hot, (CW // 4, CH // 4)), (0, 0), 6)
+
+
+ease = lambda x: (lambda x: x * x * (3 - 2 * x))(min(1., max(0., x)))
+MOVES = {"in": (1.0, 1.10, 0, 0, 0, 0), "out": (1.10, 1.0, 0, 0, 0, 0), "left": (1.05, 1.06, .03, -.03, 0, 0), "right": (1.05, 1.06, -.03, .03, 0, 0), "up": (1.05, 1.07, 0, 0, -.025, .025), "down": (1.05, 1.07, 0, 0, .025, -.025)}
+YY, XX = np.mgrid[0:H // 2, 0:W // 2].astype(np.float32) * 2
+rng = np.random.default_rng(7)
+nz = lambda t, k: math.sin(t * 7.1 + k) * .5 + math.sin(t * 11.3 + 2 * k) * .3 + math.sin(t * 17.9 + 3 * k) * .2
+
+
+def shot_img(x, t):
+    im, dp, hot = canvas(x["id"]); p = (t - x["start"]) / max(.1, x["end"] - x["start"]); p = .75 * min(1.1, max(-.1, p)) + .25 * ease(p) if 1 else p
+    z0, z1, a0, a1, b0, b1 = MOVES[x["move"]]; z = z0 + (z1 - z0) * p; dx, dy = (a0 + (a1 - a0) * p) * W, (b0 + (b1 - b0) * p) * H
+    v = x["vfx"]
+    if "shake" in v: dx += 9 * nz(t * 3.1, 1); dy += 11 * nz(t * 3.7, 5)
+    if "handheld" in v: dx += 7 * nz(t * .35, 1); dy += 6 * nz(t * .3, 4)
+    sc = z * 1.03 * W / CW
+    mx = (XX - W / 2 - dx) / sc + CW / 2; my = (YY - H / 2 - dy) / sc + CH / 2
+    d = cv2.remap(dp, mx / 4, my / 4, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    k = x.get("depth", 1.0); near = d - .45                      # 2.5D: near pixels move more than far ones
+    zz = (z - 1.05) * .75 * k; sx = -(a0 + (a1 - a0) * p) * W * .55 * k; sy = -(b0 + (b1 - b0) * p) * H * .55 * k
+    sway = 7 * k * math.sin(t * .5)
+    mx2 = mx - near * ((XX - W / 2) * zz - sx + sway); my2 = my - near * ((YY - H / 2) * zz - sy)
+    f = lambda a: cv2.resize(a, (W, H), interpolation=cv2.INTER_LINEAR)
+    out = cv2.remap(im, f(mx2), f(my2), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    if "flicker" in v:
+        g = f(cv2.remap(hot, mx2 / 4, my2 / 4, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)); n = nz(t * 1.6, 2)
+        out = out * (1 + .05 * n + (.22 * n)[..., None] * g[..., None] if isinstance(n, np.ndarray) else 1 + .05 * n + .24 * n * g[..., None]) + g[..., None] * np.array([.01, .05, .11], np.float32) * (1 + n)
+    return out, d
+
+
+FOG = cv2.GaussianBlur(rng.random((135, 960)).astype(np.float32), (0, 0), 11, borderType=cv2.BORDER_WRAP if False else cv2.BORDER_REFLECT); FOG = (FOG - FOG.min()) / (FOG.max() - FOG.min()); FOG = np.concatenate([FOG, FOG[:, ::-1]], 1)
+PT = np.stack([rng.uniform(0, 1, 260), rng.uniform(0, 1, 260), rng.uniform(.4, 1, 260), rng.uniform(0, 6.28, 260)], 1)
+_a = np.arctan2(YY + 200, XX + 300); RAY = sum(np.sin(_a * k + q) * g for k, q, g in ((23, 1, .5), (41, 2, .3), (67, .5, .2)))
+
+
+def parts(n, t, vx, vy, amp, size, seed=0):
+    p = PT[seed:seed + n]; s = p[:, 2]
+    x = (p[:, 0] * W + vx * s * t + amp * np.sin(t * .9 * s + p[:, 3])) % (W + 40) - 20; y = (p[:, 1] * H + vy * s * t + amp * .4 * np.cos(t * .7 + p[:, 3])) % (H + 40) - 20
+    return x, y, s * size, .55 + .45 * np.sin(t * 2.2 * s + p[:, 3] * 5)
+
+
+def layer(pts, blur, streak=None):
+    L = np.zeros((H // 2, W // 2), np.float32)
+    for x, y, r, a in zip(*pts):
+        if streak: cv2.line(L, (int(x / 2), int(y / 2)), (int((x + streak[0]) / 2), int((y + streak[1]) / 2)), float(a * .6), 1, cv2.LINE_AA)
+        else: cv2.circle(L, (int(x * 8), int(y * 8)), max(4, int(r * 8)), float(a), -1, cv2.LINE_AA, 4)
+    return cv2.resize(cv2.GaussianBlur(L, (0, 0), blur), (W, H))[..., None]
+
+
+def vfx(im, d, x, t):
+    v = x["vfx"]; c = lambda *a: np.array(a, np.float32)
+    up = lambda a: cv2.resize(a, (W, H))[..., None]
+    if "rays" in v: im = im + up(np.clip(RAY + .25 * math.sin(t * .4), 0, 1) * np.clip(1.1 - (XX + YY) / 1900, 0, 1) * (1 - .6 * d)) * c(.20, .30, .38)
+    if "fog" in v:
+        o = (t * 14) % 1900; F = cv2.remap(FOG, (XX / 2 * .9 + o) % 1919, YY / 8, cv2.INTER_LINEAR); lum = float(im[::16, ::16].mean())
+        a = up(F * (1 - d) ** 1.5 * .34); im = im * (1 - a) + a * c(.92, .92, .90) * min(.85, lum * 1.6 + .04)
+    if "dust" in v: im = im + layer(parts(70, t, 55, -6, 26, 2.6), 1.6) * c(.22, .32, .40) * .75
+    if "dustlight" in v: im = im + layer(parts(55, t, 7, -7, 16, 2.0, 100), 1.3) * c(.30, .42, .50) * .7
+    if "embers" in v:
+        L = layer(parts(48, t, 22, -115, 34, 1.9, 60), .9); im = im + L * c(.10, .48, 1.0) + cv2.GaussianBlur(L[::4, ::4, 0], (0, 0), 4).repeat(4, 0).repeat(4, 1)[..., None] * c(.05, .22, .5)
+    if "rain" in v: im = im * .93 + layer(parts(240, t, -160, 2100, 0, 1), .6, (-5, 62)) * c(.75, .72, .68) * .5
+    if "snow" in v: im = im + layer(parts(200, t, -70, 120, 30, 3.0), 1.2) * .75
+    if "sparks" in v:
+        u = (t - x["start"] - .7) % 1.2; q = rng_s = np.random.default_rng(int((t - x["start"] - .7) // 1.2) + 50); n = 70
+        if t > x["start"] + .7 and u < .8:
+            an = q.uniform(-2.9, -.2, n); sp = q.uniform(250, 1300, n); X = W * .52 + np.cos(an) * sp * u; Y = H * .62 + np.sin(an) * sp * u + 900 * u * u
+            L = np.zeros((H // 2, W // 2), np.float32)
+            for a, b_, an_, s_ in zip(X, Y, an, sp): cv2.line(L, (int(a / 2), int(b_ / 2)), (int((a - math.cos(an_) * s_ * .03) / 2), int((b_ - math.sin(an_) * s_ * .03 - 40 * u) / 2)), 1.0, 1, cv2.LINE_AA)
+            L = up(L * (1 - u / .8)); im = im + L * c(.35, .75, 1.2) + up(np.exp(-(((XX - W * .52) / 260) ** 2 + ((YY - H * .62) / 200) ** 2)).astype(np.float32)) * c(.05, .3, .6) * max(0, 1 - u * 6)
+    if "warp" in v:
+        p = min(1, max(0, (t - x["start"]) / (x["end"] - x["start"]))); r = np.sqrt((XX - W / 2) ** 2 + (YY - H / 2) ** 2); g = up(np.exp(-(r / (260 + 700 * p ** 3)) ** 2).astype(np.float32))
+        im = im + g * c(1.0, .55, .18) * (.10 + .10 * math.sin(t * 5) + .9 * p ** 4)
+        if p > .55:
+            q = (p - .55) / .45; acc = im.copy()
+            for i in range(1, 6): acc += cv2.warpAffine(im, cv2.getRotationMatrix2D((W / 2, H / 2), 5 * q * q * i, 1 + .07 * q * q * i), (W, H), borderMode=cv2.BORDER_REFLECT)
+            im = acc / 6
+        im = im + layer(parts(80, t, 0, -260 * p, 90, 2.2, 20), 1.0) * c(1.0, .7, .35) * (.4 + .6 * p)
+    return im
+
+
+# ------------------------------------------------------------------ text
+LN = ["lnum"]
+
+
+@lru_cache(128)
+def txt(s, size, font, col=(236, 238, 242), track=0, wt="", glow=0, sh=(0, 0, 0, 230)):
+    f = ImageFont.truetype(font, size)
+    if wt: f.set_variation_by_name(wt)
+    q = ImageDraw.Draw(Image.new("L", (8, 8))); wd = sum(q.textlength(c, font=f, features=LN) + track for c in s) if track else q.textlength(s, font=f, features=LN); hh = q.textbbox((0, 0), "ÇĞİŞgjp", font=f)[3]; P = 24 + glow
+    im = Image.new("RGBA", (int(wd) + 2 * P, hh + 2 * P), (0, 0, 0, 0))
+    def dr(I, fill, o=0):
+        g = ImageDraw.Draw(I); x = P + o
+        for c in (s if track else [s]): g.text((x, P + o), c, font=f, fill=fill, features=LN); x += q.textlength(c, font=f, features=LN) + track
+    shc = sh; shi = Image.new("RGBA", im.size, (0, 0, 0, 0)); dr(shi, shc, 3 if shc[0] == 0 else 0); im = Image.alpha_composite(im, shi.filter(ImageFilter.GaussianBlur(5)))
+    if glow: g = Image.new("RGBA", im.size, (0, 0, 0, 0)); dr(g, (255, 120, 30, 190)); im = Image.alpha_composite(im, g.filter(ImageFilter.GaussianBlur(glow / 2)))
+    dr(im, (*col, 255)); a = np.asarray(im, np.float32) / 255; return np.concatenate([a[..., 2::-1], a[..., 3:]], 2)
+
+
+def blit(im, r, x, y, a=1.0):
+    h, w = r.shape[:2]; x, y = int(x), int(y); x0, y0, x1, y1 = max(0, x), max(0, y), min(W, x + w), min(H, y + h)
+    if a <= 0 or x1 <= x0 or y1 <= y0: return
+    s = r[y0 - y:y1 - y, x0 - x:x1 - x]; k = s[..., 3:] * a; im[y0:y1, x0:x1] = im[y0:y1, x0:x1] * (1 - k) + s[..., :3] * k
+
+
+mid = lambda im, r, y, a=1.0: blit(im, r, (W - r.shape[1]) // 2, y, a)
+fio = lambda t, a, b, f=.5: max(0., min(1., (t - a) / f, (b - t) / f))
+
+
+@lru_cache(4)
+def mapbase(id):
+    import maps
+    lon = {"map_empire": (28, 142, 42)}.get(id, (84, 130, 44)); m = maps.Map(W, H, *lon); im = m.base()
+    if id == "map_empire":   # approximate extent at 1227: northern China to the Caspian
+        P = [(127, 44), (131, 49), (124, 54), (108, 55.5), (90, 55), (75, 52), (60, 47), (52, 46), (50.5, 41), (53, 36.8), (61, 35), (68, 37), (74, 39.5), (80, 36.5), (90, 36.5), (99, 37), (106, 36.5), (111, 37), (118, 38), (121, 41)]
+        c = np.array([m.xy(*p) for p in P], np.float32); u = np.linspace(0, len(P), 400, endpoint=False); i = u.astype(int); fr = (u - i)[:, None]
+        c = np.stack([cv2.GaussianBlur(np.tile(((1 - fr) * c[i] + fr * c[(i + 1) % len(P)])[:, k], 3)[None], (0, 0), 9)[0][400:800] for k in (0, 1)], 1); return im, m, c
+    return im, m, None
+
+
+def map_frame(x, t):
+    import maps
+    im, m, c = mapbase(x["id"]); im = im.copy(); u = t - x["start"]; D = x["end"] - x["start"]; X, K = m.xy(*maps.XIA), m.xy(*maps.BK); ink, red = (.10, .14, .20), (.10, .10, .62)
+    def dot(p, a, col=red):
+        if a > 0: cv2.circle(im, (int(p[0]), int(p[1])), int(11 * a), col, -1, cv2.LINE_AA); r = (t * .8) % 1; cv2.circle(im, (int(p[0]), int(p[1])), int(14 + 34 * r), tuple(float(q) for q in (np.array(col) * (1 - r) + im[int(p[1]), int(p[0])] * r)), 2, cv2.LINE_AA)
+    lab = lambda s, p, a, sz=40, dx=34, dy=-34: blit(im, txt(s, sz, SERIF, (50, 26, 16), 1, "Bold", 0, (238, 212, 168, 210)), p[0] + dx - 24, p[1] + dy - 24, a)
+    if x["id"] == "map_blank":
+        lab("MOĞOLİSTAN", m.xy(93.2, 46.9), ease(u), 74, 0, 0); q = np.int32([np.array(m.xy(*p)) * 8 for p in maps.border()]); mk = np.zeros((H, W), np.uint8); cv2.fillPoly(mk, [q], 255, cv2.LINE_AA, 3); im *= 1 + (mk[..., None] / 255 - .45).astype(np.float32) * .3 * ease(u); cv2.polylines(im, [q], True, ink, 4, cv2.LINE_AA, 3)
+        a = ease((u - 2.2) / 1.2); r = 170 + 6 * math.sin(t * 2)
+        for i in range(0, 360, 12):
+            if i / 360 < a: cv2.ellipse(im, (int(K[0]), int(K[1])), (int(r), int(r * .72)), 0, i, i + 7, red, 4, cv2.LINE_AA)
+        q = ease((u - 3.6) / .8); g = txt("?", int(170), SERIF, (150, 24, 22), 0, "Bold", 0, (238, 212, 168, 210)); blit(im, g, K[0] - g.shape[1] / 2, K[1] - g.shape[0] / 2 - 10, q)
+        lab("Cengiz Han'ın mezarı işaretli değil", (K[0] - 420, K[1] + 440), ease((u - 5) / .8), 34, 0, 0)
+    elif x["id"] == "map_xia":
+        dot(X, ease(u / .6)); lab("BATI XİA (TANGUTLAR)", (X[0] - 300, X[1] + 40), ease((u - .3) / .6), 46, 0, 0)
+        for i, (a0, a1) in enumerate((((112, 46.5), (107, 39.3)), ((101, 45.5), (105.6, 39.2)), ((96, 41.5), (105.1, 38.6)))):
+            p = maps.bez(m.xy(*a0), m.xy(*a1), .15 * (-1) ** i); n = int(len(p) * ease((u - .8 - .35 * i) / 1.4))
+            if n > 6: cv2.polylines(im, [np.int32(p[:n] * 8)], False, ink, 8, cv2.LINE_AA, 3); v = p[n - 1] - p[n - 6]; v /= np.linalg.norm(v); w = np.array([-v[1], v[0]]); cv2.fillPoly(im, [np.int32([p[n - 1] + v * 26, p[n - 1] + w * 15, p[n - 1] - w * 15])], ink, cv2.LINE_AA)
+        lab("MOĞOL ORDUSU", (m.xy(99, 48.6)), ease((u - .8) / .8), 40, 0, 0)
+    elif x["id"] == "map_route":
+        dot(X, 1, ink); lab("Batı Xia", X, 1, 40); p = maps.bez(X, K, .22, 300); n = int(300 * ease((u - .3) / max(1.5, D * .7)))
+        for i in range(0, max(0, n - 4), 9): cv2.line(im, tuple(np.int32(p[i])), tuple(np.int32(p[min(i + 5, 299)])), red, 6, cv2.LINE_AA)
+        if n > 2: cv2.circle(im, tuple(np.int32(p[n - 1])), 9, red, -1, cv2.LINE_AA)
+        k = np.array(K); 
+        for s, o in ((1, 0), (.7, -44), (.62, 42)): cv2.polylines(im, [np.int32([k + (o - 34 * s, 8), k + (o, -50 * s), k + (o + 34 * s, 8)])], False, ink, 5, cv2.LINE_AA)
+        lab("BURKAN HALDUN", K, ease((u - .6) / .8), 52, 80, -60)
+    else:
+        a = ease((u - .3) / max(1.5, D * .55)); o = np.array(m.xy(103, 47)); q = np.int32(o + (c - o) * a); mk = np.zeros((H, W), np.uint8); cv2.fillPoly(mk, [q], 255, cv2.LINE_AA); k = mk[..., None] / 255 * .42
+        im = im * (1 - k) + im * np.array([.35, .35, 1.05], np.float32) * k * 1.15; im = im.astype(np.float32); cv2.polylines(im, [q], True, red, 5, cv2.LINE_AA)
+        lab("MOĞOL İMPARATORLUĞU, 1227", (o[0] - 560, o[1]), ease((u - 1) / .8), 50, 0, 0); lab("Hazar Denizi", m.xy(37.2, 41.2), ease((u - .8) / .8), 30, 0, 0); lab("yaklaşık sınırlar", (o[0] - 300, o[1] + 66), ease((u - 1.4) / .8), 26, 0, 0)
+    z = 1 + .05 * u / max(D, 1); return cv2.warpAffine(im, cv2.getRotationMatrix2D((W / 2, H / 2), 0, z), (W, H), flags=cv2.INTER_LINEAR).astype(np.float32)
+
+
+VIG = (1 - .30 * (((np.mgrid[0:H, 0:W][1] - W / 2) / (W / 2)) ** 2 + ((np.mgrid[0:H, 0:W][0] - H / 2) / (H / 2)) ** 2) ** 1.4).clip(.35, 1)[..., None].astype(np.float32)
+GR = [cv2.resize(rng.standard_normal((H // 2, W // 2)).astype(np.float32), (W, H))[..., None] * .014 for _ in range(5)]
+
+
+class R:
+    def __init__(s, tl):
+        s.tl = tl; s.sh = [dict(x, scene=q["id"]) for q in tl["scenes"] for x in q["shots"]]; s.S = {q["id"]: q for q in tl["scenes"]}
+    def frame(s, t):
+        tl = s.tl; im = np.zeros((H, W, 3), np.float32); lab = None
+        for i, x in enumerate(s.sh):
+            sc = s.S[x["scene"]]; f0 = x["start"] == sc["start"]; f1 = x["end"] == sc["end"]; h = XF / 2
+            if not (x["start"] - (0 if f0 else h) <= t < x["end"] + (0 if f1 else h)): continue
+            a = 1.
+            if not f0: a = min(a, (t - x["start"] + h) / XF)
+            if not f1: a = min(a, (x["end"] + h - t) / XF)
+            if x["kind"] == "map": g = map_frame(x, t)
+            else: g, d = shot_img(x, t); g = vfx(g, d, x, t)
+            im += g * max(0., min(1., a))
+            if a > .5: lab = x["label"]
+        for q in tl["scenes"]:                                  # chapter dips / time-travel flashes
+            i = q["id"]; u, e = t - q["start"], q["end"] - t
+            if 0 <= u < 1.2: im = im * ease(u / (.9 if i != "S11" else .12)) if i != "S03" else im + (1 - ease(u / 1.1)) * np.array([1, .95, .85], np.float32)
+            if 0 <= e < .9:
+                if i in ("S02",): im = im + ease(1 - e / .7) * np.array([1.0, .95, .85], np.float32)
+                elif i == "S10": im = im * (0 if e < .55 else 1)
+                else: im = im * ease(e / .6)
+        if tl["scenes"][1]["end"] <= t < tl["scenes"][2]["start"]: im[:] = (1, .95, .85)
+        if lab: 
+            r = txt(lab, 24, SANS, (225, 230, 236), 2); im[52:92, 62:62 + r.shape[1] - 36] *= .66; blit(im, r, 48, 34, .92)
+        ti = tl["title"]; k = fio(t, ti["start"], ti["end"], .6)
+        if k > 0:
+            u = t - ti["start"]; L = layer(parts(110, t, 30, -120, 40, 2.1), .9); im = im * (1 - k) + L * np.array([.10, .48, 1.], np.float32) * k
+            mid(im, txt("BİR GARİP TARİH", 30, SANS, (226, 190, 150), 10), 330, k); mid(im, txt(ep.TITLE, int(118), SERIF, (244, 232, 214), 5, "SemiBold", 26), 392 - int(10 * ease(u / 4)), k); mid(im, txt(ep.SUBTITLE, 44, SERIF, (228, 206, 176), 2, "Regular"), 590, k * ease((u - .8) / .9))
+        for c in tl["chapters"][1:]:
+            a = c["t"] + .8; k = fio(t, a, a + 4.0, .6)
+            if k > 0:
+                y = H - 262; cv2.line(im, (78, y + 6), (78 + int(230 * k), y + 6), (.45, .68, .92), 2, cv2.LINE_AA); blit(im, txt(f"BÖLÜM {c['n']}", 26, SANS, (232, 196, 150), 8), 54, y, k); blit(im, txt(c["title"], 60, SERIF, (244, 240, 232), 1, "Medium"), 54, y + 36, k)
+        for q in tl["scenes"]:
+            if q["id"] in STAMP:
+                k = fio(t, q["start"] + 1.0, q["start"] + 5.5, .6)
+                if k > 0: r = txt(STAMP[q["id"]], 34, SERIF, (240, 226, 204), 1, "Medium"); blit(im, r, W - r.shape[1] - 50, 30, k)
+        for b in tl["big"]:
+            if b["a"] - .05 <= t < b["b"]:
+                u = t - b["a"]; k = min(1, u / .12 if u > 0 else 0) * min(1, (b["b"] - t) / .4); r = txt(b["text"], 130 if "·" in b["text"] else 220, SERIF, (250, 236, 214), 6, "Bold", 40)
+                z = 1 + .55 * math.exp(-u * 9) + .02 * u; r = cv2.resize(r, None, fx=z, fy=z); im *= 1 - .35 * k; mid(im, r, 420 - r.shape[0] / 2, k)
+        for q in tl["talk"]:
+            k = fio(t, q["a"] - .05, q["b"], .15)
+            if k > 0:
+                ls = cues(q["text"], 0, 1, 90)[0][0].split("\n") if len(q["text"]) <= 90 else [c for x in cues(q["text"], q["a"], q["b"]) if x[1] <= t < x[2] + .01 for c in x[0].split("\n")]
+                y = H - 128 - 58 * len(ls); mid(im, txt(NAMES[q["spk"]], 24, SANS, (240, 178, 96), 6), y - 46, k)
+                for j, l in enumerate(ls): mid(im, txt("“" * (j == 0) + l + "”" * (j == len(ls) - 1), 50, SERIF, (250, 244, 232), 0, "Medium Italic" if False else "Medium"), y + 58 * j - 14, k)
+        if t < 7: mid(im, txt("Canlandırma görüntüleri ve sesler yapay zekâ ile üretilmiştir.", 22, SANS, (205, 208, 212)), H - 84, fio(t, .8, 6.8, .7) * .85)
+        e = tl["end_card"]
+        if t >= e["start"]:
+            k = ease((t - e["start"]) / 1); im[:] = layer(parts(80, t, 30, -100, 40, 2.0), .9) * np.array([.10, .45, .9], np.float32) * k
+            mid(im, txt("BİR GARİP TARİH", 74, SERIF, (244, 232, 214), 8, "SemiBold", 20), 300, k); mid(im, txt("Sıradaki yolculuk: 1518 · Strazburg", 46, SERIF, (236, 206, 170), 1, "Medium"), 450, ease((t - e["start"] - .8))); mid(im, txt("Sence sıradaki durak neresi olmalı? Yorumlara yaz.", 32, SANS, (214, 216, 220)), 550, ease(t - e["start"] - 1.6)); mid(im, txt("Kaynakça ve görsel künyeleri açıklamada", 24, SANS, (170, 176, 186)), 900, ease(t - e["start"] - 2)); im *= min(1, max(0, (e["end"] - t) / 1))
+        return im * VIG + GR[int(t * FPS) % 5]
+    def u8(s, t): return (np.clip(s.frame(t), 0, 1) * 255 + .5).astype(np.uint8)
+
+
+def chunk(a):
+    i, f0, f1 = a; o = B / f"c{i:03d}.mp4"
+    if o.exists(): return str(o)
+    r = R(json.loads((B / "timeline.json").read_text())); tmp = B / f"tmp{i:03d}.mp4"
+    p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "10M", "-bufsize", "20M", "-pix_fmt", "yuv420p", "-g", "48", "-threads", "1", str(tmp)], stdin=subprocess.PIPE)
+    for f in range(f0, f1): p.stdin.write(r.u8(f / FPS)[..., ::-1].tobytes())
+    p.stdin.close(); assert p.wait() == 0; tmp.rename(o); print("chunk", i, flush=True); return str(o)
+
+
+def video(w=4):
+    n = int(json.loads((B / "timeline.json").read_text())["duration"] * FPS); k = 64
+    with Pool(w) as p: fs = p.map(chunk, [(i, n * i // k, n * (i + 1) // k) for i in range(k)], chunksize=1)
+    (B / "l.txt").write_text("".join(f"file '{f}'\n" for f in fs)); subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(B / "l.txt"), "-c", "copy", str(B / "video.mp4")], check=True); print("video ok")
+
+
+# ------------------------------------------------------------------ audio
+def audio():
+    import sound as S
+    from scipy.signal import fftconvolve, resample_poly
+    tl = json.loads((B / "timeline.json").read_text()); n = int(tl["duration"] * SR) + SR; vo = np.zeros((n, 2), np.float32); rv = np.zeros((n, 2), np.float32); g = np.random.default_rng(3)
+    def ir(d, k): t = np.arange(int(d * SR)) / SR; x = g.standard_normal((len(t), 2)) * np.exp(-t * k)[:, None]; x = S.lp(x.T, 4200).T; return (x / np.sqrt((x ** 2).sum(0))).astype(np.float32)
+    pit, room = ir(1.6, 4.2), ir(.5, 12); (B / "slow").mkdir(exist_ok=True)
+    for v in tl["voice"]:
+        o = B / f"slow/{v['key']}.wav"; src = EP / f"audio/lines/{v['key']}.wav"
+        if not o.exists() or o.stat().st_mtime < src.stat().st_mtime: subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-af", f"atempo={SLOW if v['spk'] == 'N' else .96}", "-ar", str(SR), "-ac", "1", str(o)], check=True)
+        x, _ = sf.read(o, dtype="float32"); x = S.hp(x, 70 if v["spk"] == "N" else 95); x = x / (np.sqrt((x[np.abs(x) > .01] ** 2).mean()) + 1e-9) * .125; x = np.tanh(x * 1.5) / 1.5
+        pan = {"N": 0, "T": -.18, "K": .1, "A1": -.4, "A2": .4, "A3": .15}[v["spk"]]; st = np.stack([x * (1 - max(0, pan)), x * (1 + min(0, pan))], 1).astype(np.float32); i = int(v["at"] * SR); vo[i:i + len(st)] += st
+        if v["spk"] != "N" or v["scene"] in ("S01", "S07"):
+            k, a = (pit, .16) if v["scene"] in ("S01", "S07", "S10") else (room, .10); w = np.stack([fftconvolve(x, k[:, c]) for c in (0, 1)], 1) * a * (1 if v["spk"] != "N" else .4); rv[i:i + len(w)] += w[: n - i].astype(np.float32)
+    mu = np.zeros((n, 2), np.float32)
+    def cue(m, a, b, fi=1.2, fo=1.8, gain=1.0):
+        x, sr = sf.read(EP / f"audio/music/{m}.flac", dtype="float32", always_2d=True); x = np.repeat(x, 2, 1)[:, :2] if x.shape[1] == 1 else x[:, :2]
+        if sr != SR: x = resample_poly(x, SR // math.gcd(sr, SR), sr // math.gcd(sr, SR), axis=0)
+        x = x[int(.3 * SR):]; e = np.sqrt((x ** 2).mean(1)); c = int(.5 * SR); z = [np.sqrt((x[i:i + c] ** 2).mean()) for i in range(0, len(x) - c, c)]; last = max(i for i, q in enumerate(z) if q > .25 * np.median(z)); x = x[: (last + 1) * c]
+        L = int((b - a) * SR); ov = int(3 * SR)
+        while len(x) < L: y = np.zeros((len(x) * 2 - ov, 2), np.float32); r = np.linspace(0, 1, ov)[:, None]; y[:len(x)] += x * np.concatenate([np.ones((len(x) - ov, 1)), np.sqrt(1 - r)]); q = x * np.concatenate([np.sqrt(r), np.ones((len(x) - ov, 1))]); y[len(x) - ov:] += q; x = y
+        x = x[:L] / (np.sqrt((x ** 2).mean()) + 1e-9) * .1 * gain; f1, f2 = int(fi * SR), int(fo * SR); x[:f1] *= np.linspace(0, 1, f1)[:, None] ** .7; x[-f2:] *= np.linspace(1, 0, f2)[:, None]; i = max(0, int(a * SR)); mu[i:i + L] += x[: n - i].astype(np.float32)
+    sc = {s["id"]: s for s in tl["scenes"]}
+    for j, s in enumerate(tl["scenes"]):
+        a, b = s["start"] - .5, s["end"] + 1.2; L = s["lines"]
+        if s["id"] == "S01": cue("pit", 0, tl["title"]["end"] + .5, 1.5, 1.5, 1.15)
+        elif s["id"] == "S09": cue("gallop", s["start"] - .2, L[3][0] + .5, 1.5, 2.5, 1.35); cue("saplings", L[4][0] - 1.0, b, 1.5)
+        elif s["id"] == "S10": cue("trap", a, s["end"] - .55, 1.2, .03, 1.15)
+        elif s["id"] == "S11": cue("relief", L[2][0], b, 2.5)
+        elif s["id"] == "S12": cue("finale", a, tl["end_card"]["end"], 1.2, 3.0, 1.1)
+        elif s["id"] == "S08": cue("burial", a, b, 1.2, 1.8, 1.15)
+        else: cue(s["music"], a, b)
+    fx = np.zeros((n, 2), np.float32)
+    def put(x, at, gain, wide=.35):
+        d = int(.011 * SR); r = np.concatenate([np.zeros(d), x])[: len(x)] * wide + x * (1 - wide); i = int(at * SR); m = min(len(x), n - i)
+        if m > 0 and i >= 0: fx[i:i + m, 0] += x[:m] * gain; fx[i:i + m, 1] += r[:m] * gain
+    LV = dict(wind_soft=.022, wind_mid=.03, torch=.022, fire=.034, dig=.03, room_tone=.006, clock_tick=.012, camp_far=.018, night_steppe=.018, cart=.022, hooves_slow=.03, rope=.02, fridge=.016)
+    for s in tl["scenes"]:
+        d = s["end"] - s["start"] + (1.2 if s["id"] != "S10" else -.55)
+        for b in s["beds"]: x = S.bed(b, d); x = S.fade(x / (np.sqrt((x ** 2).mean()) + 1e-9) * LV[b], .8, 1.0 if s["id"] != "S10" else .03); put(x, s["start"], 1, .6)
+        for x in s["shots"]:
+            if "rain" in x["vfx"]: r = S.bed("rain", x["end"] - x["start"] + .6); put(S.fade(r / np.sqrt((r ** 2).mean()) * .035, .5, .6), x["start"], 1, .7)
+            if x["id"] == x["id"] and x["kind"] == "map": p = S.paper(); put(p / np.abs(p).max(), x["start"], .10)
+        for nme, at, gn in s["ones"]: x = S.ONE[nme](); x = x / (np.abs(x).max() + 1e-9); put(x, at, gn * {"gallop": .42, "heart": .4, "sheep": .10, "camel": .16, "whistle": .07, "folk_far": .10, "pageturn": .16, "clock": .1, "kneel": .22, "dismount": .18, "dirt": .22, "bows": .3, "horse_snort": .16, "swell": .22, "horn_low": .2, "cloth": .14, "paper": .16, "bell_soft": .14, "spark": .2, "riser": .22, "whoosh_big": .3}.get(nme, .36))
+    ti = tl["title"]; x = S.ONE["hit_low"](); put(x, ti["start"] + .35, .5); x = S.whoosh(1.6); put(x, ti["start"] - .9, .4)
+    env = np.abs(vo).max(1); k = int(.03 * SR); env = np.maximum.reduceat(env, np.arange(0, n, k)); w = np.ones(12) / 12; env = np.clip(np.convolve(np.convolve(np.clip(env / .08, 0, 1), np.ones(9), "same").clip(0, 1), w, "same"), 0, 1); env = np.interp(np.arange(n), np.arange(len(env)) * k + k / 2, env).astype(np.float32)[:, None]
+    e = tl["scenes"][9]["end"] - .55; q = int(e * SR); mu[q:int(sc["S11"]["lines"][2][0] * SR)] *= 0; fx[q:int(sc["S11"]["start"] * SR)] *= 0; rv[q:int(sc["S11"]["start"] * SR)] *= 0
+    mix = vo + rv + mu * .42 * (1 - .56 * env) + fx * (1 - .30 * env); mix = mix[: int(tl["duration"] * SR)]
+    sf.write(B / "raw.wav", mix, SR, subtype="FLOAT"); sf.write(B / "bgd.wav", (mu * .42 * (1 - .56 * env) + fx * (1 - .3 * env))[: len(mix)], SR)
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(B / "raw.wav"), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr; j = json.loads(r[r.rindex("{"):])
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(B / "raw.wav"), "-af", f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true", "-ar", str(SR), str(B / "mix.wav")], check=True)
+    act = env[: len(mix), 0] > .9; rm = lambda y: 20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9); bg = (mu * .42 * (1 - .56 * env) + fx * (1 - .3 * env))[: len(mix)]
+    print("in", j["input_i"], "LRA", j["input_lra"]); [print(s["id"], "voice-bg dB", round(rm(vo[int(s["start"] * SR):int(s["end"] * SR)][act[int(s["start"] * SR):int(s["end"] * SR)]]) - rm(bg[int(s["start"] * SR):int(s["end"] * SR)][act[int(s["start"] * SR):int(s["end"] * SR)]]), 1)) for s in tl["scenes"]]
+
+
+def mux():
+    out = os.environ.get("OUT", str(B / "final.mp4"))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(B / "video.mp4"), "-i", str(B / "mix.wav"), "-i", str(EP / "subtitles.srt"), "-map", "0:v", "-map", "1:a", "-map", "2:s", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-c:s", "mov_text", "-metadata:s:s:0", "language=tur", "-metadata", "title=Cengiz Han'ın Mezarı — Bir Garip Tarih", "-movflags", "+faststart", out], check=True); print(out)
+
+
+if __name__ == "__main__":
+    c = sys.argv[1]
+    if c == "preview":
+        r = R(json.loads((B / "timeline.json").read_text()))
+        for a in sys.argv[2:]: cv2.imwrite(str(B / f"p_{a}.jpg"), r.u8(float(a)), [1, 88])
+    elif c == "video": video(int(sys.argv[2]) if len(sys.argv) > 2 else 4)
+    else: globals()[c]()
