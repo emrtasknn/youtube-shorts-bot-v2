@@ -344,6 +344,7 @@ class R:
             k = ease((t - q["a"]) / .45) * ease((q["b"] - t) / .4)
             if k > 0: im *= 1 - SH_BL * k * .8; blit(im, card(q["kind"], q["text"], t - q["a"] > 2.2), 60 - 60 * (1 - k), H - 236, k)
         for q in tl["src"]:
+            h = max([c["t"] + 4.9 for c in tl["chapters"] if c["t"] <= q["a"]] or [0]); q = dict(q, a=max(q["a"], h), b=max(q["b"], h + 3.4))   # wait for the day/time heading to leave
             k = fio(t, q["a"], q["b"], .5); im *= 1 - SH_BL * k; blit(im, txt(q["text"], 28 if "Saat" not in q["text"] else 40, SANS, (232, 214, 186)), 54, H - 130, k)
         for q in tl["talk"]:
             k = fio(t, q["a"] - .05, q["b"], .15)
