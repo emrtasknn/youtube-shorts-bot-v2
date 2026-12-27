@@ -17,10 +17,11 @@ SLOW = .92   # same pitch-preserving slow-down as the Franklin narrator
 PAUSE = {("S01", 2): .3, ("S01", 3): .7, ("S01", 4): .3, ("S03", 4): .4, ("S03", 7): .8, ("S04", 1): .3, ("S04", 2): .8, ("S05", 4): .4, ("S05", 6): .5, ("S05", 8): 1.0,
          ("S06", 4): .8, ("S07", 2): .4, ("S07", 6): .4, ("S07", 9): .3, ("S07", 10): .8, ("S08", 2): .5, ("S08", 3): 1.2, ("S08", 4): 1.2, ("S08", 7): .5, ("S09", 0): 1.6, ("S09", 2): 1.8, ("S09", 5): .6,
          ("S09", 8): 1.0, ("S10", 3): .5, ("S10", 4): .5, ("S10", 7): .6, ("S10", 8): .5, ("S10", 9): 1.0, ("S10", 10): .8, ("S10", 11): .5, ("S10", 12): .4, ("S11", 0): .6, ("S11", 5): .7, ("S11", 6): 1.4,
-         ("S12", 1): .7, ("S12", 2): .6, ("S12", 5): .8, ("S12", 6): .5, ("S12", 7): 1.6}
+         ("S12", 1): .7, ("S12", 2): .6, ("S12", 5): .8, ("S12", 6): .4, ("S12", 7): .6, ("S12", 8): 1.6, ("S11", 9): .5, ("S11", 10): .8}
 BIG = {("S05", 4, 0): "100", ("S05", 6, 0): "1.000", ("S05", 8, 0): "20.000", ("S10", 1, 1): "2.000", ("S11", 4, 1): "100 · 1.000 · 20.000", ("S11", 6, 0): "EFSANE"}           # kinetic type during a line
 STAMP = {"S03": "Tangut ülkesi · Ağustos 1227", "S04": "Kuzeye giden yol · 1227", "S06": "Burkan Haldun · Moğolistan", "S11": "Bugün"}
 SRC = {("S11", 8): "Kaynak: Marco Polo'nun seyahatnamesi, 1300 civarı", ("S11", 9): "Burkan Haldun, 2015'ten beri UNESCO Dünya Mirası listesinde"}
+CTA = [("sub", "S02", 4, "Yolculuğa katılın"), ("ask", "S05", 9, "Sizce doğru sayı hangisi?"), ("ask", "S11", 10, "Sizce mezar bulunmalı mı?"), ("sub", "S12", 7, "Birlikte gidelim")]   # calls to action: kind, scene, line, text
 NAMES = dict(T="TEMUR", K="KOMUTAN", A1="GENÇ ASKER", A2="YAŞLI ASKER", A3="İRİ ASKER")
 num = {"sekiz yüz yıl": "800 yıl", "Bin iki yüz yirmi yedi": "1227", "Bin beş yüz on sekiz": "1518", "iki bin kişi": "2.000 kişi", "yirmi bin": "20.000"}
 
@@ -78,7 +79,9 @@ def timeline():
                            ones=[(n, round(max(0, ls[l][0] + o), 3), g) for n, l, o, g in s["ones"]], shots=shots))
         if s["id"] == "S01": title = dict(start=round(t, 3), end=round(t + TITLE_D, 3)); t += TITLE_D - CH_PAD + .3
     endc = dict(start=round(t, 3), end=round(t + END_D, 3)); t += END_D
-    d = dict(duration=round(t, 3), scenes=scenes, voice=voice, subs=subs, talk=talk, big=big, src=srcs, chapters=chapters, title=title, end_card=endc)
+    L_ = {x["id"]: x["lines"] for x in scenes}
+    cta = [dict(kind=k, text=x, a=round(L_[s][l][0] + .3, 3), b=round(max(L_[s][l][1], L_[s][l][0] + 4.6), 3)) for k, s, l, x in CTA]
+    d = dict(cta=cta, duration=round(t, 3), scenes=scenes, voice=voice, subs=subs, talk=talk, big=big, src=srcs, chapters=chapters, title=title, end_card=endc)
     (B / "timeline.json").write_text(json.dumps(d, ensure_ascii=False, indent=1))
     (EP / "subtitles.srt").write_text("".join(f"{i}\n{stime(a)} --> {stime(b)}\n{x}\n\n" for i, (x, a, b) in enumerate(subs, 1)))
     L = [x["end"] - x["start"] for s in scenes for x in s["shots"]]
@@ -122,7 +125,7 @@ def shot_img(x, t):
     im, dp, hot = canvas(x["id"]); p = (t - x["start"]) / max(.1, x["end"] - x["start"]); p = .75 * min(1.1, max(-.1, p)) + .25 * ease(p) if 1 else p
     z0, z1, a0, a1, b0, b1 = MOVES[x["move"]]; z = (z0 + (z1 - z0) * p) * x.get('punch', 1); dx, dy = (a0 + (a1 - a0) * p) * W, (b0 + (b1 - b0) * p) * H
     v = x["vfx"]
-    if "shake" in v: dx += 9 * nz(t * 3.1, 1); dy += 11 * nz(t * 3.7, 5)
+    if "shake" in v: dx += 1.6 * nz(t * 1.1, 1); dy += 2.4 * nz(t * 1.3, 5)   # a faint tremor only
     if "handheld" in v: dx += 7 * nz(t * .35, 1); dy += 6 * nz(t * .3, 4)
     sc = z * 1.03 * W / CW
     mx = (XX - W / 2 - dx) / sc + CW / 2; my = (YY - H / 2 - dy) / sc + CH / 2
@@ -271,6 +274,19 @@ SH_TR = np.exp(-(((_x - .9) / .26) ** 2 + ((_y - .04) / .12) ** 2))[..., None] *
 SH_BC = np.exp(-(((_x - .5) / .42) ** 2 + ((_y - .9) / .14) ** 2))[..., None] * .5
 
 
+@lru_cache(8)
+def card(kind, text, done):
+    """Lower-left call-to-action: a subscribe button that gets pressed, or a comment prompt."""
+    f1, f2 = ImageFont.truetype(SERIF, 46), ImageFont.truetype(SANS, 32); f1.set_variation_by_name("Medium"); im = Image.new("RGBA", (900, 170), (0, 0, 0, 0)); g = ImageDraw.Draw(im)
+    lab = ("ABONE OLUNDU" if done else "ABONE OL") if kind == "sub" else "YORUMLARA YAZIN"; w = int(g.textlength(lab, font=f2)) + 104
+    g.text((14, 0), text, font=f1, fill=(250, 244, 232, 255)); g.rounded_rectangle((12, 82, 12 + w, 148), 33, fill=((92, 94, 98, 255) if done else (214, 32, 38, 255)) if kind == "sub" else (226, 170, 92, 255))
+    c = (255, 255, 255, 255) if kind == "sub" else (28, 20, 12, 255); g.text((84, 92), lab, font=f2, fill=c)
+    if kind == "ask": g.rounded_rectangle((36, 100, 70, 124), 7, fill=c); g.polygon([(42, 122), (42, 134), (54, 122)], fill=c)
+    elif done: g.line([(38, 115), (49, 126), (68, 104)], fill=c, width=6)
+    else: g.pieslice((38, 98, 66, 130), 180, 360, fill=c); g.rectangle((38, 113, 66, 123), fill=c); g.rectangle((33, 122, 71, 126), fill=c); g.ellipse((47, 125, 57, 134), fill=c)
+    a = np.asarray(im, np.float32) / 255; return np.concatenate([a[..., 2::-1], a[..., 3:]], 2)
+
+
 class R:
     def __init__(s, tl):
         s.tl = tl; s.sh = [dict(x, scene=q["id"]) for q in tl["scenes"] for x in q["shots"]]; s.S = {q["id"]: q for q in tl["scenes"]}
@@ -312,6 +328,9 @@ class R:
             if b["a"] - .05 <= t < b["b"]:
                 u = t - b["a"]; k = min(1, u / .12 if u > 0 else 0) * min(1, (b["b"] - t) / .4); side = b["text"] in ("100", "1.000", "20.000"); r = txt(b["text"], 130 if "·" in b["text"] else 165 if side else 220, SERIF, (250, 236, 214), 6, "Bold", 40)
                 z = 1 + .55 * math.exp(-u * 9) + .02 * u; r = cv2.resize(r, None, fx=z, fy=z); im *= 1 - (.12 if side else .35) * k; mid(im, r, 420 - r.shape[0] / 2, k) if not side else blit(im, r, 30, 400 - r.shape[0] / 2, k)
+        for q in tl.get("cta", []):
+            k = ease((t - q["a"]) / .45) * ease((q["b"] - t) / .4)
+            if k > 0: im *= 1 - SH_BL * k * .8; blit(im, card(q["kind"], q["text"], t - q["a"] > 2.2), 60 - 60 * (1 - k), H - 236, k)
         for q in tl["src"]:
             k = fio(t, q["a"], q["b"], .5); im *= 1 - SH_BL * k; blit(im, txt(q["text"], 28, SANS, (232, 214, 186)), 54, H - 130, k)
         for q in tl["talk"]:
@@ -325,7 +344,7 @@ class R:
         e = tl["end_card"]
         if t >= e["start"]:
             k = ease((t - e["start"]) / 1); im[:] = layer(parts(80, t, 30, -100, 40, 2.0), .9) * np.array([.10, .45, .9], np.float32) * k
-            mid(im, txt("BİR GARİP TARİH", 74, SERIF, (244, 232, 214), 8, "SemiBold", 20), 300, k); mid(im, txt("Sıradaki yolculuk: 1518 · Strazburg", 46, SERIF, (236, 206, 170), 1, "Medium"), 450, ease((t - e["start"] - .8))); mid(im, txt("Sence sıradaki durak neresi olmalı? Yorumlara yaz.", 32, SANS, (214, 216, 220)), 550, ease(t - e["start"] - 1.6)); mid(im, txt("Kaynakça ve görsel künyeleri açıklamada", 24, SANS, (170, 176, 186)), 900, ease(t - e["start"] - 2)); im *= min(1, max(0, (e["end"] - t) / 1))
+            mid(im, txt("BİR GARİP TARİH", 74, SERIF, (244, 232, 214), 8, "SemiBold", 20), 300, k); mid(im, txt("Sıradaki yolculuk: 1518 · Strazburg", 46, SERIF, (236, 206, 170), 1, "Medium"), 450, ease((t - e["start"] - .8))); mid(im, txt("Sizce sıradaki durak neresi olmalı? Yorumlara yazın.", 32, SANS, (214, 216, 220)), 550, ease(t - e["start"] - 1.6)); mid(im, txt("Kaynakça ve görsel künyeleri açıklamada", 24, SANS, (170, 176, 186)), 900, ease(t - e["start"] - 2)); im *= min(1, max(0, (e["end"] - t) / 1))
         return im * VIG + GR[int(t * FPS) % 5]
     def u8(s, t): return (np.clip(s.frame(t), 0, 1) * 255 + .5).astype(np.uint8)
 
@@ -341,7 +360,9 @@ def chunk(a):
 
 def video(w=4):
     n = int(json.loads((B / "timeline.json").read_text())["duration"] * FPS); k = 64
-    with Pool(w) as p: fs = p.map(chunk, [(i, n * i // k, n * (i + 1) // k) for i in range(k)], chunksize=1)
+    bf = B / "bounds.json"; b = json.loads(bf.read_text()) if bf.exists() else [n * i // k for i in range(k + 1)]     # bounds.json lets a fix re-render only its own chunks
+    assert b[-1] == n
+    with Pool(w) as p: fs = p.map(chunk, [(i, b[i], b[i + 1]) for i in range(len(b) - 1)], chunksize=1)
     (B / "l.txt").write_text("".join(f"file '{f}'\n" for f in fs)); subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(B / "l.txt"), "-c", "copy", str(B / "video.mp4")], check=True); print("video ok")
 
 
@@ -402,6 +423,8 @@ def audio():
             if "rain" in x["vfx"]: r = S.bed("rain", x["end"] - x["start"] + .6); put(S.fade(r / np.sqrt((r ** 2).mean()) * .035, .5, .6), x["start"], 1, .7)
             if x["id"] == x["id"] and x["kind"] == "map": p = S.paper(); put(p / np.abs(p).max(), x["start"], .10)
         for nme, at, gn in s["ones"]: x = S.ONE[nme](); x = x / (np.abs(x).max() + 1e-9); put(x, at, gn * {"gallop": .42, "heart": .4, "sheep": .10, "camel": .16, "whistle": .07, "folk_far": .10, "pageturn": .16, "clock": .1, "kneel": .22, "dismount": .18, "dirt": .22, "bows": .3, "horse_snort": .16, "swell": .22, "horn_low": .2, "cloth": .14, "paper": .16, "bell_soft": .14, "spark": .2, "riser": .22, "whoosh_big": .3}.get(nme, .36))
+    for q in tl["cta"]:
+        x = S.pageturn() if q["kind"] == "ask" else S.ONE["bell_soft"](); put(x / np.abs(x).max(), q["a"] + (0 if q["kind"] == "ask" else 2.2), .09)
     ti = tl["title"]; x = S.ONE["hit_low"](); put(x, ti["start"] + .35, .5); x = S.whoosh(1.6); put(x, ti["start"] - .9, .4)
     env = np.abs(vo).max(1); k = int(.03 * SR); env = np.maximum.reduceat(env, np.arange(0, n, k)); w = np.ones(12) / 12; env = np.clip(np.convolve(np.convolve(np.clip(env / .08, 0, 1), np.ones(9), "same").clip(0, 1), w, "same"), 0, 1); env = np.interp(np.arange(n), np.arange(len(env)) * k + k / 2, env).astype(np.float32)[:, None]
     e = tl["scenes"][9]["end"] - .55; q = int(e * SR); mu[q:int(sc["S11"]["lines"][2][0] * SR)] *= 0; fx[q:int(sc["S11"]["start"] * SR)] *= 0; rv[q:int(sc["S11"]["start"] * SR)] *= 0

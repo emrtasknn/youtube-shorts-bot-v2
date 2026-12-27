@@ -1463,20 +1463,52 @@
   "text": "Ayakkabılarımı bağladım. Rahat olanları seçtim.",
   "dur": 2.576
  },
+ "S12_08_0": {
+  "scene": "S12",
+  "line": 8,
+  "k": 0,
+  "spk": "N",
+  "text": "Ben bir zaman yolcusuyum.",
+  "dur": 1.306
+ },
+ "S12_08_1": {
+  "scene": "S12",
+  "line": 8,
+  "k": 1,
+  "spk": "N",
+  "text": "Bir sonraki yolculukta görüşürüz.",
+  "dur": 1.782
+ },
+ "S11_10_0": {
+  "scene": "S11",
+  "line": 10,
+  "k": 0,
+  "spk": "N",
+  "text": "Sizce bir gün bulunacak mı?",
+  "dur": 1.393
+ },
+ "S11_10_1": {
+  "scene": "S11",
+  "line": 10,
+  "k": 1,
+  "spk": "N",
+  "text": "Yoksa hiç bulunmaması mı daha iyi? Yorumlara yazın.",
+  "dur": 2.952
+ },
  "S12_07_0": {
   "scene": "S12",
   "line": 7,
   "k": 0,
   "spk": "N",
-  "text": "Ben bir zaman yolcusuyum.",
-  "dur": 1.306
+  "text": "Benimle gelecekseniz abone olun.",
+  "dur": 1.751
  },
  "S12_07_1": {
   "scene": "S12",
   "line": 7,
   "k": 1,
   "spk": "N",
-  "text": "Bir sonraki yolculukta görüşürüz.",
-  "dur": 1.782
+  "text": "Bu yolda bir arkadaş iyi olurdu.",
+  "dur": 1.754
  }
 }

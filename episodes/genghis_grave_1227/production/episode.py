@@ -218,7 +218,8 @@ SCENES = [
          ("N", "Neyse ki bu olay bir efsane."),
          ("N", "Mezarı kazanların öldürüldüğüne dair o dönemden bir kanıt yok."),
          ("N", "Marco Polo yolda öldürülen yirmi bin kişiden söz eder, ama başka bir hanın, torunu Möngke'nin cenazesi için. Tarihçiler onu bile şüpheyle karşılar."),
-         ("N", "Gerçek olan şu: Cengiz Han'ın mezarı hâlâ bulunamadı. Ve kutsal sayılan o dağı, nesiller boyunca muhafızlar korudu.")],
+         ("N", "Gerçek olan şu: Cengiz Han'ın mezarı hâlâ bulunamadı. Ve kutsal sayılan o dağı, nesiller boyunca muhafızlar korudu."),
+         ("N", "Sizce bir gün bulunacak mı? Yoksa hiç bulunmaması mı daha iyi? Yorumlara yazın.")],
   shots=[sh("k01", 0, "a small quiet modern kitchen at night, a softly lit open refrigerator, warm cosy light, empty room", "in", [], GEN),
          sh("k02", 2, "close-up of a man's dirty hands with soil under the fingernails resting on an old paper map on a desk, warm lamp", "in", ["dustlight"]),
          sh("k03", 3, f"{TRAV}, sitting at a modern desk under a lamp surrounded by piles of open old history books, night, bookshelves", "in", ["dustlight"]),
@@ -228,7 +229,7 @@ SCENES = [
          sh("k08", 8, "medieval Venetian merchant traveller seen from behind writing in a manuscript by candlelight in a stone room", "in", ["flicker"]),
          sh("f01", 9, "", "in", ["fog", "rays"]),
          sh("k10", 9.5, "a lone Mongolian East Asian guard on horseback watching over a misty forested mountain at dawn, silhouette", "out", ["fog", "rays"])]),
- dict(id="S12", chapter="Sıradaki Yolculuk", music="finale", beds=["room_tone"], ones=[("cloth", 0, 0.3, .7), ("pageturn", 3, 0.4, .9), ("folk_far", 4, 0.0, .9), ("riser", 7, 0.0, .9), ("whoosh_big", 7, 2.6, .9)],
+ dict(id="S12", chapter="Sıradaki Yolculuk", music="finale", beds=["room_tone"], ones=[("cloth", 0, 0.3, .7), ("pageturn", 3, 0.4, .9), ("folk_far", 4, 0.0, .9), ("riser", 8, 0.0, .9), ("whoosh_big", 8, 2.6, .9)],
   lines=[("N", "Zırhı çıkarıp dolaba, yün paltomun yanına astım. Biri buz kokuyordu, öteki at."),
          ("N", "Bir süre hiçbir yere gitmeyecektim."),
          ("N", "Gerçekten."),
@@ -236,6 +237,7 @@ SCENES = [
          ("N", "Bin beş yüz on sekiz, Strazburg. Bir kadın sokağa çıkmış ve dans etmeye başlamış. Günlerce durmamış. Sonra başkaları da ona katılmış."),
          ("N", "Üstelik bu seferki efsane değil."),
          ("N", "Ayakkabılarımı bağladım. Rahat olanları seçtim."),
+         ("N", "Benimle gelecekseniz abone olun. Bu yolda bir arkadaş iyi olurdu."),
          ("N", "Ben bir zaman yolcusuyum. Bir sonraki yolculukta görüşürüz.")],
   shots=[sh("l01", 0, "an open wooden wardrobe, a Mongol leather lamellar armor and a long dark wool greatcoat hanging side by side, warm lamp light", "in", ["dustlight"]),
          sh("l02", 1, f"{COAT}, sinking tiredly into an old armchair by a window at night, warm lamp, tea on the table", "out", ["dustlight"]),
@@ -243,7 +245,7 @@ SCENES = [
          sh("l04", 4, "a woman in 16th century dress dancing alone in a narrow cobbled street with half-timbered houses in Strasbourg, bright summer day, townspeople staring at her", "in", ["dustlight"]),
          sh("l05", 4.6, "a crowd of people in 16th century clothes dancing wildly in a medieval town square between half-timbered houses, summer light", "right", ["dustlight"]),
          sh("l06", 6, "close-up of hands tying the laces of comfortable modern running shoes on a wooden floor", "in", []),
-         sh("l07", 7, f"{COAT}, standing in a dark room holding up {WATCH}, blue light flooding the room, light particles", "in", ["warp"])]),
+         sh("l07", 8, f"{COAT}, standing in a dark room holding up {WATCH}, blue light flooding the room, light particles", "in", ["warp"])]),
 ]
 
 VOICE_DESC = {  # VoxCPM2 voice design; N is cloned from the Franklin narrator reference
