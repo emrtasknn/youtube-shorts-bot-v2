@@ -1,0 +1,6 @@
+# Generated media, reproducible with production/*.py and archived outside git
+assets/generated/
+audio/lines/
+audio/music/
+audio/voices/cand_*.wav
+__pycache__/
