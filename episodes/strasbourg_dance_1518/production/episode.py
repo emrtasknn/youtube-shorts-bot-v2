@@ -7,13 +7,13 @@ A shot is anchored to the line where it starts; it lasts until the next shot sta
 TITLE = "DURAMAYAN ŞEHİR"
 SUBTITLE = "Strazburg, 1518"
 
-TRAV = "a man seen from behind wearing a plain off-white linen shirt, a brown leather vest and dark wool hose, short dark hair, face not visible"
+TRAV = "a man seen from behind wearing a plain off-white linen shirt, a brown leather vest, tight grey wool hose and flat soft leather medieval shoes, short dark hair, face not visible"
 APO = "a young woman of about thirty with auburn hair under a white linen cap, pale green wool dress with a white apron, early 16th century"
-KLAUS = "a stocky red-cheeked man of about forty with a short brown beard, mustard yellow doublet and a blue felt beret, early 16th century"
+KLAUS = "a stocky friendly man of about forty with a natural pale complexion with a short brown beard, mustard yellow doublet and a blue felt beret, early 16th century"
 TROF = "a thin woman in her forties with dark blonde braided hair, dark red wool dress with a white apron, early 16th century"
 STYLE = "cinematic film still from a historical epic, 35mm anamorphic photography, natural light, realistic, highly detailed"
 WATCH = "an ornate antique brass pocket watch with glowing blue light inside its face"
-SHOES = "a pair of simple bright red leather medieval shoes"
+SHOES = "a pair of plain bright red soft leather medieval slippers, flat, no laces, no heel"
 NIGHT = "dark modern room at night, cold blue moonlight, rain on the window"
 
 GEN, NOW, MAP = "CANLANDIRMA", "GÜNÜMÜZ", "HARİTA"
@@ -33,9 +33,9 @@ SCENES = [
          ("N", "Düşmesin diye kolundan tuttuğum kadın, kulağıma fısıldıyor."),
          ("P", "Ne olur, müziği durdurun."),
          ("N", "Kimse durdurmuyor. Çünkü bu şehirde müzik, ilaç diye yazıldı.")],
-  shots=[sh("a02", 0, "epic wide shot of a large wooden stage in a medieval market square crowded with over a hundred people in early 16th century clothes dancing wildly with raised arms, drummers and bagpipers, half-timbered houses, gothic cathedral with one spire behind, sunset", "in", ["dust", "beat"]),
-         sh("a01", 1, "low angle close-up of a man's foot in a thin worn leather medieval shoe tapping on rough wooden stage planks, dust jumping, blurred dancing crowd in the background, warm sunset light", "in", ["dust", "beat"]),
-         sh("a06", 2, "early 16th century drummers and bagpipers playing loudly on a wooden stage above a crowd, seen from below against an orange sky", "in", ["dust", "beat"]),
+  shots=[sh("a02", 0, "epic wide shot of a large wooden stage in a medieval market square packed with over a hundred peasants dancing wildly, jumping and spinning with raised arms and flying skirts, half-timbered houses, gothic cathedral with one spire behind, sunset", "in", ["dust", "beat"]),
+         sh("a01", 1, "low angle close-up of a man's lower legs in tight grey wool hose and flat heelless soft leather medieval turnshoes, one foot tapping on rough wooden stage planks, dust jumping, blurred dancing crowd in the background, warm sunset light", "in", ["dust", "beat"]),
+         sh("a06", 2, "close-up low angle of three early 16th century musicians on a wooden stage, one squeezing a leather bagpipe with wooden drones, two beating rope-tensioned drums, against an orange sunset sky", "in", ["dust", "beat"]),
          sh("a03", 2.55, "close-up of an exhausted man in early 16th century clothes dancing with an empty stare and sweat on his face, not smiling, blurred dancing people around him, sunset", "in", ["dust", "beat"]),
          sh("a04", 3, f"{TRAV}, holding up {APO}, who leans exhausted on his arm among dancing people on a wooden stage, sunset backlight", "in", ["dust", "beat"]),
          sh("a05", 4, f"close-up portrait of {APO}, exhausted pleading eyes, strands of hair stuck to her forehead, sunset light, dancing people blurred behind her", "in", ["dust"]),
@@ -48,7 +48,7 @@ SCENES = [
          ("N", "Giderken kendime tek bir kural koymuştum: Ne olursa olsun, dans etme. O kuralı bozdum. Ve galiba bir şeyi gözden kaçırdım."),
          ("N", "En baştan anlatacağım. Siz de dikkatli dinleyin, çünkü benim göremediğimi belki siz görürsünüz."),
          ("N", "Bu yolculuklarda yanımda olmak isterseniz, kanala abone olun.")],
-  shots=[sh("b01", 0, f"top view of {TRAV}, lying face down on a wooden floor, {NIGHT}", "in", ["rainwin"]),
+  shots=[sh("b01", 0, f"a man in a white linen shirt and brown leather vest lying flat on his stomach asleep on a wooden floor, seen from behind his feet, legs straight and together, two red leather slippers in the foreground, head far away and turned away, {NIGHT}", "in", ["rainwin"]),
          sh("b02", 1, f"close-up of a man's feet wearing {SHOES}, lying on a wooden floor, {NIGHT}", "in", []),
          sh("b03", 1.55, "close-up of an open hand on a wooden floor holding an antique brass pocket watch, the watch is dark and stopped, cold blue moonlight, night", "in", []),
          sh("map_str", 2, "", "in", [], MAP, kind="map"),
@@ -65,14 +65,14 @@ SCENES = [
          ("N", "Sabah, aynı sokaktan bir ses geldi."),
          ("N", "Taşa vuran bir çift ayak.")],
   shots=[sh("c01", 0, "a narrow cobbled street in Strasbourg between tall half-timbered houses on a hot summer day, gothic cathedral with a single spire above the roofs, townspeople in early 16th century clothes gathering in a crowd", "up", ["dust", "rays"]),
-         sh("c02", .5, "seen over the shoulders of a laughing and clapping crowd in early 16th century clothes in a narrow street, someone dancing in the gap between them, summer sunlight", "in", ["dust"]),
+         sh("c02", .5, "seen over the shoulders of a laughing and clapping crowd in early 16th century clothes in a narrow street, a woman in a dark red dress with a white apron dancing in the gap between them, summer sunlight", "in", ["dust"]),
          sh("c03", 1, f"{TROF}, dancing alone in the middle of a narrow cobbled street, spinning with arms thrown out, skirt flying, crowd watching, bright summer sun", "in", ["dust", "sway"]),
          sh("c04", 2, f"a worried bald man in a grey early 16th century tunic reaching out and pleading with {TROF}, who keeps dancing and ignores him, narrow street, summer", "in", ["dust"]),
          sh("c05", 3, f"{TRAV}, standing among a laughing crowd in a narrow medieval street, watching a woman in a dark red dress dance, summer light", "in", ["dust"]),
          sh("c06", 4, f"close-up of {TROF}, blank distant stare, mouth closed, hair flying, motion blur, sunlit street behind her", "in", ["dust"]),
          sh("c07", 5, f"{TROF}, asleep collapsed on the cobblestones of a narrow street at dusk, a man in a grey tunic kneeling beside her, people walking away, blue evening light", "out", ["fog"]),
          sh("c08", 6, "an empty narrow cobbled medieval street at dawn, half-timbered houses, pale light, mist", "in", ["fog"]),
-         sh("c09", 7, "extreme close-up of a woman's feet in worn leather shoes stamping on wet cobblestones, hem of a dark red wool dress swirling, dawn light", "in", ["fog", "sway"])]),
+         sh("c09", 7, "extreme close-up of a woman's feet in flat soft leather medieval slippers without laces, mid-step, stamping on wet cobblestones, long hem of a dark red wool dress swirling, dawn light", "in", ["fog", "sway"])]),
  dict(id="S04", tag="BUGÜN 03:31", place="Bugün", chapter="İlk Şüpheli", tick=0, beds=["room_tone", "rain_window"], ones=[("pageturn", 0, 0.2, .9), ("scratch", 3, 1.9, .8), ("drips", 4, 0.0, 1.0), ("tap", 5, 0.2, .8)],
   lines=[("N", "Kitapları masaya yığdım. Bir sebep arıyordum."),
          ("N", "İlk şüpheli bir küftü. Çavdarda yetişir, ekmeğe karışır, insana olmayan şeyler gösterir."),
@@ -81,7 +81,7 @@ SCENES = [
          ("N", "Mutfakta musluk damlıyordu. Damla. Damla. Damla."),
          ("N", "Kalkıp kapattım. Neden bu kadar rahatsız olduğumu bilmiyordum.")],
   shots=[sh("d01", 0, f"{TRAV}, at a desk covered with piles of open old books and notes under one desk lamp, {NIGHT}", "in", ["rainwin", "dustlight"]),
-         sh("d02", 1, "macro photograph of an ear of rye with several long dark purple-black ergot fungus spurs growing between the grains, dark background, cold light", "in", ["dustlight"]),
+         sh("d02", 1, "macro photograph of a ripe ear of rye, three thick black curved horn-shaped growths like dark claws sticking out between the pale grains, dark background, cold light", "in", ["dustlight"]),
          sh("d03", 1.6, "a dark loaf of medieval rye bread on a wooden table with scattered rye ears and flour, dim cold light", "right", ["dustlight"]),
          sh("d04", 3, "close-up of a hand crossing out a line with a thick black pen in a paper notebook, desk lamp, night", "in", []),
          sh("d05", 4, "extreme close-up of a chrome kitchen tap with a single water drop falling into a dark sink, night, cold blue light", "in", []),
@@ -98,7 +98,7 @@ SCENES = [
          ("L", "Ben sadece geçiyordum."),
          ("N", "Ben de sadece geçiyordum.")],
   shots=[sh("e01", 0, f"{TROF}, sitting in an open wooden horse cart leaving through a medieval stone city gate, two guards beside her, summer morning", "out", ["dust"]),
-         sh("e02", 1, f"{TRAV}, standing relieved in a sunny medieval street, a horse cart disappearing far away", "in", ["dust"]),
+         sh("e02", 1, f"{TRAV}, standing with lowered shoulders in a sunny medieval street, a horse cart disappearing far away", "in", ["dust"]),
          sh("e03", 2, "a middle-aged man in a brown early 16th century tunic suddenly dancing in a medieval street with a blank stare, very close to the camera, people stepping back in shock", "in", ["dust", "sway"]),
          sh("e04", 2.5, "a young girl of about eighteen in a blue early 16th century dress dancing with a blank stare in a medieval street, two other people dancing behind her at the corner", "right", ["dust", "sway"]),
          sh("e05", 3, "high angle view of a medieval town street with about thirty scattered people in early 16th century clothes dancing alone between half-timbered houses, frightened onlookers in doorways", "out", ["dust", "sway"]),
@@ -144,7 +144,7 @@ SCENES = [
          ("N", "Benim düşünecek vaktim kalmamıştı.")],
   shots=[sh("h01", 0, "a festive medieval market square with colorful flags, a wooden stage with musicians and dancing people, smiling children watching, bright noon sun, half-timbered houses", "right", ["dust"]),
          sh("h02", 1, "close-up of a pale exhausted woman in early 16th century clothes dancing with an empty unfocused stare, harsh sun, sweat", "in", ["dust", "beat"]),
-         sh("h03", 1.4, "low angle close-up of many feet in torn worn-out leather shoes dancing on wooden planks, dust, sunlight", "right", ["dust", "beat"]),
+         sh("h03", 1.4, "low angle close-up of many feet in torn worn-out leather shoes dancing on wooden planks, flat soft medieval turnshoes and wool hose, dust, sunlight", "right", ["dust", "beat"]),
          sh("h04", 1.7, "close-up of hands beating a large medieval drum fast, motion blur, sunlight", "in", ["dust", "beat"]),
          sh("h05", 2, "high aerial view of a medieval market square with a wooden stage packed with hundreds of tiny dancing people, long evening shadows, gothic cathedral", "out", ["dust", "beat"]),
          sh("h06", 3, "a round-faced baker in a white flour-dusted apron and cap standing in the front row of a crowd watching a stage, afternoon light", "in", ["dust"]),
@@ -188,7 +188,7 @@ SCENES = [
   shots=[sh("j01", 0, "close-up of very old handwritten parchment council records with faded ink and a wax seal on a desk under one cold desk lamp, night", "right", ["dustlight"]),
          sh("j02", 1, "an old thick chronicle book open on a desk, gothic blackletter pages, a man's finger following a line, cold lamp, night", "in", ["dustlight"]),
          sh("j03", 1.5, "a wall covered with pinned notes, old maps, woodcut prints of dancers and red strings, dark room at night, desk lamp", "right", ["dustlight"]),
-         sh("j04", 2, "a barren failed grain field under a grey stormy sky, a poor early 16th century peasant family walking along a muddy road", "left", ["fog"]),
+         sh("j04", 2, "a barren field of short sparse withered wheat stubble flattened by rain under a grey stormy sky, a poor early 16th century peasant family walking along a muddy road", "left", ["fog"]),
          sh("j05", 3, "frightened early 16th century townspeople praying on their knees in a dark gothic church, hundreds of candles", "in", ["flicker"]),
          sh("j06", 4, f"{TRAV}, leaning back in a chair at a desk full of papers, looking at a wall of pinned notes, {NIGHT}", "in", ["rainwin"]),
          sh("i08", 5.3, "", "in", ["fog", "sway"]),
@@ -219,8 +219,8 @@ SCENES = [
   shots=[sh("l01", 0, "a small chapel built inside a rock cave on a forested hill, warm candlelight glowing from the entrance, pilgrims walking up a path at dusk", "in", ["fog", "flicker"]),
          sh("f01", .55, "", "right", ["flicker"]),
          sh("l02", 1, "a kindly old priest kneeling and putting a bright red leather shoe on a pilgrim's foot in a candlelit cave chapel", "in", ["flicker"]),
-         sh("l03", 1.6, f"a kindly old priest holding out {SHOES} toward the camera in a candlelit cave chapel, first-person view", "in", ["flicker"]),
-         sh("l04", 2, "close-up of a man's hands pulling a bright red leather medieval shoe onto his right foot, stone floor, candlelight", "in", ["flicker"]),
+         sh("l03", 1.6, f"a kindly old bald Renaissance monk with a long white beard in a brown hooded habit, holding out a pair of thin handmade red leather slipper shoes with soft pointed toes toward the camera in a candlelit cave chapel, first-person view", "in", ["flicker"]),
+         sh("l04", 2, "close-up of a man's bare-wristed hands pulling a thin soft handmade red leather slipper with a pointed toe onto his foot in grey wool hose, no laces, no watch, no jewelry, stone floor, candlelight", "in", ["flicker"]),
          sh("l05", 3, "a circle of pilgrims in early 16th century clothes and bright red shoes walking slowly around a stone altar with candles in a cave chapel, incense smoke", "right", ["flicker", "fog"]),
          sh("f02", 4, "", "in", ["flicker"]),
          sh("l06", 6, f"close-up portrait of {APO}, laughing softly with tears of relief in her eyes, warm candlelight", "in", ["flicker"]),
@@ -244,7 +244,7 @@ SCENES = [
   shots=[sh("j07", 0, "", "in", ["dustlight"]),
          sh("m01", 1, "close-up of a man's fingers winding the crown of an antique brass pocket watch over a desk, dark room, faint blue light beginning to glow", "in", ["glow"]),
          sh("i02", 2, "", "in", ["glow"]),
-         sh("m02", 3, f"close-up of a man's foot in a bright red leather medieval shoe tapping on a dark wooden floor, {NIGHT}", "in", ["beat"]),
+         sh("m02", 3, f"close-up of a man's foot in a flat plain red leather slipper without laces, toe lifted, tapping on a dark wooden floor, {NIGHT}", "in", ["beat"]),
          sh("i08", 4, "", "out", ["rewind", "fog"]),
          sh("h06", 5, "", "out", ["rewind"]),
          sh("e06", 6, "", "out", ["rewind"]),
@@ -252,9 +252,9 @@ SCENES = [
          sh("c02", 8, "", "out", ["rewind"]),
          sh("m03", 8.5, "a completely empty narrow cobbled medieval street in bright morning light, half-timbered houses, one open door, silence", "in", ["dust"]),
          sh("m04", 9.3, f"{TROF}, standing calm and alone in the doorway of her half-timbered house, looking curiously toward the camera, bright morning, empty street", "in", ["dust"]),
-         sh("m05", 9.75, f"first-person view of a man's hand holding {WATCH} in an empty sunny medieval street, a woman in a dark red dress blurred in the background at her door", "in", ["glow"]),
+         sh("m05", 9.75, f"first-person view of a man's hand holding {WATCH} in an empty narrow sunny medieval street, exactly one small distant woman in a dark red dress standing alone on the right side, blurred, left side of the street empty", "in", ["glow"]),
          sh("m06", 10, f"close-up portrait of {TROF}, head tilted slightly to one side as if listening to a quiet sound, curious eyes, morning light", "in", ["dust"]),
-         sh("m07", 12, "extreme close-up of a woman's foot in a leather shoe under the hem of a dark red wool dress, heel lifting off a stone doorstep, morning light", "in", ["dust"]),
+         sh("m07", 12, "extreme close-up of a woman's foot in a thin flat soft brown leather slipper without laces or heel, under the hem of a dark red wool dress, lifting off a stone doorstep, morning light", "in", ["dust"]),
          sh("m08", 13, f"{TRAV}, standing in a dark room holding up {WATCH}, blue light on the walls, {NIGHT}", "out", ["glow", "rainwin"])]),
  dict(id="S14", tag="BUGÜN 04:11", place="Bugün", chapter="Kâğıt", tick=0, beds=["room_tone", "rain_window"], ones=[("drawer", 0, 1.6, .9), ("paper", 1, 1.2, .9), ("hit_low", 4, 0.0, .9), ("heart", 6, -0.6, .8), ("riser", 7, -0.3, 1.0), ("paper", 7, 0.6, .7)],
   lines=[("N", "Saati bir havluya sardım, çekmeceye kapattım. Ayakkabıları çıkardım."),

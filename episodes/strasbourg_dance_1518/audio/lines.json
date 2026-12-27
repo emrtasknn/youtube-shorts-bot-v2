@@ -462,5 +462,1101 @@
   "spk": "L",
   "text": "Ben sadece geçiyordum.",
   "dur": 1.108
+ },
+ "S05_09_0": {
+  "scene": "S05",
+  "line": 9,
+  "k": 0,
+  "spk": "N",
+  "text": "Ben de sadece geçiyordum.",
+  "dur": 1.398
+ },
+ "S06_00_0": {
+  "scene": "S06",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "Bir şapel hatırlıyorum.",
+  "dur": 1.068
+ },
+ "S06_00_1": {
+  "scene": "S06",
+  "line": 0,
+  "k": 1,
+  "spk": "N",
+  "text": "Duvar dibinde sıra sıra kırmızı ayakkabı.",
+  "dur": 2.135
+ },
+ "S06_00_2": {
+  "scene": "S06",
+  "line": 0,
+  "k": 2,
+  "spk": "N",
+  "text": "Apolonia kıpırdamadan duruyordu.",
+  "dur": 1.761
+ },
+ "S06_01_0": {
+  "scene": "S06",
+  "line": 1,
+  "k": 0,
+  "spk": "P",
+  "text": "Ne kadar zamandır duruyorum?",
+  "dur": 1.626
+ },
+ "S06_02_0": {
+  "scene": "S06",
+  "line": 2,
+  "k": 0,
+  "spk": "N",
+  "text": "Hayır.",
+  "dur": 0.459
+ },
+ "S06_03_0": {
+  "scene": "S06",
+  "line": 3,
+  "k": 0,
+  "spk": "N",
+  "text": "Oraya daha var.",
+  "dur": 0.803
+ },
+ "S06_03_1": {
+  "scene": "S06",
+  "line": 3,
+  "k": 1,
+  "spk": "N",
+  "text": "Önce sahneyi anlatmalıyım.",
+  "dur": 1.401
+ },
+ "S07_00_0": {
+  "scene": "S07",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "Şehrin ileri gelenleri toplandı.",
+  "dur": 1.906
+ },
+ "S07_00_1": {
+  "scene": "S07",
+  "line": 0,
+  "k": 1,
+  "spk": "N",
+  "text": "Bir din adamı ayağa kalktı.",
+  "dur": 1.499
+ },
+ "S07_01_0": {
+  "scene": "S07",
+  "line": 1,
+  "k": 0,
+  "spk": "C",
+  "text": "Bu, Aziz Vitus'un laneti.",
+  "dur": 2.142
+ },
+ "S07_02_0": {
+  "scene": "S07",
+  "line": 2,
+  "k": 0,
+  "spk": "N",
+  "text": "O günlerde buna inanan çoktu.",
+  "dur": 1.796
+ },
+ "S07_02_1": {
+  "scene": "S07",
+  "line": 2,
+  "k": 1,
+  "spk": "N",
+  "text": "Aziz kızarsa, insanı dans ettirirdi.",
+  "dur": 2.307
+ },
+ "S07_03_0": {
+  "scene": "S07",
+  "line": 3,
+  "k": 0,
+  "spk": "N",
+  "text": "Hekimler başka düşünüyordu.",
+  "dur": 1.45
+ },
+ "S07_03_1": {
+  "scene": "S07",
+  "line": 3,
+  "k": 1,
+  "spk": "N",
+  "text": "Onlara göre kan fazla ısınmıştı.",
+  "dur": 1.929
+ },
+ "S07_03_2": {
+  "scene": "S07",
+  "line": 3,
+  "k": 2,
+  "spk": "N",
+  "text": "Peki çare neydi?",
+  "dur": 1.065
+ },
+ "S07_04_0": {
+  "scene": "S07",
+  "line": 4,
+  "k": 0,
+  "spk": "N",
+  "text": "Daha çok dans.",
+  "dur": 0.868
+ },
+ "S07_05_0": {
+  "scene": "S07",
+  "line": 5,
+  "k": 0,
+  "spk": "N",
+  "text": "Hastalar dans ede ede iyileşecekti.",
+  "dur": 2.053
+ },
+ "S07_05_1": {
+  "scene": "S07",
+  "line": 5,
+  "k": 1,
+  "spk": "N",
+  "text": "Lonca salonları boşaltıldı.",
+  "dur": 1.592
+ },
+ "S07_05_2": {
+  "scene": "S07",
+  "line": 5,
+  "k": 2,
+  "spk": "N",
+  "text": "At pazarına koca bir sahne kuruldu.",
+  "dur": 1.932
+ },
+ "S07_05_3": {
+  "scene": "S07",
+  "line": 5,
+  "k": 3,
+  "spk": "N",
+  "text": "Davulcular, gaydacılar tutuldu.",
+  "dur": 2.022
+ },
+ "S07_05_4": {
+  "scene": "S07",
+  "line": 5,
+  "k": 4,
+  "spk": "N",
+  "text": "Klaus da aralarındaydı.",
+  "dur": 1.327
+ },
+ "S07_06_0": {
+  "scene": "S07",
+  "line": 6,
+  "k": 0,
+  "spk": "N",
+  "text": "Bir de yorulanları ayakta tutacak güçlü adamlar arıyorlardı.",
+  "dur": 3.156
+ },
+ "S07_06_1": {
+  "scene": "S07",
+  "line": 6,
+  "k": 1,
+  "spk": "N",
+  "text": "Yanlış yerde duruyordum. Yine.",
+  "dur": 1.592
+ },
+ "S07_07_0": {
+  "scene": "S07",
+  "line": 7,
+  "k": 0,
+  "spk": "N",
+  "text": "Elime birkaç kuruş verdiler.",
+  "dur": 1.604
+ },
+ "S07_08_0": {
+  "scene": "S07",
+  "line": 8,
+  "k": 0,
+  "spk": "N",
+  "text": "İşim, insanların durmasına engel olmaktı.",
+  "dur": 2.475
+ },
+ "S08_00_0": {
+  "scene": "S08",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "İlk saat bir panayıra benziyordu.",
+  "dur": 1.901
+ },
+ "S08_00_1": {
+  "scene": "S08",
+  "line": 0,
+  "k": 1,
+  "spk": "N",
+  "text": "Bayraklar, davullar, seyreden çocuklar.",
+  "dur": 2.423
+ },
+ "S08_01_0": {
+  "scene": "S08",
+  "line": 1,
+  "k": 0,
+  "spk": "N",
+  "text": "Sonra yüzlere baktım.",
+  "dur": 1.194
+ },
+ "S08_01_1": {
+  "scene": "S08",
+  "line": 1,
+  "k": 1,
+  "spk": "N",
+  "text": "Gözleri bir yere bakmıyordu. Ayakkabıları yırtılmıştı.",
+  "dur": 3.417
+ },
+ "S08_01_2": {
+  "scene": "S08",
+  "line": 1,
+  "k": 2,
+  "spk": "N",
+  "text": "Davul hızlanıyor, onlar da hızlanıyordu.",
+  "dur": 2.25
+ },
+ "S08_02_0": {
+  "scene": "S08",
+  "line": 2,
+  "k": 0,
+  "spk": "N",
+  "text": "Her sabah dansçıları saydım.",
+  "dur": 1.522
+ },
+ "S08_02_1": {
+  "scene": "S08",
+  "line": 2,
+  "k": 1,
+  "spk": "N",
+  "text": "Her akşam bir daha saydım.",
+  "dur": 1.268
+ },
+ "S08_02_2": {
+  "scene": "S08",
+  "line": 2,
+  "k": 2,
+  "spk": "N",
+  "text": "Akşamki sayı hep daha büyüktü.",
+  "dur": 1.733
+ },
+ "S08_03_0": {
+  "scene": "S08",
+  "line": 3,
+  "k": 0,
+  "spk": "N",
+  "text": "Üçüncü gün gözüm seyircilere takıldı.",
+  "dur": 1.956
+ },
+ "S08_03_1": {
+  "scene": "S08",
+  "line": 3,
+  "k": 1,
+  "spk": "N",
+  "text": "İki adım ötemde bir fırıncı duruyordu.",
+  "dur": 2.079
+ },
+ "S08_03_2": {
+  "scene": "S08",
+  "line": 3,
+  "k": 2,
+  "spk": "N",
+  "text": "Önce omzu oynadı. Sonra dizi. Sonra sahnedeydi.",
+  "dur": 3.095
+ },
+ "S08_04_0": {
+  "scene": "S08",
+  "line": 4,
+  "k": 0,
+  "spk": "N",
+  "text": "Şehir, hastalığı iyileştirmek için, onu herkesin görebileceği en yüksek yere çıkarmıştı.",
+  "dur": 5.131
+ },
+ "S08_05_0": {
+  "scene": "S08",
+  "line": 5,
+  "k": 0,
+  "spk": "N",
+  "text": "Klaus'a baktım. O da görmüştü.",
+  "dur": 1.969
+ },
+ "S08_05_1": {
+  "scene": "S08",
+  "line": 5,
+  "k": 1,
+  "spk": "N",
+  "text": "Ama çalması için para alıyordu.",
+  "dur": 1.675
+ },
+ "S08_06_0": {
+  "scene": "S08",
+  "line": 6,
+  "k": 0,
+  "spk": "N",
+  "text": "Siz olsanız ne yapardınız?",
+  "dur": 1.586
+ },
+ "S08_06_1": {
+  "scene": "S08",
+  "line": 6,
+  "k": 1,
+  "spk": "N",
+  "text": "Hekimleri dinleyip çalmaya devam mı ederdiniz, müziği susturur muydunuz? Yorumlara yazın.",
+  "dur": 4.696
+ },
+ "S08_07_0": {
+  "scene": "S08",
+  "line": 7,
+  "k": 0,
+  "spk": "N",
+  "text": "Benim düşünecek vaktim kalmamıştı.",
+  "dur": 1.925
+ },
+ "S09_00_0": {
+  "scene": "S09",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "Çünkü sağ ayağım yere vuruyordu.",
+  "dur": 1.767
+ },
+ "S09_00_1": {
+  "scene": "S09",
+  "line": 0,
+  "k": 1,
+  "spk": "N",
+  "text": "Bir, iki, üç.",
+  "dur": 1.341
+ },
+ "S09_01_0": {
+  "scene": "S09",
+  "line": 1,
+  "k": 0,
+  "spk": "N",
+  "text": "Kolundan tuttuğum kadın, Apolonia'ydı.",
+  "dur": 2.285
+ },
+ "S09_02_0": {
+  "scene": "S09",
+  "line": 2,
+  "k": 0,
+  "spk": "P",
+  "text": "Ne olur, müziği durdurun.",
+  "dur": 2.067
+ },
+ "S09_03_0": {
+  "scene": "S09",
+  "line": 3,
+  "k": 0,
+  "spk": "N",
+  "text": "Elimi cebime attım. Saat oradaydı.",
+  "dur": 2.119
+ },
+ "S09_03_1": {
+  "scene": "S09",
+  "line": 3,
+  "k": 1,
+  "spk": "N",
+  "text": "Tek bir düğme ve evimdeydim. Kapağını açtım.",
+  "dur": 2.921
+ },
+ "S09_04_0": {
+  "scene": "S09",
+  "line": 4,
+  "k": 0,
+  "spk": "N",
+  "text": "Tik. Tak. Tik. Tak.",
+  "dur": 1.881
+ },
+ "S09_05_0": {
+  "scene": "S09",
+  "line": 5,
+  "k": 0,
+  "spk": "N",
+  "text": "Ayağım ona da uydu.",
+  "dur": 1.045
+ },
+ "S09_06_0": {
+  "scene": "S09",
+  "line": 6,
+  "k": 0,
+  "spk": "N",
+  "text": "Bir kuralım vardı.",
+  "dur": 1.015
+ },
+ "S09_06_1": {
+  "scene": "S09",
+  "line": 6,
+  "k": 1,
+  "spk": "N",
+  "text": "Onu Strazburg'un ortasında, bütün şehrin önünde bozdum.",
+  "dur": 3.207
+ },
+ "S09_06_2": {
+  "scene": "S09",
+  "line": 6,
+  "k": 2,
+  "spk": "N",
+  "text": "Ne kadar sürdü, bilmiyorum.",
+  "dur": 1.423
+ },
+ "S09_07_0": {
+  "scene": "S09",
+  "line": 7,
+  "k": 0,
+  "spk": "N",
+  "text": "Sonra gözüm Klaus'a takıldı.",
+  "dur": 1.641
+ },
+ "S09_07_1": {
+  "scene": "S09",
+  "line": 7,
+  "k": 1,
+  "spk": "N",
+  "text": "O da bana bakıyordu.",
+  "dur": 1.029
+ },
+ "S09_07_2": {
+  "scene": "S09",
+  "line": 7,
+  "k": 2,
+  "spk": "N",
+  "text": "Gaydayı ağzından çekti ve yere bıraktı.",
+  "dur": 2.209
+ },
+ "S09_07_3": {
+  "scene": "S09",
+  "line": 7,
+  "k": 3,
+  "spk": "N",
+  "text": "Yanındaki davulcu durdu. Sonra öteki.",
+  "dur": 2.492
+ },
+ "S09_08_0": {
+  "scene": "S09",
+  "line": 8,
+  "k": 0,
+  "spk": "N",
+  "text": "Meydana bir sessizlik çöktü.",
+  "dur": 1.634
+ },
+ "S09_08_1": {
+  "scene": "S09",
+  "line": 8,
+  "k": 1,
+  "spk": "N",
+  "text": "Saatin kapağını kapattım, cebime koydum. Ayağım yavaşladı.",
+  "dur": 3.656
+ },
+ "S09_09_0": {
+  "scene": "S09",
+  "line": 9,
+  "k": 0,
+  "spk": "N",
+  "text": "Başımı kaldırdım. Artık hiç müzik yoktu.",
+  "dur": 2.431
+ },
+ "S09_10_0": {
+  "scene": "S09",
+  "line": 10,
+  "k": 0,
+  "spk": "N",
+  "text": "Onlar hâlâ dans ediyordu.",
+  "dur": 1.434
+ },
+ "S10_00_0": {
+  "scene": "S10",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "Şehrin kararlarını buldum.",
+  "dur": 1.448
+ },
+ "S10_00_1": {
+  "scene": "S10",
+  "line": 0,
+  "k": 1,
+  "spk": "N",
+  "text": "Davul yasağı, tapınağa giden arabalar. Hepsi yazılmış.",
+  "dur": 3.296
+ },
+ "S10_00_2": {
+  "scene": "S10",
+  "line": 0,
+  "k": 2,
+  "spk": "N",
+  "text": "Bu olay gerçekten yaşanmış.",
+  "dur": 1.643
+ },
+ "S10_01_0": {
+  "scene": "S10",
+  "line": 1,
+  "k": 0,
+  "spk": "N",
+  "text": "Pek çok yerde günde on beş kişinin öldüğü anlatılıyor.",
+  "dur": 2.978
+ },
+ "S10_01_1": {
+  "scene": "S10",
+  "line": 1,
+  "k": 1,
+  "spk": "N",
+  "text": "Şehrin o günlerden kalan kayıtlarında ise ölümden söz edilmiyor.",
+  "dur": 3.73
+ },
+ "S10_01_2": {
+  "scene": "S10",
+  "line": 1,
+  "k": 2,
+  "spk": "N",
+  "text": "Bunu yazan kronikler sonradan kaleme alınmış.",
+  "dur": 2.522
+ },
+ "S10_02_0": {
+  "scene": "S10",
+  "line": 2,
+  "k": 0,
+  "spk": "N",
+  "text": "Bugün en çok konuşulan açıklama şu.",
+  "dur": 1.987
+ },
+ "S10_02_1": {
+  "scene": "S10",
+  "line": 2,
+  "k": 1,
+  "spk": "N",
+  "text": "Şehir üst üste kıtlık ve hastalık görmüştü. Herkes korkuyordu.",
+  "dur": 3.8
+ },
+ "S10_03_0": {
+  "scene": "S10",
+  "line": 3,
+  "k": 0,
+  "spk": "N",
+  "text": "Ve pek çok kişi, bir azizin insanı dans ettirerek cezalandırabileceğine inanıyordu.",
+  "dur": 4.754
+ },
+ "S10_03_1": {
+  "scene": "S10",
+  "line": 3,
+  "k": 1,
+  "spk": "N",
+  "text": "Zihin inandı, beden uydu.",
+  "dur": 1.448
+ },
+ "S10_04_0": {
+  "scene": "S10",
+  "line": 4,
+  "k": 0,
+  "spk": "N",
+  "text": "Mantıklıydı. Neredeyse ikna olmuştum.",
+  "dur": 2.446
+ },
+ "S10_05_0": {
+  "scene": "S10",
+  "line": 5,
+  "k": 0,
+  "spk": "N",
+  "text": "Ama tek bir an aklımdan çıkmıyordu.",
+  "dur": 1.973
+ },
+ "S10_05_1": {
+  "scene": "S10",
+  "line": 5,
+  "k": 1,
+  "spk": "N",
+  "text": "Meydanda müzik susmuştu ve onlar dans etmeye devam etmişti.",
+  "dur": 3.473
+ },
+ "S10_06_0": {
+  "scene": "S10",
+  "line": 6,
+  "k": 0,
+  "spk": "N",
+  "text": "O sessizlikte, neye dans ediyorlardı?",
+  "dur": 2.296
+ },
+ "S11_00_0": {
+  "scene": "S11",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "Meclis hatasını anladı ve bu sefer tam tersini yaptı. Sahneler söküldü.",
+  "dur": 4.486
+ },
+ "S11_01_0": {
+  "scene": "S11",
+  "line": 1,
+  "k": 0,
+  "spk": "N",
+  "text": "Davul ve dans, eylülün sonuna kadar yasaklandı.",
+  "dur": 2.926
+ },
+ "S11_01_1": {
+  "scene": "S11",
+  "line": 1,
+  "k": 1,
+  "spk": "N",
+  "text": "Uymayana para cezası vardı.",
+  "dur": 1.733
+ },
+ "S11_02_0": {
+  "scene": "S11",
+  "line": 2,
+  "k": 0,
+  "spk": "N",
+  "text": "Klaus gaydasını bir çuvala sardı.",
+  "dur": 1.867
+ },
+ "S11_03_0": {
+  "scene": "S11",
+  "line": 3,
+  "k": 0,
+  "spk": "L",
+  "text": "Dün ilaçtı. Bugün suç.",
+  "dur": 1.383
+ },
+ "S11_04_0": {
+  "scene": "S11",
+  "line": 4,
+  "k": 0,
+  "spk": "N",
+  "text": "Şehir sustu. Hastalar durmadı.",
+  "dur": 2.114
+ },
+ "S11_04_1": {
+  "scene": "S11",
+  "line": 4,
+  "k": 1,
+  "spk": "N",
+  "text": "Geriye tek bir kapı kalmıştı.",
+  "dur": 1.59
+ },
+ "S11_04_2": {
+  "scene": "S11",
+  "line": 4,
+  "k": 2,
+  "spk": "N",
+  "text": "Hepsini, laneti gönderdiğine inandıkları azize götüreceklerdi.",
+  "dur": 3.841
+ },
+ "S11_05_0": {
+  "scene": "S11",
+  "line": 5,
+  "k": 0,
+  "spk": "N",
+  "text": "Üç gruba ayrıldılar.",
+  "dur": 1.311
+ },
+ "S11_05_1": {
+  "scene": "S11",
+  "line": 5,
+  "k": 1,
+  "spk": "N",
+  "text": "Ben Apolonia'nın arabasına bindim.",
+  "dur": 1.669
+ },
+ "S12_00_0": {
+  "scene": "S12",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "Yolun sonunda, kayanın içinde küçük bir şapel vardı.",
+  "dur": 3.0
+ },
+ "S12_00_1": {
+  "scene": "S12",
+  "line": 0,
+  "k": 1,
+  "spk": "N",
+  "text": "Duvar dibinde sıra sıra kırmızı ayakkabı duruyordu.",
+  "dur": 2.472
+ },
+ "S12_01_0": {
+  "scene": "S12",
+  "line": 1,
+  "k": 0,
+  "spk": "N",
+  "text": "Hastalara tek tek giydirdiler.",
+  "dur": 1.691
+ },
+ "S12_01_1": {
+  "scene": "S12",
+  "line": 1,
+  "k": 1,
+  "spk": "N",
+  "text": "Üstlerine kutsal yağla haç çizdiler.",
+  "dur": 2.072
+ },
+ "S12_01_2": {
+  "scene": "S12",
+  "line": 1,
+  "k": 2,
+  "spk": "N",
+  "text": "Rahip benim pabuçlarımın hâlini gördü ve bana da bir çift uzattı.",
+  "dur": 3.969
+ },
+ "S12_02_0": {
+  "scene": "S12",
+  "line": 2,
+  "k": 0,
+  "spk": "N",
+  "text": "Sağ tekinin içinde bir şey ayağıma battı.",
+  "dur": 2.314
+ },
+ "S12_02_1": {
+  "scene": "S12",
+  "line": 2,
+  "k": 1,
+  "spk": "N",
+  "text": "Çıkarıp bakacak vaktim olmadı.",
+  "dur": 1.652
+ },
+ "S12_03_0": {
+  "scene": "S12",
+  "line": 3,
+  "k": 0,
+  "spk": "N",
+  "text": "Sunağın etrafında yavaşça yürüdük. Bir tur.",
+  "dur": 2.657
+ },
+ "S12_03_1": {
+  "scene": "S12",
+  "line": 3,
+  "k": 1,
+  "spk": "N",
+  "text": "Bir tur daha.",
+  "dur": 0.769
+ },
+ "S12_03_2": {
+  "scene": "S12",
+  "line": 3,
+  "k": 2,
+  "spk": "N",
+  "text": "Sonra Apolonia'nın elini bıraktığımı fark ettim.",
+  "dur": 2.569
+ },
+ "S12_03_3": {
+  "scene": "S12",
+  "line": 3,
+  "k": 3,
+  "spk": "N",
+  "text": "Tutmama gerek kalmamıştı.",
+  "dur": 1.516
+ },
+ "S12_04_0": {
+  "scene": "S12",
+  "line": 4,
+  "k": 0,
+  "spk": "N",
+  "text": "Öylece duruyordu. Ayaklarına bakıyordu, sanki ilk kez görüyormuş gibi.",
+  "dur": 4.099
+ },
+ "S12_05_0": {
+  "scene": "S12",
+  "line": 5,
+  "k": 0,
+  "spk": "P",
+  "text": "Ne kadar zamandır duruyorum?",
+  "dur": 1.626
+ },
+ "S12_06_0": {
+  "scene": "S12",
+  "line": 6,
+  "k": 0,
+  "spk": "N",
+  "text": "On saniyedir, dedim. Güldü.",
+  "dur": 2.077
+ },
+ "S12_06_1": {
+  "scene": "S12",
+  "line": 6,
+  "k": 1,
+  "spk": "N",
+  "text": "Günlerdir ilk kez biri güldü.",
+  "dur": 1.615
+ },
+ "S12_07_0": {
+  "scene": "S12",
+  "line": 7,
+  "k": 0,
+  "spk": "P",
+  "text": "Ne güzelmiş.",
+  "dur": 0.711
+ },
+ "S12_08_0": {
+  "scene": "S12",
+  "line": 8,
+  "k": 0,
+  "spk": "N",
+  "text": "Etrafıma baktım. Hepsi durmuştu.",
+  "dur": 2.043
+ },
+ "S12_09_0": {
+  "scene": "S12",
+  "line": 9,
+  "k": 0,
+  "spk": "N",
+  "text": "Cebimde mavi bir ışık yandı.",
+  "dur": 1.667
+ },
+ "S12_09_1": {
+  "scene": "S12",
+  "line": 9,
+  "k": 1,
+  "spk": "N",
+  "text": "Ve her şey karardı.",
+  "dur": 1.083
+ },
+ "S13_00_0": {
+  "scene": "S13",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "Masadaki saate baktım.",
+  "dur": 1.327
+ },
+ "S13_00_1": {
+  "scene": "S13",
+  "line": 0,
+  "k": 1,
+  "spk": "N",
+  "text": "Şapelde, onlar durmadan hemen önce durmuştu.",
+  "dur": 2.768
+ },
+ "S13_01_0": {
+  "scene": "S13",
+  "line": 1,
+  "k": 0,
+  "spk": "N",
+  "text": "Elime aldım. Kurdum.",
+  "dur": 1.292
+ },
+ "S13_02_0": {
+  "scene": "S13",
+  "line": 2,
+  "k": 0,
+  "spk": "N",
+  "text": "Tik. Tak.",
+  "dur": 0.756
+ },
+ "S13_03_0": {
+  "scene": "S13",
+  "line": 3,
+  "k": 0,
+  "spk": "N",
+  "text": "Sağ ayağım yere vurdu.",
+  "dur": 1.335
+ },
+ "S13_04_0": {
+  "scene": "S13",
+  "line": 4,
+  "k": 0,
+  "spk": "N",
+  "text": "Meydanda, o sessizlikte cebimde işleyen bir saat vardı.",
+  "dur": 3.328
+ },
+ "S13_05_0": {
+  "scene": "S13",
+  "line": 5,
+  "k": 0,
+  "spk": "N",
+  "text": "Fırıncı iki adım ötemdeydi.",
+  "dur": 1.496
+ },
+ "S13_06_0": {
+  "scene": "S13",
+  "line": 6,
+  "k": 0,
+  "spk": "N",
+  "text": "Apolonia'nın kapısında ben duruyordum.",
+  "dur": 1.901
+ },
+ "S13_07_0": {
+  "scene": "S13",
+  "line": 7,
+  "k": 0,
+  "spk": "N",
+  "text": "Arkamı döndüğümde dans eden adam, hemen yanımdaydı.",
+  "dur": 2.988
+ },
+ "S13_08_0": {
+  "scene": "S13",
+  "line": 8,
+  "k": 0,
+  "spk": "N",
+  "text": "Size kalabalığı anlatmıştım.",
+  "dur": 1.558
+ },
+ "S13_08_1": {
+  "scene": "S13",
+  "line": 8,
+  "k": 1,
+  "spk": "N",
+  "text": "Ondan öncesini anlatmadım, çünkü önemsiz sanmıştım.",
+  "dur": 2.954
+ },
+ "S13_09_0": {
+  "scene": "S13",
+  "line": 9,
+  "k": 0,
+  "spk": "N",
+  "text": "Strazburg'a vardığımda sokak boştu.",
+  "dur": 2.153
+ },
+ "S13_09_1": {
+  "scene": "S13",
+  "line": 9,
+  "k": 1,
+  "spk": "N",
+  "text": "Kapısının önünde tek bir kadın vardı.",
+  "dur": 2.059
+ },
+ "S13_09_2": {
+  "scene": "S13",
+  "line": 9,
+  "k": 2,
+  "spk": "N",
+  "text": "Elimdeki saate bakıyordu.",
+  "dur": 1.396
+ },
+ "S13_10_0": {
+  "scene": "S13",
+  "line": 10,
+  "k": 0,
+  "spk": "N",
+  "text": "Başını hafifçe yana eğdi. Dinliyordu.",
+  "dur": 2.272
+ },
+ "S13_11_0": {
+  "scene": "S13",
+  "line": 11,
+  "k": 0,
+  "spk": "N",
+  "text": "Tik. Tak.",
+  "dur": 0.756
+ },
+ "S13_12_0": {
+  "scene": "S13",
+  "line": 12,
+  "k": 0,
+  "spk": "N",
+  "text": "Sonra ayağı oynadı.",
+  "dur": 1.127
+ },
+ "S13_13_0": {
+  "scene": "S13",
+  "line": 13,
+  "k": 0,
+  "spk": "N",
+  "text": "Beş yüz yıldır aranan sebep, benim cebimdeydi.",
+  "dur": 2.619
+ },
+ "S14_00_0": {
+  "scene": "S14",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "Saati bir havluya sardım, çekmeceye kapattım. Ayakkabıları çıkardım.",
+  "dur": 4.243
+ },
+ "S14_01_0": {
+  "scene": "S14",
+  "line": 1,
+  "k": 0,
+  "spk": "N",
+  "text": "Sağ tekinin içinden katlanmış bir kâğıt düştü.",
+  "dur": 2.668
+ },
+ "S14_01_1": {
+  "scene": "S14",
+  "line": 1,
+  "k": 1,
+  "spk": "N",
+  "text": "Beş yüz yıllık bir ayakkabının içinden.",
+  "dur": 2.02
+ },
+ "S14_02_0": {
+  "scene": "S14",
+  "line": 2,
+  "k": 0,
+  "spk": "N",
+  "text": "Üzerinde üç kelime vardı: Sakın Galata'ya gitme.",
+  "dur": 2.874
+ },
+ "S14_03_0": {
+  "scene": "S14",
+  "line": 3,
+  "k": 0,
+  "spk": "N",
+  "text": "Galata'ya gitmeyi düşünmüyordum bile.",
+  "dur": 1.749
+ },
+ "S14_03_1": {
+  "scene": "S14",
+  "line": 3,
+  "k": 1,
+  "spk": "N",
+  "text": "Ama beni asıl ürküten bu değildi.",
+  "dur": 1.824
+ },
+ "S14_04_0": {
+  "scene": "S14",
+  "line": 4,
+  "k": 0,
+  "spk": "N",
+  "text": "Yazı, benim el yazımdı.",
+  "dur": 1.706
+ },
+ "S14_05_0": {
+  "scene": "S14",
+  "line": 5,
+  "k": 0,
+  "spk": "N",
+  "text": "Bunu ben yazmamıştım.",
+  "dur": 1.146
+ },
+ "S14_06_0": {
+  "scene": "S14",
+  "line": 6,
+  "k": 0,
+  "spk": "N",
+  "text": "En azından henüz.",
+  "dur": 1.012
+ },
+ "S14_07_0": {
+  "scene": "S14",
+  "line": 7,
+  "k": 0,
+  "spk": "N",
+  "text": "Sonra kâğıdın arkasını çevirdim.",
+  "dur": 1.798
+ },
+ "S15_00_0": {
+  "scene": "S15",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "Sizce arkasında ne yazıyordu?",
+  "dur": 1.599
+ },
+ "S15_00_1": {
+  "scene": "S15",
+  "line": 0,
+  "k": 1,
+  "spk": "N",
+  "text": "Tahmininizi yorumlara yazın.",
+  "dur": 1.484
+ },
+ "S15_01_0": {
+  "scene": "S15",
+  "line": 1,
+  "k": 0,
+  "spk": "N",
+  "text": "Cevap bir sonraki yolculukta.",
+  "dur": 1.621
+ },
+ "S15_01_1": {
+  "scene": "S15",
+  "line": 1,
+  "k": 1,
+  "spk": "N",
+  "text": "Kaçırmamak için abone olun.",
+  "dur": 1.471
  }
 }

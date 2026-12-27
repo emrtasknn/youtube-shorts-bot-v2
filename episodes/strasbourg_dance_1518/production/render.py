@@ -77,7 +77,7 @@ def timeline():
             if x["kind"] != "gen" or x["end"] - x["start"] < 8.6: cut.append(x); continue
             m = round(x["start"] + (x["end"] - x["start"]) * .54, 3); cut += [dict(x, end=m), dict(x, start=m, punch=1.2, move={"in": "right", "out": "left", "left": "in", "right": "in", "up": "in", "down": "in"}[x["move"]])]
         shots = cut
-        scenes.append(dict(id=s["id"], start=round(start, 3), end=round(end, 3), music=s["music"], beds=s["beds"], tick=s["tick"], tag=s["tag"], lines=[[round(a, 3), round(b, 3)] for a, b in ls],
+        scenes.append(dict(id=s["id"], start=round(start, 3), end=round(end, 3), beds=s["beds"], tick=s["tick"], tag=s["tag"], lines=[[round(a, 3), round(b, 3)] for a, b in ls],
                            ones=[(n, round(max(0, ls[l][0] + o), 3), g) for n, l, o, g in s["ones"]], shots=shots))
         if s["id"] == "S01": title = dict(start=round(t, 3), end=round(t + TITLE_D, 3)); t += TITLE_D - CH_PAD + .3
     endc = dict(start=round(t, 3), end=round(t + END_D, 3)); t += END_D
@@ -256,8 +256,8 @@ def paper():
     p = np.ones((h, w, 3), np.float32) * np.array([.70, .83, .88], np.float32) * (.86 + n[..., None]); xx, yy = np.meshgrid(np.arange(w), np.arange(h))
     for c in (w // 2,): p *= (1 - .20 * np.exp(-((xx - c) / 3.0) ** 2) + .08 * np.exp(-((xx - c - 8) / 6.0) ** 2) - .05 * (xx > c))[..., None].astype(np.float32)
     p *= (1 - .18 * np.exp(-((yy - h // 2) / 3.0) ** 2) - .04 * (yy > h // 2))[..., None].astype(np.float32)
-    im = Image.new("L", (w, h), 0); g = ImageDraw.Draw(im); f = ImageFont.truetype(str(HERE / "fonts/Caveat.ttf"), 158)
-    for s, x, y in (("Sakın Galata'ya", 62, 92), ("gitme.", 300, 268)): g.text((x, y), s, font=f, fill=255)
+    im = Image.new("L", (w, h), 0); g = ImageDraw.Draw(im); f = ImageFont.truetype(str(HERE / "fonts/Caveat.ttf"), 132)
+    for s, x, y in (("Sakın Galata'ya", 78, 110), ("gitme.", 318, 276)): g.text((x, y), s, font=f, fill=255)
     a = cv2.GaussianBlur(np.asarray(im.rotate(1.6, Image.BICUBIC), np.float32) / 255, (0, 0), .8)[..., None] * .9; p = p * (1 - a) + np.array([.34, .14, .10], np.float32) * a
     bg = canvas("n02")[0]; bg = cv2.GaussianBlur(cv2.resize(bg, (W, H)), (0, 0), 24) * .55; return np.clip(p, 0, 1), bg
 
@@ -279,7 +279,7 @@ GR = [cv2.resize(rng.standard_normal((H // 2, W // 2)).astype(np.float32), (W, H
 _x, _y = np.meshgrid(np.linspace(0, 1, W, dtype=np.float32), np.linspace(0, 1, H, dtype=np.float32))
 SH_BL = np.exp(-(((_x - .1) / .30) ** 2 + ((_y - .86) / .17) ** 2))[..., None] * .62      # soft scrims behind text
 SH_TR = np.exp(-(((_x - .9) / .26) ** 2 + ((_y - .04) / .12) ** 2))[..., None] * .62
-SH_BC = np.exp(-(((_x - .5) / .42) ** 2 + ((_y - .9) / .14) ** 2))[..., None] * .5
+SH_BC = np.exp(-(((_x - .5) / .42) ** 2 + ((_y - .9) / .14) ** 2))[..., None] * .7
 
 
 @lru_cache(8)
@@ -335,7 +335,7 @@ class R:
             a = c["t"] + .5; k = fio(t, a, a + 4.2, .45)
             if k > 0:
                 im *= 1 - SH_BL * k; y = H - 262; now = c["tag"].startswith("BUGÜN"); col = (.92, .72, .45) if now else (.45, .68, .92); big = c["tag"].split()[-1] if now else c["tag"]
-                cv2.line(im, (78, y + 6), (78 + int(230 * k), y + 6), col, 2, cv2.LINE_AA); blit(im, txt(c["place"].upper().replace("I", "I") if not now else "BUGÜN", 26, SANS, (176, 206, 240) if now else (232, 196, 150), 6), 54, y, k); blit(im, txt(big, 84, SERIF, (244, 240, 232), 2, "Medium"), 54, y + 30, k)
+                cv2.line(im, (78, y + 6), (78 + int(230 * k), y + 6), col, 2, cv2.LINE_AA); blit(im, txt(c["place"].replace("i", "İ").upper() if not now else "BUGÜN", 26, SANS, (176, 206, 240) if now else (232, 196, 150), 6), 54, y, k); blit(im, txt(big, 84, SERIF, (244, 240, 232), 2, "Medium"), 54, y + 30, k)
         for b in tl["big"]:
             if b["a"] - .05 <= t < b["b"]:
                 u = t - b["a"]; k = min(1, u / .12 if u > 0 else 0) * min(1, (b["b"] - t) / .4); side = True; r = txt(b["text"], 130 if "·" in b["text"] else 165 if side else 220, SERIF, (250, 236, 214), 6, "Bold", 40)

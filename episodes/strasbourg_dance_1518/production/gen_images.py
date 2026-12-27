@@ -19,7 +19,11 @@ def shots():
     for x in getattr(ep, "EXTRA", []): yield x
 
 
-def full(x): return x["prompt"] + ". " + ep.STYLE + ("" if x["id"][0] in "bd" or "night" in x["prompt"] and x["id"][0] in "jmn" else ", Strasbourg in the year 1518, German Renaissance") + ", no text"
+OBJ = set("a07 c08 c09 f01 g03 g05 g09 h03 h04 i01 i02 i05 i06 l03 l04 l08 m03 m05 m07 n01 n02 thumb".split())   # no bystanders wanted
+def full(x):
+    if x["id"] in OBJ: return x["prompt"] + ". " + ep.STYLE + ("" if x["id"][0] in "n" else ", Strasbourg in the year 1518") + ", no text"
+    return _full(x)
+def _full(x): return x["prompt"] + ". " + ep.STYLE + ("" if x["id"][0] in "bd" or "night" in x["prompt"] and x["id"][0] in "jmn" else ", Strasbourg in the year 1518, like a Pieter Bruegel scene brought to life, every person wears authentic Renaissance peasant costume, wool tunics, doublets, tight hose, linen coifs, flat caps and long gowns") + ", no text"
 def ekey(x): return EMB / (hashlib.md5(full(x).encode()).hexdigest() + ".pt")
 
 
