@@ -23,6 +23,7 @@ CUES = {  # mood: (prompt, seconds, bpm, key)
 torch.set_num_threads(4)
 p = AceStepPipeline.from_pretrained("Runware/acestep-v15-turbo-diffusers", torch_dtype=torch.bfloat16)
 p.vae.to(torch.float32); p.set_progress_bar_config(disable=True)
+_dec = p.vae.decode; p.vae.decode = lambda z, *a, **k: _dec(z.float(), *a, **k)   # VAE runs in float32
 only = set(sys.argv[1:])
 for k, (pr, d, bpm, key) in CUES.items():
     fn = OUT / f"{k}.flac"

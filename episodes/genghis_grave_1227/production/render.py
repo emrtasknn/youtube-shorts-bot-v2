@@ -12,7 +12,7 @@ B = Path(os.environ.get("BUILD", "/home/user/w/build")); B.mkdir(parents=True, e
 W, H, FPS, SR = 1920, 1080, 24, 48000
 CW, CH = 2112, 1188
 SERIF, SANS = str(HERE / "fonts/PlayfairDisplay.ttf"), str(HERE / "fonts/Poppins-Medium.ttf")
-LEAD, GAP, GAP_Q, GAP_L, TAIL, CH_PAD, TITLE_D, END_D, XF = .45, .34, .55, .5, .7, 1.2, 4.6, 7.0, .4
+LEAD, GAP, GAP_Q, GAP_L, TAIL, CH_PAD, TITLE_D, END_D, XF = .45, .34, .55, .5, .7, .35, 4.6, 7.0, .4
 SLOW = .92   # same pitch-preserving slow-down as the Franklin narrator
 PAUSE = {("S01", 2): .3, ("S01", 3): .7, ("S01", 4): .3, ("S03", 4): .4, ("S03", 7): .8, ("S04", 1): .3, ("S04", 2): .8, ("S05", 4): .4, ("S05", 6): .5, ("S05", 8): 1.0,
          ("S06", 4): .8, ("S07", 2): .4, ("S07", 6): .4, ("S07", 9): .3, ("S07", 10): .8, ("S08", 2): .5, ("S08", 3): 1.2, ("S08", 4): 1.2, ("S08", 7): .5, ("S09", 0): 1.6, ("S09", 2): 1.8, ("S09", 5): .6,
@@ -106,7 +106,7 @@ def canvas(id):
     lum = im @ np.array([.114, .587, .299], np.float32); im = lum[..., None] + (im - lum[..., None]) * .9
     im = np.clip((im - .5) * 1.06 + .5, 0, 1) ** 1.05
     sh = (1 - lum)[..., None] ** 2; im = im * (1 + sh * np.array([.06, .01, -.05], np.float32))   # cool shadows, warm lights
-    dp = np.load(B / f"depth_{id}.npy") if (B / f"depth_{id}.npy").exists() else np.zeros((CH // 4, CW // 4), np.float32)
+    dp = np.load(B / f"depth_{id}.npy").astype(np.float32) if (B / f"depth_{id}.npy").exists() else np.zeros((CH // 4, CW // 4), np.float32)
     hot = np.clip((im[..., 2] - .45) * 2, 0, 1) * np.clip((im[..., 2] - im[..., 0]) * 2.5, 0, 1)
     return np.clip(im, 0, 1).astype(np.float32), dp, cv2.GaussianBlur(cv2.resize(hot, (CW // 4, CH // 4)), (0, 0), 6)
 
@@ -265,6 +265,12 @@ VIG = (1 - .30 * (((np.mgrid[0:H, 0:W][1] - W / 2) / (W / 2)) ** 2 + ((np.mgrid[
 GR = [cv2.resize(rng.standard_normal((H // 2, W // 2)).astype(np.float32), (W, H))[..., None] * .014 for _ in range(5)]
 
 
+_x, _y = np.meshgrid(np.linspace(0, 1, W, dtype=np.float32), np.linspace(0, 1, H, dtype=np.float32))
+SH_BL = np.exp(-(((_x - .1) / .30) ** 2 + ((_y - .86) / .17) ** 2))[..., None] * .62      # soft scrims behind text
+SH_TR = np.exp(-(((_x - .9) / .26) ** 2 + ((_y - .04) / .12) ** 2))[..., None] * .62
+SH_BC = np.exp(-(((_x - .5) / .42) ** 2 + ((_y - .9) / .14) ** 2))[..., None] * .5
+
+
 class R:
     def __init__(s, tl):
         s.tl = tl; s.sh = [dict(x, scene=q["id"]) for q in tl["scenes"] for x in q["shots"]]; s.S = {q["id"]: q for q in tl["scenes"]}
@@ -282,11 +288,11 @@ class R:
             if a > .5: lab = x["label"]
         for q in tl["scenes"]:                                  # chapter dips / time-travel flashes
             i = q["id"]; u, e = t - q["start"], q["end"] - t
-            if 0 <= u < 1.2: im = im * ease(u / (.9 if i != "S11" else .12)) if i != "S03" else im + (1 - ease(u / 1.1)) * np.array([1, .95, .85], np.float32)
+            if 0 <= u < 1.2: im = im * ease(u / (.55 if i != "S11" else .12)) if i != "S03" else im + (1 - ease(u / 1.1)) * np.array([1, .95, .85], np.float32)
             if 0 <= e < .9:
                 if i in ("S02",): im = im + ease(1 - e / .7) * np.array([1.0, .95, .85], np.float32)
                 elif i == "S10": im = im * (0 if e < .55 else 1)
-                else: im = im * ease(e / .6)
+                else: im = im * ease(e / .4)
         if tl["scenes"][1]["end"] <= t < tl["scenes"][2]["start"]: im[:] = (1, .95, .85)
         if lab: 
             r = txt(lab, 24, SANS, (225, 230, 236), 2); im[52:92, 62:62 + r.shape[1] - 36] *= .66; blit(im, r, 48, 34, .92)
@@ -297,21 +303,22 @@ class R:
         for c in tl["chapters"][1:]:
             a = c["t"] + .8; k = fio(t, a, a + 4.0, .6)
             if k > 0:
-                y = H - 262; cv2.line(im, (78, y + 6), (78 + int(230 * k), y + 6), (.45, .68, .92), 2, cv2.LINE_AA); blit(im, txt(f"BÖLÜM {c['n']}", 26, SANS, (232, 196, 150), 8), 54, y, k); blit(im, txt(c["title"], 60, SERIF, (244, 240, 232), 1, "Medium"), 54, y + 36, k)
+                im *= 1 - SH_BL * k; y = H - 262; cv2.line(im, (78, y + 6), (78 + int(230 * k), y + 6), (.45, .68, .92), 2, cv2.LINE_AA); blit(im, txt(f"BÖLÜM {c['n']}", 26, SANS, (232, 196, 150), 8), 54, y, k); blit(im, txt(c["title"], 60, SERIF, (244, 240, 232), 1, "Medium"), 54, y + 36, k)
         for q in tl["scenes"]:
             if q["id"] in STAMP:
                 k = fio(t, q["start"] + 1.0, q["start"] + 5.5, .6)
-                if k > 0: r = txt(STAMP[q["id"]], 34, SERIF, (240, 226, 204), 1, "Medium"); blit(im, r, W - r.shape[1] - 50, 30, k)
+                if k > 0: im *= 1 - SH_TR * k; r = txt(STAMP[q["id"]], 34, SERIF, (240, 226, 204), 1, "Medium"); blit(im, r, W - r.shape[1] - 50, 30, k)
         for b in tl["big"]:
             if b["a"] - .05 <= t < b["b"]:
-                u = t - b["a"]; k = min(1, u / .12 if u > 0 else 0) * min(1, (b["b"] - t) / .4); r = txt(b["text"], 130 if "·" in b["text"] else 220, SERIF, (250, 236, 214), 6, "Bold", 40)
-                z = 1 + .55 * math.exp(-u * 9) + .02 * u; r = cv2.resize(r, None, fx=z, fy=z); im *= 1 - .35 * k; mid(im, r, 420 - r.shape[0] / 2, k)
+                u = t - b["a"]; k = min(1, u / .12 if u > 0 else 0) * min(1, (b["b"] - t) / .4); side = b["text"] in ("100", "1.000", "20.000"); r = txt(b["text"], 130 if "·" in b["text"] else 165 if side else 220, SERIF, (250, 236, 214), 6, "Bold", 40)
+                z = 1 + .55 * math.exp(-u * 9) + .02 * u; r = cv2.resize(r, None, fx=z, fy=z); im *= 1 - (.12 if side else .35) * k; mid(im, r, 420 - r.shape[0] / 2, k) if not side else blit(im, r, 30, 400 - r.shape[0] / 2, k)
         for q in tl["src"]:
-            k = fio(t, q["a"], q["b"], .5); blit(im, txt(q["text"], 28, SANS, (232, 214, 186)), 54, H - 130, k)
+            k = fio(t, q["a"], q["b"], .5); im *= 1 - SH_BL * k; blit(im, txt(q["text"], 28, SANS, (232, 214, 186)), 54, H - 130, k)
         for q in tl["talk"]:
             k = fio(t, q["a"] - .05, q["b"], .15)
             if k > 0:
                 ls = cues(q["text"], 0, 1, 90)[0][0].split("\n") if len(q["text"]) <= 90 else [c for x in cues(q["text"], q["a"], q["b"]) if x[1] <= t < x[2] + .01 for c in x[0].split("\n")]
+                im *= 1 - SH_BC * k
                 y = H - 128 - 58 * len(ls); mid(im, txt(NAMES[q["spk"]], 24, SANS, (240, 178, 96), 6), y - 46, k)
                 for j, l in enumerate(ls): mid(im, txt("“" * (j == 0) + l + "”" * (j == len(ls) - 1), 50, SERIF, (250, 244, 232), 0, "Medium Italic" if False else "Medium"), y + 58 * j - 14, k)
         if t < 7: mid(im, txt("Canlandırma görüntüleri ve sesler yapay zekâ ile üretilmiştir.", 22, SANS, (205, 208, 212)), H - 84, fio(t, .8, 6.8, .7) * .85)
@@ -339,6 +346,19 @@ def video(w=4):
 
 
 # ------------------------------------------------------------------ audio
+def last0(x):
+    c = SR // 2; z = [np.sqrt((x[i:i + c] ** 2).mean()) for i in range(0, len(x) - c, c)]; return (max(i for i, q in enumerate(z) if q > .12 * np.median(z)) + 1) * c
+
+
+def master(x):
+    """Tilt the cue so it survives phone speakers, then even out its level (about 3:1, 1.2 s window)."""
+    from scipy.ndimage import gaussian_filter1d
+    n = len(x); f = np.fft.rfftfreq(n, 1 / SR); lf = np.log2(np.maximum(f, 1)); sg = lambda c, w: 1 / (1 + np.exp(-(lf - np.log2(c)) / w))
+    db = -9 * (1 - sg(150, .35)) + 9 * sg(700, .45) - 60 * (1 - sg(38, .12)); x = np.fft.irfft(np.fft.rfft(x, axis=0) * 10 ** (db / 20)[:, None], n, axis=0)
+    e = np.sqrt(gaussian_filter1d((x ** 2).mean(1)[:: 480], 1.2 * 100 / 2.5)) + 1e-9; ref = np.percentile(e, 75); g = np.clip((ref / e) ** .67, .35, 5) * np.clip(e / (ref * .02), 0, 1)
+    x = x * np.interp(np.arange(n), np.arange(len(e)) * 480, g)[:, None]; r = np.sqrt((x ** 2).mean()) + 1e-9; return (np.tanh(x / (r * 4)) * r * 4).astype(np.float32)
+
+
 def audio():
     import sound as S
     from scipy.signal import fftconvolve, resample_poly
@@ -356,7 +376,7 @@ def audio():
     def cue(m, a, b, fi=1.2, fo=1.8, gain=1.0):
         x, sr = sf.read(EP / f"audio/music/{m}.flac", dtype="float32", always_2d=True); x = np.repeat(x, 2, 1)[:, :2] if x.shape[1] == 1 else x[:, :2]
         if sr != SR: x = resample_poly(x, SR // math.gcd(sr, SR), sr // math.gcd(sr, SR), axis=0)
-        x = x[int(.3 * SR):]; e = np.sqrt((x ** 2).mean(1)); c = int(.5 * SR); z = [np.sqrt((x[i:i + c] ** 2).mean()) for i in range(0, len(x) - c, c)]; last = max(i for i, q in enumerate(z) if q > .25 * np.median(z)); x = x[: (last + 1) * c]
+        x = x[int(.3 * SR):]; e = np.sqrt((x ** 2).mean(1)); c = int(.5 * SR); x = master(x[: max(c, last0(x) )]); z = [np.sqrt((x[i:i + c] ** 2).mean()) for i in range(0, len(x) - c, c)]; last = max(i for i, q in enumerate(z) if q > .25 * np.median(z)); x = x[: (last + 1) * c]
         L = int((b - a) * SR); ov = int(3 * SR)
         while len(x) < L: y = np.zeros((len(x) * 2 - ov, 2), np.float32); r = np.linspace(0, 1, ov)[:, None]; y[:len(x)] += x * np.concatenate([np.ones((len(x) - ov, 1)), np.sqrt(1 - r)]); q = x * np.concatenate([np.sqrt(r), np.ones((len(x) - ov, 1))]); y[len(x) - ov:] += q; x = y
         x = x[:L] / (np.sqrt((x ** 2).mean()) + 1e-9) * .1 * gain; f1, f2 = int(fi * SR), int(fo * SR); x[:f1] *= np.linspace(0, 1, f1)[:, None] ** .7; x[-f2:] *= np.linspace(1, 0, f2)[:, None]; i = max(0, int(a * SR)); mu[i:i + L] += x[: n - i].astype(np.float32)
@@ -377,7 +397,7 @@ def audio():
     LV = dict(wind_soft=.022, wind_mid=.03, torch=.022, fire=.034, dig=.03, room_tone=.006, clock_tick=.012, camp_far=.018, night_steppe=.018, cart=.022, hooves_slow=.03, rope=.02, fridge=.016)
     for s in tl["scenes"]:
         d = s["end"] - s["start"] + (1.2 if s["id"] != "S10" else -.55)
-        for b in s["beds"]: x = S.bed(b, d); x = S.fade(x / (np.sqrt((x ** 2).mean()) + 1e-9) * LV[b], .8, 1.0 if s["id"] != "S10" else .03); put(x, s["start"], 1, .6)
+        for b in s["beds"]: x = S.bed(b, d); x = x / (np.sqrt((x ** 2).mean()) + 1e-9); x = S.fade(np.tanh(x / 7) * 7 * LV[b], .8, 1.0 if s["id"] != "S10" else .03); put(x, s["start"], 1, .6)
         for x in s["shots"]:
             if "rain" in x["vfx"]: r = S.bed("rain", x["end"] - x["start"] + .6); put(S.fade(r / np.sqrt((r ** 2).mean()) * .035, .5, .6), x["start"], 1, .7)
             if x["id"] == x["id"] and x["kind"] == "map": p = S.paper(); put(p / np.abs(p).max(), x["start"], .10)
@@ -385,12 +405,23 @@ def audio():
     ti = tl["title"]; x = S.ONE["hit_low"](); put(x, ti["start"] + .35, .5); x = S.whoosh(1.6); put(x, ti["start"] - .9, .4)
     env = np.abs(vo).max(1); k = int(.03 * SR); env = np.maximum.reduceat(env, np.arange(0, n, k)); w = np.ones(12) / 12; env = np.clip(np.convolve(np.convolve(np.clip(env / .08, 0, 1), np.ones(9), "same").clip(0, 1), w, "same"), 0, 1); env = np.interp(np.arange(n), np.arange(len(env)) * k + k / 2, env).astype(np.float32)[:, None]
     e = tl["scenes"][9]["end"] - .55; q = int(e * SR); mu[q:int(sc["S11"]["lines"][2][0] * SR)] *= 0; fx[q:int(sc["S11"]["start"] * SR)] *= 0; rv[q:int(sc["S11"]["start"] * SR)] *= 0
-    mix = vo + rv + mu * .42 * (1 - .56 * env) + fx * (1 - .30 * env); mix = mix[: int(tl["duration"] * SR)]
-    sf.write(B / "raw.wav", mix, SR, subtype="FLOAT"); sf.write(B / "bgd.wav", (mu * .42 * (1 - .56 * env) + fx * (1 - .3 * env))[: len(mix)], SR)
+    mix = vo + rv + mu * .42 * (1 - .72 * env) + fx * (1 - .62 * env); mix = mix[: int(tl["duration"] * SR)]
+    sf.write(B / "raw.wav", mix, SR, subtype="FLOAT"); sf.write(B / "bgd.wav", (mu * .42 * (1 - .72 * env) + fx * (1 - .62 * env))[: len(mix)], SR)
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(B / "raw.wav"), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr; j = json.loads(r[r.rindex("{"):])
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(B / "raw.wav"), "-af", f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true", "-ar", str(SR), str(B / "mix.wav")], check=True)
-    act = env[: len(mix), 0] > .9; rm = lambda y: 20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9); bg = (mu * .42 * (1 - .56 * env) + fx * (1 - .3 * env))[: len(mix)]
+    finish(float(j["input_i"]))
+    act = env[: len(mix), 0] > .9; rm = lambda y: 20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9); bg = (mu * .42 * (1 - .72 * env) + fx * (1 - .62 * env))[: len(mix)]
     print("in", j["input_i"], "LRA", j["input_lra"]); [print(s["id"], "voice-bg dB", round(rm(vo[int(s["start"] * SR):int(s["end"] * SR)][act[int(s["start"] * SR):int(s["end"] * SR)]]) - rm(bg[int(s["start"] * SR):int(s["end"] * SR)][act[int(s["start"] * SR):int(s["end"] * SR)]]), 1)) for s in tl["scenes"]]
+
+
+def finish(i0=None):
+    """Bring raw.wav to -14 LUFS with a true-peak limiter (4x oversampled)."""
+    lufs = lambda f: json.loads((lambda r: r[r.rindex("{"):])(subprocess.run(["ffmpeg", "-hide_banner", "-i", str(f), "-af", "loudnorm=print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr))
+    g = -14 - (i0 if i0 is not None else float(lufs(B / "raw.wav")["input_i"]))
+    for _ in range(3):
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(B / "raw.wav"), "-af", f"volume={g:.3f}dB,aresample=192000,alimiter=limit=0.80:attack=4:release=90:level=false,aresample={SR}", "-c:a", "pcm_s24le", str(B / "mix.wav")], check=True)
+        m = lufs(B / "mix.wav"); print("gain", round(g, 2), "I", m["input_i"], "TP", m["input_tp"])
+        if abs(float(m["input_i"]) + 14) < .3: break
+        g += -14 - float(m["input_i"])
 
 
 def mux():

@@ -1,0 +1,1482 @@
+{
+ "S01_00_0": {
+  "scene": "S01",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "Elimde bir kürek var.",
+  "dur": 1.159
+ },
+ "S01_00_1": {
+  "scene": "S01",
+  "line": 0,
+  "k": 1,
+  "spk": "N",
+  "text": "Ellerim su toplamış.",
+  "dur": 1.193
+ },
+ "S01_00_2": {
+  "scene": "S01",
+  "line": 0,
+  "k": 2,
+  "spk": "N",
+  "text": "Tepemde bin atlı bekliyor ve hiçbiri konuşmuyor.",
+  "dur": 2.749
+ },
+ "S01_01_0": {
+  "scene": "S01",
+  "line": 1,
+  "k": 0,
+  "spk": "N",
+  "text": "Kazdığım bu çukura, dünyanın en güçlü adamı girecek. Cengiz Han.",
+  "dur": 3.671
+ },
+ "S01_02_0": {
+  "scene": "S01",
+  "line": 2,
+  "k": 0,
+  "spk": "N",
+  "text": "Yanımdaki asker, başını kaldırmadan fısıldıyor.",
+  "dur": 2.774
+ },
+ "S01_03_0": {
+  "scene": "S01",
+  "line": 3,
+  "k": 0,
+  "spk": "T",
+  "text": "Burayı bilen kimse, eve dönmeyecek.",
+  "dur": 2.296
+ },
+ "S01_04_0": {
+  "scene": "S01",
+  "line": 4,
+  "k": 0,
+  "spk": "N",
+  "text": "Duruyorum.",
+  "dur": 0.457
+ },
+ "S01_05_0": {
+  "scene": "S01",
+  "line": 5,
+  "k": 0,
+  "spk": "N",
+  "text": "Çünkü burayı bilenlerden biri de benim.",
+  "dur": 1.933
+ },
+ "S02_00_0": {
+  "scene": "S02",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "Ben bir zaman yolcusuyum.",
+  "dur": 1.306
+ },
+ "S02_00_1": {
+  "scene": "S02",
+  "line": 0,
+  "k": 1,
+  "spk": "N",
+  "text": "Birkaç saat önce masamda oturuyordum.",
+  "dur": 1.968
+ },
+ "S02_00_2": {
+  "scene": "S02",
+  "line": 0,
+  "k": 2,
+  "spk": "N",
+  "text": "Önümde bir Moğolistan haritası vardı.",
+  "dur": 2.056
+ },
+ "S02_01_0": {
+  "scene": "S02",
+  "line": 1,
+  "k": 0,
+  "spk": "N",
+  "text": "Buzların arasından yeni dönmüştüm.",
+  "dur": 1.731
+ },
+ "S02_01_1": {
+  "scene": "S02",
+  "line": 1,
+  "k": 1,
+  "spk": "N",
+  "text": "Kendime bir söz vermiştim: Bu sefer sıcak bir yer seçecektim.",
+  "dur": 3.464
+ },
+ "S02_02_0": {
+  "scene": "S02",
+  "line": 2,
+  "k": 0,
+  "spk": "N",
+  "text": "Sonra haritada bir boşluk dikkatimi çekti.",
+  "dur": 2.251
+ },
+ "S02_02_1": {
+  "scene": "S02",
+  "line": 2,
+  "k": 1,
+  "spk": "N",
+  "text": "Tarihin en büyük imparatorluklarından birini kuran adamın mezarı işaretli değildi.",
+  "dur": 4.342
+ },
+ "S02_03_0": {
+  "scene": "S02",
+  "line": 3,
+  "k": 0,
+  "spk": "N",
+  "text": "Aradan sekiz yüz yıl geçmiş, hâlâ bulunamamış.",
+  "dur": 2.953
+ },
+ "S02_04_0": {
+  "scene": "S02",
+  "line": 4,
+  "k": 0,
+  "spk": "N",
+  "text": "Bir mezarı bulmanın en kolay yolu nedir?",
+  "dur": 2.117
+ },
+ "S02_04_1": {
+  "scene": "S02",
+  "line": 4,
+  "k": 1,
+  "spk": "N",
+  "text": "Kazılırken orada olmak.",
+  "dur": 1.306
+ },
+ "S02_05_0": {
+  "scene": "S02",
+  "line": 5,
+  "k": 0,
+  "spk": "N",
+  "text": "Saati geri çeviriyorum.",
+  "dur": 1.26
+ },
+ "S02_05_1": {
+  "scene": "S02",
+  "line": 5,
+  "k": 1,
+  "spk": "N",
+  "text": "Bin iki yüz yirmi yedi.",
+  "dur": 1.202
+ },
+ "S03_00_0": {
+  "scene": "S03",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "Gözümü açtığımda üzerimde deri bir zırh, elimde bir atın dizgini vardı.",
+  "dur": 3.923
+ },
+ "S03_01_0": {
+  "scene": "S03",
+  "line": 1,
+  "k": 0,
+  "spk": "N",
+  "text": "At bana baktı.",
+  "dur": 0.941
+ },
+ "S03_01_1": {
+  "scene": "S03",
+  "line": 1,
+  "k": 1,
+  "spk": "N",
+  "text": "O da benim buraya ait olmadığımı anlamıştı.",
+  "dur": 2.328
+ },
+ "S03_02_0": {
+  "scene": "S03",
+  "line": 2,
+  "k": 0,
+  "spk": "N",
+  "text": "Etrafımda göz alabildiğine çadır uzanıyordu. Aylardan ağustostu.",
+  "dur": 3.851
+ },
+ "S03_02_1": {
+  "scene": "S03",
+  "line": 2,
+  "k": 1,
+  "spk": "N",
+  "text": "Moğol ordusu, Tangutların ülkesi Batı Xia'yı kuşatmıştı.",
+  "dur": 3.639
+ },
+ "S03_02_2": {
+  "scene": "S03",
+  "line": 2,
+  "k": 2,
+  "spk": "N",
+  "text": "Zafer çok yakındı.",
+  "dur": 1.129
+ },
+ "S03_03_0": {
+  "scene": "S03",
+  "line": 3,
+  "k": 0,
+  "spk": "N",
+  "text": "Ama ordugâhta bir tuhaflık vardı.",
+  "dur": 1.753
+ },
+ "S03_03_1": {
+  "scene": "S03",
+  "line": 3,
+  "k": 1,
+  "spk": "N",
+  "text": "Kimse şarkı söylemiyordu. Kimse gülmüyordu.",
+  "dur": 2.533
+ },
+ "S03_03_2": {
+  "scene": "S03",
+  "line": 3,
+  "k": 2,
+  "spk": "N",
+  "text": "Büyük çadıra yemek giriyor, tabaklar dolu çıkıyordu.",
+  "dur": 2.601
+ },
+ "S03_04_0": {
+  "scene": "S03",
+  "line": 4,
+  "k": 0,
+  "spk": "N",
+  "text": "Yanımdaki askere sordum: Han nerede?",
+  "dur": 2.345
+ },
+ "S03_05_0": {
+  "scene": "S03",
+  "line": 5,
+  "k": 0,
+  "spk": "N",
+  "text": "Asker etrafına baktı.",
+  "dur": 1.357
+ },
+ "S03_05_1": {
+  "scene": "S03",
+  "line": 5,
+  "k": 1,
+  "spk": "N",
+  "text": "Adının Temur olduğunu sonradan öğrenecektim.",
+  "dur": 2.295
+ },
+ "S03_06_0": {
+  "scene": "S03",
+  "line": 6,
+  "k": 0,
+  "spk": "T",
+  "text": "Han dinleniyor. Sana soran olursa, Han dinleniyor.",
+  "dur": 3.267
+ },
+ "S03_07_0": {
+  "scene": "S03",
+  "line": 7,
+  "k": 0,
+  "spk": "N",
+  "text": "O an anladım.",
+  "dur": 0.736
+ },
+ "S03_08_0": {
+  "scene": "S03",
+  "line": 8,
+  "k": 0,
+  "spk": "N",
+  "text": "Cengiz Han ölmüştü.",
+  "dur": 1.117
+ },
+ "S03_08_1": {
+  "scene": "S03",
+  "line": 8,
+  "k": 1,
+  "spk": "N",
+  "text": "Ve bunu bilen bir avuç insandan biri artık bendim.",
+  "dur": 2.744
+ },
+ "S03_09_0": {
+  "scene": "S03",
+  "line": 9,
+  "k": 0,
+  "spk": "N",
+  "text": "Haber duyulursa kuşatma çökebilirdi.",
+  "dur": 2.066
+ },
+ "S03_09_1": {
+  "scene": "S03",
+  "line": 9,
+  "k": 1,
+  "spk": "N",
+  "text": "Düşman cesaret bulurdu.",
+  "dur": 1.368
+ },
+ "S03_09_2": {
+  "scene": "S03",
+  "line": 9,
+  "k": 2,
+  "spk": "N",
+  "text": "O yüzden dünyanın en büyük haberi, bu çadırların arasında bir sır olarak kalacaktı.",
+  "dur": 4.584
+ },
+ "S04_00_0": {
+  "scene": "S04",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "Üçüncü gece uyandırıldık.",
+  "dur": 1.428
+ },
+ "S04_00_1": {
+  "scene": "S04",
+  "line": 0,
+  "k": 1,
+  "spk": "N",
+  "text": "Bin asker seçilmişti. Temur seçilmişti.",
+  "dur": 2.451
+ },
+ "S04_00_2": {
+  "scene": "S04",
+  "line": 0,
+  "k": 2,
+  "spk": "N",
+  "text": "Ben de seçilmiştim, çünkü yanlış zamanda Temur'un yanında duruyordum.",
+  "dur": 3.662
+ },
+ "S04_01_0": {
+  "scene": "S04",
+  "line": 1,
+  "k": 0,
+  "spk": "N",
+  "text": "Bir arabanın üstünde, beyaz keçeye sarılmış ve altın kuşaklarla bağlanmış bir tabut vardı.",
+  "dur": 5.133
+ },
+ "S04_01_1": {
+  "scene": "S04",
+  "line": 1,
+  "k": 1,
+  "spk": "N",
+  "text": "Komutan tek bir cümle söyledi.",
+  "dur": 1.62
+ },
+ "S04_02_0": {
+  "scene": "S04",
+  "line": 2,
+  "k": 0,
+  "spk": "K",
+  "text": "Onu eve götürüyoruz.",
+  "dur": 1.22
+ },
+ "S04_03_0": {
+  "scene": "S04",
+  "line": 3,
+  "k": 0,
+  "spk": "N",
+  "text": "Ev dediği yer, haftalarca uzaktaki kutsal bir dağdı. Burkan Haldun.",
+  "dur": 4.446
+ },
+ "S04_04_0": {
+  "scene": "S04",
+  "line": 4,
+  "k": 0,
+  "spk": "N",
+  "text": "Anlatılana göre Cengiz Han, gençken düşmanlarından kaçıp o dağa sığınmış.",
+  "dur": 4.329
+ },
+ "S04_04_1": {
+  "scene": "S04",
+  "line": 4,
+  "k": 1,
+  "spk": "N",
+  "text": "Dağ onu saklamış.",
+  "dur": 1.166
+ },
+ "S04_04_2": {
+  "scene": "S04",
+  "line": 4,
+  "k": 2,
+  "spk": "N",
+  "text": "Şimdi bir kez daha saklayacaktı.",
+  "dur": 1.701
+ },
+ "S04_05_0": {
+  "scene": "S04",
+  "line": 5,
+  "k": 0,
+  "spk": "N",
+  "text": "Yolculuğun ilk günü bir şey fark ettim.",
+  "dur": 1.954
+ },
+ "S04_05_1": {
+  "scene": "S04",
+  "line": 5,
+  "k": 1,
+  "spk": "N",
+  "text": "Önümüzdeki yollar bomboştu.",
+  "dur": 1.621
+ },
+ "S04_05_2": {
+  "scene": "S04",
+  "line": 5,
+  "k": 2,
+  "spk": "N",
+  "text": "Ne bir çoban, ne bir tüccar, ne bir çocuk.",
+  "dur": 2.428
+ },
+ "S04_06_0": {
+  "scene": "S04",
+  "line": 6,
+  "k": 0,
+  "spk": "N",
+  "text": "Temur'a sordum: Herkes nereye gitti?",
+  "dur": 2.221
+ },
+ "S04_07_0": {
+  "scene": "S04",
+  "line": 7,
+  "k": 0,
+  "spk": "T",
+  "text": "Haber bizden hızlı gidiyor.",
+  "dur": 1.52
+ },
+ "S04_07_1": {
+  "scene": "S04",
+  "line": 7,
+  "k": 1,
+  "spk": "T",
+  "text": "Bu alayı gören, gördüğünü anlatamaz. Kural bu.",
+  "dur": 3.307
+ },
+ "S04_08_0": {
+  "scene": "S04",
+  "line": 8,
+  "k": 0,
+  "spk": "N",
+  "text": "O günden sonra ufukta her toz bulutu gördüğümde, içimden aynı şeyi söyledim: Ne olur dön.",
+  "dur": 5.371
+ },
+ "S04_08_1": {
+  "scene": "S04",
+  "line": 8,
+  "k": 1,
+  "spk": "N",
+  "text": "Ne olur bizi görme.",
+  "dur": 1.024
+ },
+ "S05_00_0": {
+  "scene": "S05",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "Bir akşam gerçekten biri çıktı karşımıza.",
+  "dur": 2.437
+ },
+ "S05_00_1": {
+  "scene": "S05",
+  "line": 0,
+  "k": 1,
+  "spk": "N",
+  "text": "Tepenin ardında küçük bir çoban ve on kadar koyun.",
+  "dur": 2.891
+ },
+ "S05_01_0": {
+  "scene": "S05",
+  "line": 1,
+  "k": 0,
+  "spk": "N",
+  "text": "Onu sadece ben görmüştüm.",
+  "dur": 1.485
+ },
+ "S05_01_1": {
+  "scene": "S05",
+  "line": 1,
+  "k": 1,
+  "spk": "N",
+  "text": "Atımı durdurdum, elimi kaldırdım ve sessizce işaret ettim: Git.",
+  "dur": 4.471
+ },
+ "S05_02_0": {
+  "scene": "S05",
+  "line": 2,
+  "k": 0,
+  "spk": "N",
+  "text": "Çoban bir an baktı, sonra sürüsüyle birlikte gözden kayboldu.",
+  "dur": 3.695
+ },
+ "S05_03_0": {
+  "scene": "S05",
+  "line": 3,
+  "k": 0,
+  "spk": "N",
+  "text": "O gece ateşin başında askerler konuşuyordu.",
+  "dur": 2.492
+ },
+ "S05_04_0": {
+  "scene": "S05",
+  "line": 4,
+  "k": 0,
+  "spk": "A1",
+  "text": "Bu yolda yüz kişi sustu.",
+  "dur": 1.456
+ },
+ "S05_05_0": {
+  "scene": "S05",
+  "line": 5,
+  "k": 0,
+  "spk": "N",
+  "text": "Öteki hemen düzeltti.",
+  "dur": 1.355
+ },
+ "S05_06_0": {
+  "scene": "S05",
+  "line": 6,
+  "k": 0,
+  "spk": "A2",
+  "text": "Yüz mü? Bin!",
+  "dur": 1.05
+ },
+ "S05_07_0": {
+  "scene": "S05",
+  "line": 7,
+  "k": 0,
+  "spk": "N",
+  "text": "Bir başkası hiç düşünmeden atıldı.",
+  "dur": 1.891
+ },
+ "S05_08_0": {
+  "scene": "S05",
+  "line": 8,
+  "k": 0,
+  "spk": "A3",
+  "text": "Yirmi bin!",
+  "dur": 0.773
+ },
+ "S05_09_0": {
+  "scene": "S05",
+  "line": 9,
+  "k": 0,
+  "spk": "N",
+  "text": "Aynı yoldaydık. Aynı günleri yaşamıştık.",
+  "dur": 2.324
+ },
+ "S05_09_1": {
+  "scene": "S05",
+  "line": 9,
+  "k": 1,
+  "spk": "N",
+  "text": "Ama herkesin sayısı başkaydı.",
+  "dur": 1.815
+ },
+ "S05_10_0": {
+  "scene": "S05",
+  "line": 10,
+  "k": 0,
+  "spk": "N",
+  "text": "Bunu aklımın bir köşesine yazdım.",
+  "dur": 1.748
+ },
+ "S05_10_1": {
+  "scene": "S05",
+  "line": 10,
+  "k": 1,
+  "spk": "N",
+  "text": "O sırada ne anlama geldiğini bilmiyordum.",
+  "dur": 2.051
+ },
+ "S06_00_0": {
+  "scene": "S06",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "Günler sonra, sisin içinden bir dağ çıktı.",
+  "dur": 2.573
+ },
+ "S06_01_0": {
+  "scene": "S06",
+  "line": 1,
+  "k": 0,
+  "spk": "N",
+  "text": "Tepesi bulutlara karışıyordu.",
+  "dur": 1.624
+ },
+ "S06_01_1": {
+  "scene": "S06",
+  "line": 1,
+  "k": 1,
+  "spk": "N",
+  "text": "Bin asker aynı anda atından indi.",
+  "dur": 1.964
+ },
+ "S06_02_0": {
+  "scene": "S06",
+  "line": 2,
+  "k": 0,
+  "spk": "N",
+  "text": "Dağın eteğinde tek başına duran, kocaman bir ağaç vardı.",
+  "dur": 3.262
+ },
+ "S06_02_1": {
+  "scene": "S06",
+  "line": 2,
+  "k": 1,
+  "spk": "N",
+  "text": "Temur şapkasını çıkardı.",
+  "dur": 1.413
+ },
+ "S06_03_0": {
+  "scene": "S06",
+  "line": 3,
+  "k": 0,
+  "spk": "T",
+  "text": "Han bir gün bu ağacın altında dinlenmiş.",
+  "dur": 2.443
+ },
+ "S06_03_1": {
+  "scene": "S06",
+  "line": 3,
+  "k": 1,
+  "spk": "T",
+  "text": "Uzun süre susmuş.",
+  "dur": 1.168
+ },
+ "S06_04_0": {
+  "scene": "S06",
+  "line": 4,
+  "k": 0,
+  "spk": "T",
+  "text": "Sonra demiş ki: Son evim burası olsun.",
+  "dur": 2.284
+ },
+ "S06_05_0": {
+  "scene": "S06",
+  "line": 5,
+  "k": 0,
+  "spk": "N",
+  "text": "Dünyanın dört bir yanından altın toplayabilecek bir adam, kendine bir ağaç gölgesi seçmişti.",
+  "dur": 5.054
+ },
+ "S06_06_0": {
+  "scene": "S06",
+  "line": 6,
+  "k": 0,
+  "spk": "N",
+  "text": "Komutan yere bir çizgi çekti.",
+  "dur": 1.647
+ },
+ "S06_06_1": {
+  "scene": "S06",
+  "line": 6,
+  "k": 1,
+  "spk": "N",
+  "text": "Bize kürekleri dağıttılar.",
+  "dur": 1.49
+ },
+ "S06_07_0": {
+  "scene": "S06",
+  "line": 7,
+  "k": 0,
+  "spk": "N",
+  "text": "Ve işte, o çukurun başına geldik.",
+  "dur": 1.992
+ },
+ "S07_00_0": {
+  "scene": "S07",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "İlk gün toprağı kazdık.",
+  "dur": 1.305
+ },
+ "S07_00_1": {
+  "scene": "S07",
+  "line": 0,
+  "k": 1,
+  "spk": "N",
+  "text": "İkinci gün taşları.",
+  "dur": 1.028
+ },
+ "S07_01_0": {
+  "scene": "S07",
+  "line": 1,
+  "k": 0,
+  "spk": "N",
+  "text": "Üçüncü gün, güneşin hiç çözemediği donmuş toprağa geldik.",
+  "dur": 3.155
+ },
+ "S07_01_1": {
+  "scene": "S07",
+  "line": 1,
+  "k": 1,
+  "spk": "N",
+  "text": "Kürek her vuruşta kıvılcım çıkarıyordu.",
+  "dur": 2.196
+ },
+ "S07_02_0": {
+  "scene": "S07",
+  "line": 2,
+  "k": 0,
+  "spk": "N",
+  "text": "Sıcak bir yer seçecektim. Tebrikler bana.",
+  "dur": 2.355
+ },
+ "S07_03_0": {
+  "scene": "S07",
+  "line": 3,
+  "k": 0,
+  "spk": "N",
+  "text": "Çukur derinleştikçe gökyüzü küçüldü.",
+  "dur": 2.137
+ },
+ "S07_03_1": {
+  "scene": "S07",
+  "line": 3,
+  "k": 1,
+  "spk": "N",
+  "text": "Başta koca bir gökyüzüm vardı.",
+  "dur": 1.715
+ },
+ "S07_03_2": {
+  "scene": "S07",
+  "line": 3,
+  "k": 2,
+  "spk": "N",
+  "text": "Sonra bir çadır kadar.",
+  "dur": 1.235
+ },
+ "S07_03_3": {
+  "scene": "S07",
+  "line": 3,
+  "k": 3,
+  "spk": "N",
+  "text": "Sonra bir kalkan kadar.",
+  "dur": 1.228
+ },
+ "S07_04_0": {
+  "scene": "S07",
+  "line": 4,
+  "k": 0,
+  "spk": "N",
+  "text": "Dipte ahşap bir oda kuruldu.",
+  "dur": 1.562
+ },
+ "S07_04_1": {
+  "scene": "S07",
+  "line": 4,
+  "k": 1,
+  "spk": "N",
+  "text": "Aşağıya altın işlemeli eyerler, ipekler, yaylar indirildi.",
+  "dur": 3.775
+ },
+ "S07_04_2": {
+  "scene": "S07",
+  "line": 4,
+  "k": 2,
+  "spk": "N",
+  "text": "Her parça elden ele geçiyor, kimse tek kelime etmiyordu.",
+  "dur": 3.177
+ },
+ "S07_05_0": {
+  "scene": "S07",
+  "line": 5,
+  "k": 0,
+  "spk": "N",
+  "text": "Hiçbir şey yazılmadı.",
+  "dur": 1.062
+ },
+ "S07_05_1": {
+  "scene": "S07",
+  "line": 5,
+  "k": 1,
+  "spk": "N",
+  "text": "Ne bir taş, ne bir isim, ne bir işaret.",
+  "dur": 2.349
+ },
+ "S07_06_0": {
+  "scene": "S07",
+  "line": 6,
+  "k": 0,
+  "spk": "N",
+  "text": "Sordum: Buraya bir şey dikmeyecek miyiz?",
+  "dur": 2.293
+ },
+ "S07_07_0": {
+  "scene": "S07",
+  "line": 7,
+  "k": 0,
+  "spk": "N",
+  "text": "Temur ilk kez güldü.",
+  "dur": 1.189
+ },
+ "S07_08_0": {
+  "scene": "S07",
+  "line": 8,
+  "k": 0,
+  "spk": "T",
+  "text": "Bütün dünya onun adını biliyor.",
+  "dur": 1.623
+ },
+ "S07_08_1": {
+  "scene": "S07",
+  "line": 8,
+  "k": 1,
+  "spk": "T",
+  "text": "Yerini bilmesine gerek yok.",
+  "dur": 1.419
+ },
+ "S07_09_0": {
+  "scene": "S07",
+  "line": 9,
+  "k": 0,
+  "spk": "N",
+  "text": "Sonra gülümsemesi kayboldu.",
+  "dur": 1.56
+ },
+ "S07_09_1": {
+  "scene": "S07",
+  "line": 9,
+  "k": 1,
+  "spk": "N",
+  "text": "Küreğine eğildi ve fısıldadı.",
+  "dur": 1.579
+ },
+ "S07_10_0": {
+  "scene": "S07",
+  "line": 10,
+  "k": 0,
+  "spk": "T",
+  "text": "Burayı bilen kimse, eve dönmeyecek.",
+  "dur": 2.296
+ },
+ "S08_00_0": {
+  "scene": "S08",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "Tabut gün doğarken indirildi.",
+  "dur": 1.623
+ },
+ "S08_00_1": {
+  "scene": "S08",
+  "line": 0,
+  "k": 1,
+  "spk": "N",
+  "text": "Halatlardan birini ben tutuyordum.",
+  "dur": 1.703
+ },
+ "S08_01_0": {
+  "scene": "S08",
+  "line": 1,
+  "k": 0,
+  "spk": "N",
+  "text": "Yüzünü hiç görmedim. Kimse görmedi.",
+  "dur": 2.124
+ },
+ "S08_02_0": {
+  "scene": "S08",
+  "line": 2,
+  "k": 0,
+  "spk": "N",
+  "text": "Bir ara Temur'a sordum: İçinde gerçekten o mu var?",
+  "dur": 2.983
+ },
+ "S08_03_0": {
+  "scene": "S08",
+  "line": 3,
+  "k": 0,
+  "spk": "N",
+  "text": "Cevap vermedi.",
+  "dur": 0.807
+ },
+ "S08_04_0": {
+  "scene": "S08",
+  "line": 4,
+  "k": 0,
+  "spk": "N",
+  "text": "Halat elimde boşaldı.",
+  "dur": 1.312
+ },
+ "S08_04_1": {
+  "scene": "S08",
+  "line": 4,
+  "k": 1,
+  "spk": "N",
+  "text": "Tabut dibe değdi.",
+  "dur": 0.985
+ },
+ "S08_04_2": {
+  "scene": "S08",
+  "line": 4,
+  "k": 2,
+  "spk": "N",
+  "text": "Bin kişi aynı anda diz çöktü.",
+  "dur": 1.642
+ },
+ "S08_05_0": {
+  "scene": "S08",
+  "line": 5,
+  "k": 0,
+  "spk": "N",
+  "text": "Çocukken babasını kaybetmiş, kabilesi tarafından bozkırda terk edilmiş bir çocuk düşünün.",
+  "dur": 4.934
+ },
+ "S08_06_0": {
+  "scene": "S08",
+  "line": 6,
+  "k": 0,
+  "spk": "N",
+  "text": "O çocuk büyümüş, Çin'in kuzeyinden Hazar Denizi'ne uzanan bir imparatorluk kurmuştu.",
+  "dur": 4.634
+ },
+ "S08_06_1": {
+  "scene": "S08",
+  "line": 6,
+  "k": 1,
+  "spk": "N",
+  "text": "Şimdi ise üzerine kürek kürek toprak atıyorduk.",
+  "dur": 2.737
+ },
+ "S08_07_0": {
+  "scene": "S08",
+  "line": 7,
+  "k": 0,
+  "spk": "N",
+  "text": "Son küreği attığımda, işin bittiğini sandım.",
+  "dur": 2.511
+ },
+ "S08_08_0": {
+  "scene": "S08",
+  "line": 8,
+  "k": 0,
+  "spk": "N",
+  "text": "Asıl iş yeni başlıyordu.",
+  "dur": 1.309
+ },
+ "S09_00_0": {
+  "scene": "S09",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "Önce uzaktan bir uğultu duydum.",
+  "dur": 1.693
+ },
+ "S09_00_1": {
+  "scene": "S09",
+  "line": 0,
+  "k": 1,
+  "spk": "N",
+  "text": "Sonra yer titremeye başladı.",
+  "dur": 1.6
+ },
+ "S09_01_0": {
+  "scene": "S09",
+  "line": 1,
+  "k": 0,
+  "spk": "N",
+  "text": "Tepenin ardından atlar geldi. Yüzlercesi, binlercesi.",
+  "dur": 3.552
+ },
+ "S09_02_0": {
+  "scene": "S09",
+  "line": 2,
+  "k": 0,
+  "spk": "N",
+  "text": "Mezarın üstünden bir uçtan öbür uca koştular, sonra dönüp bir daha koştular.",
+  "dur": 4.514
+ },
+ "S09_03_0": {
+  "scene": "S09",
+  "line": 3,
+  "k": 0,
+  "spk": "N",
+  "text": "Toz indiğinde, günlerce kazdığım yeri ben bile bulamıyordum.",
+  "dur": 3.338
+ },
+ "S09_04_0": {
+  "scene": "S09",
+  "line": 4,
+  "k": 0,
+  "spk": "N",
+  "text": "Ardından fidanlar dikildi.",
+  "dur": 1.533
+ },
+ "S09_05_0": {
+  "scene": "S09",
+  "line": 5,
+  "k": 0,
+  "spk": "T",
+  "text": "Bu fidanlar orman olacak.",
+  "dur": 1.494
+ },
+ "S09_05_1": {
+  "scene": "S09",
+  "line": 5,
+  "k": 1,
+  "spk": "T",
+  "text": "Orman, her şeyi unutur.",
+  "dur": 1.693
+ },
+ "S09_06_0": {
+  "scene": "S09",
+  "line": 6,
+  "k": 0,
+  "spk": "N",
+  "text": "Askerlerden bazıları nehrin yatağının da değiştirileceğini, suyun mezarın üstünden akacağını konuşuyordu.",
+  "dur": 5.65
+ },
+ "S09_06_1": {
+  "scene": "S09",
+  "line": 6,
+  "k": 1,
+  "spk": "N",
+  "text": "Herkesin bildiği başkaydı.",
+  "dur": 1.433
+ },
+ "S09_07_0": {
+  "scene": "S09",
+  "line": 7,
+  "k": 0,
+  "spk": "N",
+  "text": "Peki ailesi bir gün burayı ziyaret etmek isterse ne olacaktı?",
+  "dur": 3.533
+ },
+ "S09_07_1": {
+  "scene": "S09",
+  "line": 7,
+  "k": 1,
+  "spk": "N",
+  "text": "Onu da düşünmüşlerdi.",
+  "dur": 1.198
+ },
+ "S09_07_2": {
+  "scene": "S09",
+  "line": 7,
+  "k": 2,
+  "spk": "N",
+  "text": "Buraya küçük bir deve yavrusu gömüldü.",
+  "dur": 2.072
+ },
+ "S09_07_3": {
+  "scene": "S09",
+  "line": 7,
+  "k": 3,
+  "spk": "N",
+  "text": "Annesi kenarda duruyordu.",
+  "dur": 1.367
+ },
+ "S09_08_0": {
+  "scene": "S09",
+  "line": 8,
+  "k": 0,
+  "spk": "T",
+  "text": "Bir anne, yavrusunun yerini unutmaz.",
+  "dur": 2.196
+ },
+ "S09_08_1": {
+  "scene": "S09",
+  "line": 8,
+  "k": 1,
+  "spk": "T",
+  "text": "Yıllar sonra onu buraya getirirler.",
+  "dur": 1.9
+ },
+ "S09_08_2": {
+  "scene": "S09",
+  "line": 8,
+  "k": 2,
+  "spk": "T",
+  "text": "Nerede durup ağlarsa, Han oradadır.",
+  "dur": 2.62
+ },
+ "S09_09_0": {
+  "scene": "S09",
+  "line": 9,
+  "k": 0,
+  "spk": "N",
+  "text": "Bir imparatorluğun en büyük sırrının tek anahtarı, bir devenin hafızasıydı.",
+  "dur": 4.076
+ },
+ "S10_00_0": {
+  "scene": "S10",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "Dönüş yolunda herkes biraz hafiflemişti.",
+  "dur": 2.169
+ },
+ "S10_00_1": {
+  "scene": "S10",
+  "line": 0,
+  "k": 1,
+  "spk": "N",
+  "text": "Biri ıslık bile çaldı.",
+  "dur": 1.28
+ },
+ "S10_00_2": {
+  "scene": "S10",
+  "line": 0,
+  "k": 2,
+  "spk": "N",
+  "text": "Ben ise sayıyordum.",
+  "dur": 1.075
+ },
+ "S10_01_0": {
+  "scene": "S10",
+  "line": 1,
+  "k": 0,
+  "spk": "N",
+  "text": "Cenazeye gelenleri dağda bırakmıştık.",
+  "dur": 1.949
+ },
+ "S10_01_1": {
+  "scene": "S10",
+  "line": 1,
+  "k": 1,
+  "spk": "N",
+  "text": "Hizmetkârlar, ustalar, iki bin kişi.",
+  "dur": 2.325
+ },
+ "S10_01_2": {
+  "scene": "S10",
+  "line": 1,
+  "k": 2,
+  "spk": "N",
+  "text": "Hiçbiri arkamızdan gelmedi.",
+  "dur": 1.515
+ },
+ "S10_01_3": {
+  "scene": "S10",
+  "line": 1,
+  "k": 3,
+  "spk": "N",
+  "text": "Sorduğumda, askerler yere baktı.",
+  "dur": 2.04
+ },
+ "S10_02_0": {
+  "scene": "S10",
+  "line": 2,
+  "k": 0,
+  "spk": "N",
+  "text": "Onlar sırrı biliyordu, susturulmuşlardı.",
+  "dur": 2.368
+ },
+ "S10_02_1": {
+  "scene": "S10",
+  "line": 2,
+  "k": 1,
+  "spk": "N",
+  "text": "Peki onları susturanlar?",
+  "dur": 1.398
+ },
+ "S10_03_0": {
+  "scene": "S10",
+  "line": 3,
+  "k": 0,
+  "spk": "N",
+  "text": "Onlar da biliyordu. Yani biz.",
+  "dur": 2.017
+ },
+ "S10_04_0": {
+  "scene": "S10",
+  "line": 4,
+  "k": 0,
+  "spk": "N",
+  "text": "Tam o anda dar bir geçide girdik ve Temur atını durdurdu.",
+  "dur": 3.355
+ },
+ "S10_05_0": {
+  "scene": "S10",
+  "line": 5,
+  "k": 0,
+  "spk": "N",
+  "text": "Karşı sırtta atlılar dizilmişti.",
+  "dur": 1.923
+ },
+ "S10_06_0": {
+  "scene": "S10",
+  "line": 6,
+  "k": 0,
+  "spk": "N",
+  "text": "Bizim sancağımızı taşıyorlardı.",
+  "dur": 1.793
+ },
+ "S10_06_1": {
+  "scene": "S10",
+  "line": 6,
+  "k": 1,
+  "spk": "N",
+  "text": "Ama yaylarını indirmemişlerdi.",
+  "dur": 1.565
+ },
+ "S10_07_0": {
+  "scene": "S10",
+  "line": 7,
+  "k": 0,
+  "spk": "N",
+  "text": "Temur bana döndü.",
+  "dur": 0.985
+ },
+ "S10_07_1": {
+  "scene": "S10",
+  "line": 7,
+  "k": 1,
+  "spk": "N",
+  "text": "Yüzünde korku yoktu, sanki bunu ilk geceden beri biliyordu.",
+  "dur": 3.388
+ },
+ "S10_08_0": {
+  "scene": "S10",
+  "line": 8,
+  "k": 0,
+  "spk": "T",
+  "text": "Söylemiştim.",
+  "dur": 0.72
+ },
+ "S10_09_0": {
+  "scene": "S10",
+  "line": 9,
+  "k": 0,
+  "spk": "T",
+  "text": "Burayı bilen kimse, eve dönmeyecek.",
+  "dur": 2.296
+ },
+ "S10_10_0": {
+  "scene": "S10",
+  "line": 10,
+  "k": 0,
+  "spk": "N",
+  "text": "Yaylar gerildi. Bin kişi nefesini tuttu.",
+  "dur": 2.502
+ },
+ "S10_11_0": {
+  "scene": "S10",
+  "line": 11,
+  "k": 0,
+  "spk": "N",
+  "text": "Elim cebimdeki saate gitti.",
+  "dur": 1.611
+ },
+ "S10_12_0": {
+  "scene": "S10",
+  "line": 12,
+  "k": 0,
+  "spk": "N",
+  "text": "Gözlerimi kapattım.",
+  "dur": 1.101
+ },
+ "S11_00_0": {
+  "scene": "S11",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "Sessizlik. Sonra buzdolabımın sesi.",
+  "dur": 2.402
+ },
+ "S11_01_0": {
+  "scene": "S11",
+  "line": 1,
+  "k": 0,
+  "spk": "N",
+  "text": "Hiç bu kadar güzel bir ses duymamıştım.",
+  "dur": 1.938
+ },
+ "S11_02_0": {
+  "scene": "S11",
+  "line": 2,
+  "k": 0,
+  "spk": "N",
+  "text": "Masamdaydım. Tırnaklarımda hâlâ toprak vardı.",
+  "dur": 3.003
+ },
+ "S11_03_0": {
+  "scene": "S11",
+  "line": 3,
+  "k": 0,
+  "spk": "N",
+  "text": "Hemen kitapları açtım.",
+  "dur": 1.179
+ },
+ "S11_03_1": {
+  "scene": "S11",
+  "line": 3,
+  "k": 1,
+  "spk": "N",
+  "text": "Temur'u aradım, o geçidi aradım, iki bin kişiyi aradım.",
+  "dur": 3.195
+ },
+ "S11_03_2": {
+  "scene": "S11",
+  "line": 3,
+  "k": 2,
+  "spk": "N",
+  "text": "O günlerin kaynaklarında hiçbiri yoktu.",
+  "dur": 2.052
+ },
+ "S11_04_0": {
+  "scene": "S11",
+  "line": 4,
+  "k": 0,
+  "spk": "N",
+  "text": "Ateşin başındaki o geceyi hatırladım.",
+  "dur": 1.978
+ },
+ "S11_04_1": {
+  "scene": "S11",
+  "line": 4,
+  "k": 1,
+  "spk": "N",
+  "text": "Yüz, bin, yirmi bin.",
+  "dur": 1.553
+ },
+ "S11_04_2": {
+  "scene": "S11",
+  "line": 4,
+  "k": 2,
+  "spk": "N",
+  "text": "Herkesin sayısı farklıydı, çünkü herkes duyduğunu anlatıyordu.",
+  "dur": 3.557
+ },
+ "S11_05_0": {
+  "scene": "S11",
+  "line": 5,
+  "k": 0,
+  "spk": "N",
+  "text": "Ben bu sefer tarihe değil, bir efsanenin içine gitmiştim.",
+  "dur": 3.299
+ },
+ "S11_06_0": {
+  "scene": "S11",
+  "line": 6,
+  "k": 0,
+  "spk": "N",
+  "text": "Neyse ki bu olay bir efsane.",
+  "dur": 1.6
+ },
+ "S11_07_0": {
+  "scene": "S11",
+  "line": 7,
+  "k": 0,
+  "spk": "N",
+  "text": "Mezarı kazanların öldürüldüğüne dair o dönemden bir kanıt yok.",
+  "dur": 3.345
+ },
+ "S11_08_0": {
+  "scene": "S11",
+  "line": 8,
+  "k": 0,
+  "spk": "N",
+  "text": "Marco Polo yolda öldürülen yirmi bin kişiden söz eder, ama başka bir hanın, torunu Möngke'nin cenazesi için.",
+  "dur": 6.27
+ },
+ "S11_08_1": {
+  "scene": "S11",
+  "line": 8,
+  "k": 1,
+  "spk": "N",
+  "text": "Tarihçiler onu bile şüpheyle karşılar.",
+  "dur": 2.205
+ },
+ "S11_09_0": {
+  "scene": "S11",
+  "line": 9,
+  "k": 0,
+  "spk": "N",
+  "text": "Gerçek olan şu: Cengiz Han'ın mezarı hâlâ bulunamadı.",
+  "dur": 3.065
+ },
+ "S11_09_1": {
+  "scene": "S11",
+  "line": 9,
+  "k": 1,
+  "spk": "N",
+  "text": "Ve kutsal sayılan o dağı, nesiller boyunca muhafızlar korudu.",
+  "dur": 3.898
+ },
+ "S12_00_0": {
+  "scene": "S12",
+  "line": 0,
+  "k": 0,
+  "spk": "N",
+  "text": "Zırhı çıkarıp dolaba, yün paltomun yanına astım.",
+  "dur": 2.759
+ },
+ "S12_00_1": {
+  "scene": "S12",
+  "line": 0,
+  "k": 1,
+  "spk": "N",
+  "text": "Biri buz kokuyordu, öteki at.",
+  "dur": 1.92
+ },
+ "S12_01_0": {
+  "scene": "S12",
+  "line": 1,
+  "k": 0,
+  "spk": "N",
+  "text": "Bir süre hiçbir yere gitmeyecektim.",
+  "dur": 1.744
+ },
+ "S12_02_0": {
+  "scene": "S12",
+  "line": 2,
+  "k": 0,
+  "spk": "N",
+  "text": "Gerçekten.",
+  "dur": 0.639
+ },
+ "S12_03_0": {
+  "scene": "S12",
+  "line": 3,
+  "k": 0,
+  "spk": "N",
+  "text": "Sonra masadaki kitabın bir sayfası açık kaldı.",
+  "dur": 2.476
+ },
+ "S12_04_0": {
+  "scene": "S12",
+  "line": 4,
+  "k": 0,
+  "spk": "N",
+  "text": "Bin beş yüz on sekiz, Strazburg.",
+  "dur": 2.206
+ },
+ "S12_04_1": {
+  "scene": "S12",
+  "line": 4,
+  "k": 1,
+  "spk": "N",
+  "text": "Bir kadın sokağa çıkmış ve dans etmeye başlamış. Günlerce durmamış.",
+  "dur": 3.93
+ },
+ "S12_04_2": {
+  "scene": "S12",
+  "line": 4,
+  "k": 2,
+  "spk": "N",
+  "text": "Sonra başkaları da ona katılmış.",
+  "dur": 1.836
+ },
+ "S12_05_0": {
+  "scene": "S12",
+  "line": 5,
+  "k": 0,
+  "spk": "N",
+  "text": "Üstelik bu seferki efsane değil.",
+  "dur": 1.719
+ },
+ "S12_06_0": {
+  "scene": "S12",
+  "line": 6,
+  "k": 0,
+  "spk": "N",
+  "text": "Ayakkabılarımı bağladım. Rahat olanları seçtim.",
+  "dur": 2.576
+ },
+ "S12_07_0": {
+  "scene": "S12",
+  "line": 7,
+  "k": 0,
+  "spk": "N",
+  "text": "Ben bir zaman yolcusuyum.",
+  "dur": 1.306
+ },
+ "S12_07_1": {
+  "scene": "S12",
+  "line": 7,
+  "k": 1,
+  "spk": "N",
+  "text": "Bir sonraki yolculukta görüşürüz.",
+  "dur": 1.782
+ }
+}

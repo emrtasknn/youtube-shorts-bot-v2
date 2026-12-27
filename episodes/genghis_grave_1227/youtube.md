@@ -17,7 +17,18 @@ Anonim bir zaman yolcusu bu kez 1227'ye gidiyor ve Cengiz Han'ın mezarını kaz
 Bu video bir canlandırmadır. Görüntüler, anlatıcı ve karakter sesleri yapay zekâ ile üretilmiştir. Zaman yolcusu, Temur ve konuşmalar kurgudur.
 
 ⏱ BÖLÜMLER
-@@CH@@
+0:00 Soğuk Açılış
+0:28 Bugün: Boş Bir Harita
+1:02 1227: Sessiz Ordugâh
+2:01 Bin Atlı
+3:01 Herkesin Sayısı Farklı
+3:45 Yalnız Ağaç
+4:21 Mezarın İçinde
+5:16 Tabut İniyor
+5:59 Mezarı Silmek
+7:01 Zincir Tamamlanıyor
+8:00 Bugün: Neyse ki
+8:59 Sıradaki Yolculuk
 
 ✅ BİLİNENLER
 - Cengiz Han, Ağustos 1227'de Batı Xia (Tangut) seferi sırasında öldü. Ölüm sebebi kesin değil.
