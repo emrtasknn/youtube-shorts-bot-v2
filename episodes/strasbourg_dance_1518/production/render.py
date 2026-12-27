@@ -409,7 +409,7 @@ def audio():
     def cue(m, a, b, fi=1.2, fo=1.8, gain=1.0):
         x, sr = sf.read(EP / f"audio/music/{m}.flac", dtype="float32", always_2d=True); x = np.repeat(x, 2, 1)[:, :2] if x.shape[1] == 1 else x[:, :2]
         if sr != SR: x = resample_poly(x, SR // math.gcd(sr, SR), sr // math.gcd(sr, SR), axis=0)
-        x = x[int(.3 * SR):]; e = np.sqrt((x ** 2).mean(1)); c = int(.5 * SR); x = master(x[: max(c, last0(x) )]); z = [np.sqrt((x[i:i + c] ** 2).mean()) for i in range(0, len(x) - c, c)]; last = max(i for i, q in enumerate(z) if q > .25 * np.median(z)); x = x[: (last + 1) * c]
+        x = x[int(.3 * SR):]; e = np.sqrt((x ** 2).mean(1)); c = int(.5 * SR); x = x[: max(c, last0(x))]; z = [np.sqrt((x[i:i + c] ** 2).mean()) for i in range(0, len(x) - c, c)]; x = master(x[max(0, next(i for i, q in enumerate(z) if q > .15 * np.median(z)) - 1) * c:]); z = [np.sqrt((x[i:i + c] ** 2).mean()) for i in range(0, len(x) - c, c)]; last = max(i for i, q in enumerate(z) if q > .25 * np.median(z)); x = x[: (last + 1) * c]
         L = int((b - a) * SR); ov = int(3 * SR)
         while len(x) < L: y = np.zeros((len(x) * 2 - ov, 2), np.float32); r = np.linspace(0, 1, ov)[:, None]; y[:len(x)] += x * np.concatenate([np.ones((len(x) - ov, 1)), np.sqrt(1 - r)]); q = x * np.concatenate([np.sqrt(r), np.ones((len(x) - ov, 1))]); y[len(x) - ov:] += q; x = y
         x = x[:L] / (np.sqrt((x ** 2).mean()) + 1e-9) * .1 * gain; f1, f2 = int(fi * SR), int(fo * SR); x[:f1] *= np.linspace(0, 1, f1)[:, None] ** .7; x[-f2:] *= np.linspace(1, 0, f2)[:, None]; i = max(0, int(a * SR)); mu[i:i + L] += x[: n - i].astype(np.float32)
@@ -453,11 +453,11 @@ def audio():
     env = np.abs(vo).max(1); k = int(.03 * SR); env = np.maximum.reduceat(env, np.arange(0, n, k)); w = np.ones(12) / 12; env = np.clip(np.convolve(np.convolve(np.clip(env / .08, 0, 1), np.ones(9), "same").clip(0, 1), w, "same"), 0, 1); env = np.interp(np.arange(n), np.arange(len(env)) * k + k / 2, env).astype(np.float32)[:, None]
     for a, b in ((T0["end"], st["S02"] + .02), (en["S09"], st["S10"]), (en["S12"], st["S13"]), (en["S14"], L["S15"][0][0] - 1.25)):                              # true silence at the hard cuts
         fx[int(a * SR):int(b * SR)] = 0; rv[int(a * SR):int(b * SR)] = 0; mu[int(a * SR):int(b * SR)] = 0
-    mix = vo + rv + mu * .42 * (1 - .72 * env) + fx * (1 - .62 * env); mix = mix[: int(tl["duration"] * SR)]
-    sf.write(B / "raw.wav", mix, SR, subtype="FLOAT"); sf.write(B / "bgd.wav", (mu * .42 * (1 - .72 * env) + fx * (1 - .62 * env))[: len(mix)], SR)
+    mix = vo + rv + mu * .56 * (1 - .70 * env) + fx * (1 - .62 * env); mix = mix[: int(tl["duration"] * SR)]
+    sf.write(B / "raw.wav", mix, SR, subtype="FLOAT"); sf.write(B / "bgd.wav", (mu * .56 * (1 - .70 * env) + fx * (1 - .62 * env))[: len(mix)], SR)
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(B / "raw.wav"), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr; j = json.loads(r[r.rindex("{"):])
     finish(float(j["input_i"]))
-    act = env[: len(mix), 0] > .9; rm = lambda y: 20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9); bg = (mu * .42 * (1 - .72 * env) + fx * (1 - .62 * env))[: len(mix)]
+    act = env[: len(mix), 0] > .9; rm = lambda y: 20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9); bg = (mu * .56 * (1 - .70 * env) + fx * (1 - .62 * env))[: len(mix)]
     print("in", j["input_i"], "LRA", j["input_lra"]); [print(s["id"], "voice-bg dB", round(rm(vo[int(s["start"] * SR):int(s["end"] * SR)][act[int(s["start"] * SR):int(s["end"] * SR)]]) - rm(bg[int(s["start"] * SR):int(s["end"] * SR)][act[int(s["start"] * SR):int(s["end"] * SR)]]), 1)) for s in tl["scenes"]]
 
 

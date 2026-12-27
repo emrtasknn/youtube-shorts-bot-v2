@@ -20,7 +20,21 @@ Bu video bir canlandırmadır. Görüntüler, anlatıcı ve karakter sesleri ile
 💬 Kâğıdın arkasında ne yazıyordu? Tahmininizi yorumlara yazın.
 
 ⏱ BÖLÜMLER
-@@CH@@
+0:00 Durmayan Ayak
+0:32 Kırmızı Ayakkabılar
+1:18 Müziksiz Dans
+2:00 İlk Şüpheli
+2:30 Bulaşıyor
+3:17 Bir Anlık Görüntü
+3:32 Reçete
+4:19 Sayılar Büyüyor
+5:14 Kural Bozuluyor
+6:13 Tutmayan Parça
+7:05 Dün İlaçtı, Bugün Suç
+7:38 On Saniye
+8:38 Kurulan Saat
+9:38 Kâğıt
+10:13 Arkasında Ne Yazıyordu?
 
 ✅ KAYITLARDA OLANLAR
 - Dans, 1518 Temmuz'unun ortasında tek bir kadınla başladı ve bir hafta içinde 30'dan fazla kişiye yayıldı.
